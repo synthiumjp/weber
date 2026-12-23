@@ -1,8 +1,9 @@
-# correction_2026: results and code behind the correction paper
+# correction_2026: results and code behind "Psychophysics of Number in Language Models"
 
-This folder holds the results and code behind the paper that corrects the three preprints in this repository
-(arXiv:2603.20642, 2603.28258, 2604.04469) and reports a new preregistered study of 17 base models.
-Paper: [arXiv link once posted]. Registrations, the plan for the behavioural experiment and all amendments: OSF
+This folder holds the results and code behind "Psychophysics of Number in Language Models: Scale, Spread and
+Boundaries", a preregistered study of 17 base models. The paper replaces the three preprints in this repository
+(arXiv:2603.20642v1, 2603.28258, 2604.04469).
+Paper: https://arxiv.org/abs/2603.20642v2. Registrations, the plan for the behavioural experiment and all amendments: OSF
 project https://osf.io/u4wp5. Section numbers below are those of the paper.
 
 ## Check the numbers
@@ -11,30 +12,30 @@ project https://osf.io/u4wp5. Section numbers below are those of the paper.
 python3 -I correction_2026/check_tables.py
 ```
 
-Standard library only. It recomputes the counts, intervals, slope ranges and prompt counts of Sections 3.1, 3.2,
-4.1 to 4.3 and Tables 1 and 3 from the files in this repository and prints, for each item, the paper value, the
-recomputed value and whether they match. It also lists what it cannot recompute. The outcome of every model in Table 3 is
+Standard library only. It recomputes the counts, intervals, slope ranges and prompt counts of Sections 4.1 to 4.3,
+Appendices A.1 and A.2 and Tables 2 and 3 from the files in this repository and prints, for each item, the paper value, the
+recomputed value and whether they match. It also lists what it cannot recompute. The outcome of every model in Table 2 is
 checked against the result file written for that model by the registered analysis.
 
 ## Map from paper to files
 
 | Paper | Files |
 |---|---|
-| 4.1, Tables 2 and 3 (17 models, four places, 1 to 557 and 1 to 999) | `results/sweep/summary.json`, `summary.md`, `forest_hs1_m555.png`, `per_layer_profiles.png`; `results/sweep/outcome_by_model_and_place.csv` (the outcome of each model at the four places, on both ranges); `results/sweep/per_model/` (the full result file of each model) |
+| 4.1, Tables 1 and 2 (17 models, four places, 1 to 557 and 1 to 999) | `results/sweep/summary.json`, `summary.md`, `forest_hs1_m555.png`, `per_layer_profiles.png`; `results/sweep/outcome_by_model_and_place.csv` (the outcome of each model at the four places, on both ranges); `results/sweep/per_model/` (the full result file of each model) |
 | 4.2 (slopes under three readouts) | `results/sweep/summary.json`, key `wf` (also section 7 of `summary.md`); `simulated_constant_spread.md` for the simulated code |
 | 4.3 (the step at 100) | `results/sweep/step_at_100.csv` (per model; the last three columns are the unregistered correction for 11 tests); `summary.json`, key `hs3` |
 | 4.4 (behavioural experiment) | `results/bisection/<model>/analysis.json`, `analysis.txt`, `position_by_ratio.csv`; `results/bisection/interim_look.json`; code in `code/bisection/` |
 | Sweep code as filed (registration of 2026-12-10) | `code/sweep_filed_2026-12-10/` (unpacked archive, see below) |
-| 3.1 (Weber re-analysis, accuracy by ratio) | `reanalyses/recheck_2026-12-20/` (`g6_recheck.*`, `a20_recheck.*`), `reanalyses/alpha_power/` for the first-preprint data |
-| 3.2 (categorical perception re-analysis) | `reanalyses/cp_reanalysis/` (`CP_REANALYSIS.md`, tables, scripts, per-cell results) |
-| 3.3 (scalar variability) | `reanalyses/alpha_power/` (`ALPHA_POWER.md`, simulations, scripts) |
+| A.1 (Weber re-analysis, accuracy by ratio) | `reanalyses/recheck_2026-12-20/` (`g6_recheck.*`, `a20_recheck.*`), `reanalyses/alpha_power/` for the first-preprint data |
+| A.2 (categorical perception re-analysis) | `reanalyses/cp_reanalysis/` (`CP_REANALYSIS.md`, tables, scripts, per-cell results) |
+| A.3 (scalar variability) | `reanalyses/alpha_power/` (`ALPHA_POWER.md`, simulations, scripts) |
 | 4.3 Bonferroni, step at 10 and other round hundreds | `reanalyses/recheck_2026-12-20/` (`c14_step10.csv`, `c15_R_other_hundreds.csv`, `c16_bonferroni.csv`) |
-| Table 1, decision-task prompts (299 of 300, 2 of 600, 880 of 900) | `m3_pilot/stimuli/m3_discrimination_stimuli.json`, checked by `check_tables.py` |
+| Table 3, decision-task prompts (299 of 300, 2 of 600, 880 of 900) | `m3_pilot/stimuli/m3_discrimination_stimuli.json`, checked by `check_tables.py` |
 
 How the CSV files were made: `outcome_by_model_and_place.csv` lists the outcomes stored in `results/sweep/per_model/`
 (only the registered place was a test; the others were tabulated after the results were known). "Token after number" is the position R2 and
 "number itself" is R1 in the code; "compressed", "cannot_tell" and "below_criterion" are the three outcomes of
-Table 3 (`rule_label` gives the code's own label). `step_at_100.csv` combines `summary.json` (key `hs3`) with the
+Table 2 (`rule_label` gives the code's own label). `step_at_100.csv` combines `summary.json` (key `hs3`) with the
 Bonferroni table in `reanalyses/recheck_2026-12-20/c16_bonferroni.csv`.
 
 ## Code

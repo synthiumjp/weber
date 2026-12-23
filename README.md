@@ -1,18 +1,28 @@
 # Classical Minds, Modern Machines: Psychophysics of LLM Representations
 
-Code, stimuli and results for three preprints on number representation in language models, and for a newer
-paper that corrects them and reports a preregistered study of 17 base models.
+Code and results for "Psychophysics of Number in Language Models: Scale, Spread and Boundaries", a preregistered
+study of 17 base models, and for the three earlier preprints that it replaces.
 
-> **Notice.** Several claims of the three preprints are corrected in a later paper: [arXiv link once posted].
+> **Notice.** The three preprints are replaced by one paper, https://arxiv.org/abs/2603.20642v2.
 > Please cite that paper instead of the preprints for any claim in the table below that is not marked "stands".
 > Code and results of the new study, and a script that recomputes its numbers, are in
 > [`correction_2026/`](correction_2026/README.md). The preregistrations and amendments are on OSF: https://osf.io/u4wp5.
 
-## What stands and what does not
+## What the paper finds
+
+- **Scale.** Eleven of 17 models met a preregistered criterion for a compressed number scale at the token after the
+  number. A general claim needed 15, so none is made.
+- **Spread.** Whether spread grows with number size depends mostly on the readout chosen.
+- **Boundaries.** There is a step at 100 in 10 of 11 models. Every number tested in them is a single token, so token
+  count does not explain it. Written length, roundness and the number 100 itself remain possible.
+
+See the paper for the full statements and limits.
+
+## The earlier preprints: what stands and what does not
 
 | Preprint and claim | Status |
 |---|---|
-| **Weber's law, [2603.20642](https://arxiv.org/abs/2603.20642)** | |
+| **Weber's law, [2603.20642v1](https://arxiv.org/abs/2603.20642v1)** | |
 | Distances between representations of number, time and space correlate with a logarithmic pattern (.68 to .96) | Stands as an observation (small sets of numbers) |
 | This shows log compression, with digit structure secondary | Not supported as stated: digits and place value were not separated from a compressed scale |
 | Llama-3-8B-Instruct has a human-range Weber fraction of 0.20 | Not supported: the threshold is barely determined |
@@ -31,18 +41,13 @@ paper that corrects them and reports a preregistered study of 17 base models.
 | Variability falls as numbers grow, the opposite of the human pattern | Not supported: the method gives a negative slope when there is no trend |
 | Frequency drives variability | Not supported: frequency and size are almost the same variable across 26 numbers |
 
-The new study found that 11 of 17 models met a preregistered criterion for a compressed number scale at the
-token after the number, where 15 were needed; that how spread changes with number size depends mostly on the
-readout chosen; and that numbers on either side of 100 were further apart than expected in 10 of 11 models, which
-coincides with a change in digit length. See the paper for the full statements and limits.
-
 ## Contents of this repository
 
 - Root (`scripts/`, `stimuli/`, `results/`): code, stimuli and results of the first preprint (Weber's law), and of
   the scalar-variability preprint (`scripts/scalar_variability_*.py`, `results/scalar_variability/`). Treat the
   outputs of the scalar-variability scripts as a record of the original analysis, not as findings.
 - `m3_pilot/`: code, stimuli and results of the categorical-perception preprint.
-- `correction_2026/`: results and code behind the correction paper (new 17-model study, reanalyses, behavioural
+- `correction_2026/`: results and code behind the new paper (17-model study, reanalyses, behavioural
   experiment code and results, `check_tables.py`).
 
 ## Repository structure
@@ -118,7 +123,7 @@ weber/
 │   ├── causal_results/             # E5 activation patching results
 │   └── logs/                       # Extraction logs (NOT in git)
 │
-├── correction_2026/                # Results and code behind the correction paper (see its README)
+├── correction_2026/                # Results and code behind the new paper (see its README)
 │
 └── models/                         # NOT in git — download from HuggingFace
 ```
@@ -210,7 +215,18 @@ CUDA users can ignore the ROCm environment variable. Any GPU with ≥16 GB VRAM 
 
 ## Citation
 
-If you cite this work, cite the correction paper [arXiv link once posted]. The preprints:
+If you cite this work, cite the new paper:
+
+```bibtex
+@article{cacioli2026number,
+  title={Psychophysics of Number in Language Models: Scale, Spread and Boundaries},
+  author={Cacioli, Jon-Paul},
+  year={2026},
+  note={arXiv:2603.20642v2. Pre-registered: \url{https://osf.io/u4wp5}}
+}
+```
+
+The earlier preprints:
 
 ```bibtex
 @article{cacioli2026weber,
@@ -218,7 +234,7 @@ If you cite this work, cite the correction paper [arXiv link once posted]. The p
          Representational Geometry, and Psychophysical Laws in Language Models},
   author={Cacioli, JP},
   year={2026},
-  note={arXiv:2603.20642. Pre-registered: \url{https://osf.io/u4wp5}}
+  note={arXiv:2603.20642v1. Pre-registered: \url{https://osf.io/u4wp5}}
 }
 
 @article{cacioli2026cp,

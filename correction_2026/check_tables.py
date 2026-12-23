@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recompute numbers of the correction paper (Sections 3.1, 3.2, 4.1 to 4.3, Table 3) from the files of
+"""Recompute numbers of the paper (Sections 4.1 to 4.3, Appendices A.1 and A.2, Table 2) from the files of
 this repository, and print: paper value / recomputed value / match.
 
 Standard library only. Run from anywhere:   python3 -I check_tables.py
@@ -118,7 +118,7 @@ def sel(**kw):
 
 REG = dict(position="token_after_number", layers="early", range="1-557")  # registered cell
 
-# ================================================================ 4.1 and Table 2
+# ================================================================ 4.1 and Table 1
 reg = sel(**REG)
 n_models = len(reg)
 x = sum(r["outcome"] == "compressed" for r in reg)
@@ -127,7 +127,7 @@ report("4.1 registered models", 17, n_models)
 report("4.1 models meeting the criterion (token after number, early, 1-557)", 11, x)
 x_json = sum(r["status"] == "compressive" for r in hs1["rows"] if r["role"] == "T1" and not r["seen"])
 report("4.1 same count from summary.json (independent file)", 11, x_json)
-report("Table 2: number needed for a general claim (k)", 15, hs1["k"])
+report("Table 1: number needed for a general claim (k)", 15, hs1["k"])
 fams = {}
 for r in reg:
     f = fams.setdefault(r["family"], [0, 0])
@@ -135,7 +135,7 @@ for r in reg:
     f[0] += r["outcome"] == "compressed"
 majority = all(a * 2 > b for a, b in fams.values())
 report("4.1 more than half in every family", "no", "yes" if majority else "no")
-report("Table 2: both conditions met", "no", "yes" if (x >= hs1["k"] and majority) else "no")
+report("Table 1: both conditions met", "no", "yes" if (x >= hs1["k"] and majority) else "no")
 lo, hi = clopper_pearson(x, n_models)
 report("4.1 exact 95% interval for 11 of 17", "0.38 to 0.86", f"{lo:.2f} to {hi:.2f}")
 for fam, paper in (("Llama", "4 of 4"), ("OLMo", "3 of 4"), ("Granite", "2 of 3"), ("Pythia", "2 of 6")):
@@ -157,7 +157,7 @@ report("4.1 size question: change per tenfold in parameters", -0.15, round(b2["b
 report("4.1 size question: 95% interval", "-0.56 to 0.27", f"{ci[0]:.2f} to {ci[1]:.2f}",
        note=f"from b, se and df={b2['df']} (t={tq:.3f}); stored interval {b2['ci'][0]:.2f} to {b2['ci'][1]:.2f}")
 
-# ================================================================ Table 3
+# ================================================================ Table 2
 t3 = {("token_after_number", "early"): "After the number, early layers (registered)",
       ("token_after_number", "late"): "After the number, late layers",
       ("number_itself", "early"): "At the number, early layers",
@@ -167,7 +167,7 @@ paper_t3 = {("token_after_number", "early"): (11, 1, 5), ("token_after_number", 
 for key, label in t3.items():
     sub = sel(position=key[0], layers=key[1], range="1-557")
     got = tuple(sum(r["outcome"] == o for r in sub) for o in ("compressed", "cannot_tell", "below_criterion"))
-    report(f"Table 3: {label} (compressed, cannot tell, below), n={len(sub)}", paper_t3[key], got)
+    report(f"Table 2: {label} (compressed, cannot tell, below), n={len(sub)}", paper_t3[key], got)
 g = {k: sum(r["outcome"] == "compressed" for r in sel(position=k[0], layers=k[1], range="1-999")) for k in t3}
 ng = len(sel(position="token_after_number", layers="early", range="1-999"))
 nonpy = [r for r in reg if r["family"] != "Pythia"]
@@ -177,7 +177,7 @@ report("4.1 1-999: registered row", "9 of 11", f"{g[('token_after_number','early
 report("4.1 same 11 models on 1-557, registered row", "9 of 11", f"{c_nonpy} of {len(nonpy)}")
 report("4.1 1-999: both late-layer rows", "4 of 11 and 4 of 11",
        f"{g[('token_after_number','late')]} of {ng} and {g[('number_itself','late')]} of {ng}")
-report("5 (item 1): models outside Pythia in the registered row", "9 of 11", f"{c_nonpy} of {len(nonpy)}")
+report("4.1 models outside Pythia in the registered row", "9 of 11", f"{c_nonpy} of {len(nonpy)}")
 
 # the outcome CSV against the per-model result files written by the registered analysis
 def category(v):
@@ -190,7 +190,7 @@ for r in cells:
     pos = "R2" if r["position"] == "token_after_number" else "R1"
     d = json.load(open(os.path.join(R, "per_model", f"{r['model']}_{grid}.json")))
     agree += category(d["cells"][f"{pos}/{r['layers']}"]["verdict"]["ctx"]["verdict"]) == r["outcome"]
-report("Table 3 and 1-999 rows: outcomes that agree with the per-model files", f"{len(cells)} of {len(cells)}", f"{agree} of {len(cells)}")
+report("Table 2 and 1-999 rows: outcomes that agree with the per-model files", f"{len(cells)} of {len(cells)}", f"{agree} of {len(cells)}")
 
 # ================================================================ 4.2
 wf = summary["wf"]
@@ -228,13 +228,13 @@ report("4.3 untrained Granite copies meeting the step criteria", "1 of 3", f"{gr
 # ================================================================ 3.1 behaviour
 g6 = json.load(open(os.path.join(RE, "g6_recheck.json")))
 accs = [round(100 * g6["raw_by_ratio"][k]["acc"]) for k in ("1.05", "1.1", "1.2", "1.5", "2.0", "3.0")]
-report("3.1 accuracy at ratios 1.05, 1.1, 1.2, 1.5, 2, 3 (%)", "75, 72, 75, 77, 83, 89", ", ".join(map(str, accs)))
+report("A.1 accuracy at ratios 1.05, 1.1, 1.2, 1.5, 2, 3 (%)", "75, 72, 75, 77, 83, 89", ", ".join(map(str, accs)))
 txt = open(os.path.join(RE, "a20_recheck.out")).read()
 rat = re.findall(r"ratio a_fe/a_ref recomputed (-?[\d.]+)", txt)
-report("3.1 compressed component at the number, late layers, 1-557 / 1-999 (Llama-3-8B-Instruct)", "0.03 / -0.02",
+report("A.1 compressed component at the number, late layers, 1-557 / 1-999 (Llama-3-8B-Instruct)", "0.03 / -0.02",
        " / ".join(f"{float(v):.2f}" for v in rat), note="read from a stored script output, not recomputed from hidden states")
 
-# ================================================================ Table 1 and 3.2: decision-task prompts
+# ================================================================ Table 3 and 3.2: decision-task prompts
 if os.path.exists(STIM):
     trials = json.load(open(STIM))["trials"]
     cross_more = other_more = n_cross = n_other = n_dec = 0
@@ -250,9 +250,9 @@ if os.path.exists(STIM):
             n_other += 1
             other_more += more
         n_dec += ("." in a) or ("." in b)
-    report("Table 1: crossing pairs where the larger number has more digits before the point", "299 of 300", f"{cross_more} of {n_cross}")
-    report("Table 1: other pairs where the larger number has more digits before the point", "2 of 600", f"{other_more} of {n_other}")
-    report("3.2 pairs in the decision task shown with a decimal", "880 of 900", f"{n_dec} of {len(trials)}")
+    report("Table 3: crossing pairs where the larger number has more digits before the point", "299 of 300", f"{cross_more} of {n_cross}")
+    report("Table 3: other pairs where the larger number has more digits before the point", "2 of 600", f"{other_more} of {n_other}")
+    report("A.2 pairs in the decision task shown with a decimal", "880 of 900", f"{n_dec} of {len(trials)}")
 else:
     print("m3_pilot/stimuli/m3_discrimination_stimuli.json not found; prompt checks skipped")
 
@@ -273,8 +273,8 @@ print("""
 Not recomputable from the files in this repository
 - The per-model result files start from hidden states, which are not included. The per-model files behind the
   slopes in 4.2 and the step in 4.3 are not included either; those numbers come from summary.json.
-- Section 3.1 geometry with 999 numbers (0.03 and -0.02 are only read from a stored output), the simulation
-  detection rates, Sections 3.2 (re-analysis of the six models), 3.3 and 4.4: scripts and outputs are in
+- Appendix A.1 geometry with 999 numbers (0.03 and -0.02 are only read from a stored output), the simulation
+  detection rates, Appendix A.2 (re-analysis of the six models), Appendix A.3 and Section 4.4: scripts and outputs are in
   reanalyses/ and results/bisection/, but they are not rerun here.
 - The Mistral figure (98.8% of 413 pairs, and the scoring tie in 1,500 trials) comes from raw trial files of
   the first preprint, in results/paradigm_b of this repository; it is not recomputed here.

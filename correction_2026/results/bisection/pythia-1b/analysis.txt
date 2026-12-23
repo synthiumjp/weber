@@ -1,0 +1,16 @@
+BISECTION ANALYSIS  model pythia-1b  stimulus set common  rule bisect-1.0  bootstrap 400 draws, seed 3816215359
+
+LABEL: Unusable   (reason: anchors not classified under both label assignments in two frames)
+
+GATES (plan section 5, in this order)
+  1 anchors: FAIL. a frame is used when the share of anchor cells with the demonstrated sign is at least 0.9 under each label assignment separately; 0 frames used, at least 2 needed. Shares (assignment 0/1): frame 1: 0.805/0.867 not used; frame 2: 0.773/0.766 not used; frame 3: 0.844/0.910 not used; frame 4: 0.758/0.766 not used
+  2 monotone function: not evaluated. not evaluated (gate 1 failed)
+  3 frames agree: not evaluated. not evaluated (gate 1 failed)
+
+DISPLAYED, NO LABEL
+  summed probability of the two labels per pass (median [min, max] over all passes of the frame; enters no label): T1/arb 0.463 [0.247, 0.996]; T1/sem 0.900 [0.731, 0.998]; T2/arb 0.736 [0.475, 0.989]; T2/sem 0.924 [0.709, 0.996]
+  read-out: share of passes whose vocabulary maximum is one of the two labels 0.928 (by frame 0.71, 1.00, 1.00, 1.00); mean gap vocabulary maximum minus larger label logit 0.01
+
+WORDING ALLOWED BY THE PLAN (section 9)
+  Frames used: none; the figure and table are position_by_ratio.csv and the table above.
+  No statement about the point is possible for pythia-1b. Reason: anchors not classified under both label assignments in two frames.

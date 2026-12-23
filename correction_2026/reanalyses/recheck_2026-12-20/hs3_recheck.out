@@ -1,0 +1,38 @@
+validation max abs diffs  R100 0.00e+00  S_round 0.00e+00  tH 0.00e+00  pN 0.00e+00  nN 0
+
+C15 R(h) per model (h=200..500, then 600..900), R100, geo/arith mean over H, min/max H, rank of 100 among 9
+Llama-3.2-1B           R100 2.43 | 200:1.28 300:1.65 400:1.71 500:1.71 600:1.70 700:1.49 800:1.79 900:1.52 | geoH 1.60 arithH 1.61 rank 1
+Llama-3.2-3B           R100 2.41 | 200:1.50 300:1.81 400:1.70 500:1.97 600:1.72 700:1.82 800:1.91 900:1.83 | geoH 1.78 arithH 1.78 rank 1
+Llama-3.1-8B           R100 2.39 | 200:1.46 300:1.78 400:1.60 500:1.87 600:1.74 700:1.70 800:1.86 900:1.63 | geoH 1.70 arithH 1.70 rank 1
+Llama-3.1-70B          R100 2.39 | 200:1.64 300:1.84 400:1.76 500:2.02 600:1.97 700:1.81 800:2.15 900:1.84 | geoH 1.87 arithH 1.88 rank 1
+OLMo-2-0425-1B         R100 2.15 | 200:1.90 300:1.57 400:1.42 500:1.54 600:1.63 700:1.42 800:1.84 900:1.57 | geoH 1.60 arithH 1.61 rank 1
+OLMo-2-1124-7B         R100 2.11 | 200:1.54 300:1.61 400:1.41 500:1.64 600:1.46 700:1.55 800:1.68 900:1.47 | geoH 1.54 arithH 1.55 rank 1
+OLMo-2-1124-13B        R100 2.23 | 200:1.76 300:1.91 400:1.72 500:1.89 600:1.76 700:1.71 800:1.94 900:1.69 | geoH 1.79 arithH 1.80 rank 1
+Olmo-3-1125-32B        R100 2.45 | 200:1.65 300:1.88 400:1.77 500:1.85 600:1.78 700:1.68 800:2.01 900:1.68 | geoH 1.79 arithH 1.79 rank 1
+granite-4.1-3b-base    R100 2.42 | 200:1.49 300:1.77 400:1.67 500:1.91 600:1.73 700:1.68 800:2.06 900:1.69 | geoH 1.74 arithH 1.75 rank 1
+granite-4.1-8b-base    R100 1.92 | 200:1.27 300:1.52 400:1.33 500:1.49 600:1.52 700:1.47 800:1.74 900:1.35 | geoH 1.46 arithH 1.46 rank 1
+granite-4.1-30b-base   R100 1.72 | 200:1.34 300:2.05 400:1.45 500:1.83 600:0.98 700:1.60 800:1.68 900:1.05 | geoH 1.46 arithH 1.50 rank 3
+across 11 models: geo-mean-over-H R: min 1.46 median 1.70 max 1.87 mean 1.67 ; arithmetic-mean-over-H R: min 1.46 median 1.70 max 1.88 mean 1.68
+R100 range 1.72 to 2.45, mean 2.24
+h=200  R range 1.27 to 1.90 median 1.50; models with R(h)>1: 11; with R(h) above every clean-N value: 3; pN_h<=0.05: 8
+h=300  R range 1.52 to 2.05 median 1.78; models with R(h)>1: 11; with R(h) above every clean-N value: 5; pN_h<=0.05: 11
+h=400  R range 1.33 to 1.77 median 1.67; models with R(h)>1: 11; with R(h) above every clean-N value: 4; pN_h<=0.05: 9
+h=500  R range 1.49 to 2.02 median 1.85; models with R(h)>1: 11; with R(h) above every clean-N value: 5; pN_h<=0.05: 11
+pooled-descriptive over h=200..500 (NOT a test): median 1.69; mean 1.67 (reported only to locate the "about 1.7"; cells not pooled for inference)
+
+C16: t crit one-sided 0.05 df7 = 1.8946 ; Bonferroni m=11 one-sided alpha=0.00455 -> 3.5705 ; two-sided-equivalent (alpha/2 per tail) -> 4.1048
+OLMo-2-1124-7B         tH 4.823 p 0.00096 p*11 0.0105 uncorr True bonf_tH True | pN 0.0015 bonfpN True | lowCI 0.275 | stored all-3 True | all3 w/ bonf(tH,pN) True
+Olmo-3-1125-32B        tH 4.411 p 0.00156 p*11 0.0171 uncorr True bonf_tH True | pN 0.0015 bonfpN True | lowCI 0.292 | stored all-3 True | all3 w/ bonf(tH,pN) True
+Llama-3.1-8B           tH 3.877 p 0.00304 p*11 0.0334 uncorr True bonf_tH True | pN 0.0015 bonfpN True | lowCI 0.297 | stored all-3 True | all3 w/ bonf(tH,pN) True
+OLMo-2-1124-13B        tH 3.719 p 0.00373 p*11 0.0410 uncorr True bonf_tH True | pN 0.0015 bonfpN True | lowCI 0.189 | stored all-3 True | all3 w/ bonf(tH,pN) True
+Llama-3.2-1B           tH 3.608 p 0.00433 p*11 0.0476 uncorr True bonf_tH True | pN 0.0015 bonfpN True | lowCI 0.316 | stored all-3 True | all3 w/ bonf(tH,pN) True
+Llama-3.2-3B           tH 3.459 p 0.00528 p*11 0.0581 uncorr True bonf_tH False | pN 0.0015 bonfpN True | lowCI 0.273 | stored all-3 True | all3 w/ bonf(tH,pN) False
+granite-4.1-3b-base    tH 3.204 p 0.00749 p*11 0.0824 uncorr True bonf_tH False | pN 0.0015 bonfpN True | lowCI 0.256 | stored all-3 True | all3 w/ bonf(tH,pN) False
+Llama-3.1-70B          tH 2.735 p 0.01457 p*11 0.1603 uncorr True bonf_tH False | pN 0.0015 bonfpN True | lowCI 0.200 | stored all-3 True | all3 w/ bonf(tH,pN) False
+granite-4.1-8b-base    tH 2.646 p 0.01656 p*11 0.1822 uncorr True bonf_tH False | pN 0.0015 bonfpN True | lowCI 0.240 | stored all-3 True | all3 w/ bonf(tH,pN) False
+OLMo-2-0425-1B         tH 2.609 p 0.01748 p*11 0.1923 uncorr True bonf_tH False | pN 0.0015 bonfpN True | lowCI 0.253 | stored all-3 True | all3 w/ bonf(tH,pN) False
+granite-4.1-30b-base   tH 0.609 p 0.28086 p*11 1.0000 uncorr False bonf_tH False | pN 0.0266 bonfpN False | lowCI 0.134 | stored all-3 False | all3 w/ bonf(tH,pN) False
+count tH>bonf crit: 5 of 11 : ['OLMo-2-1124-7B', 'Olmo-3-1125-32B', 'Llama-3.1-8B', 'OLMo-2-1124-13B', 'Llama-3.2-1B']
+count tH>uncorrected crit: 10
+Holm: Holm rejects 7 of 11
+count pN<=0.05/11: 10

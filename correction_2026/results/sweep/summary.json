@@ -1,0 +1,7035 @@
+{
+ "excluded": {
+  "pythia-6.9b@step0": "step-0 baseline skipped: EleutherAI/pythia-6.9b@step0: no *.safetensors in the pinned revision (pickle is never fetched)",
+  "pythia-12b@step0": "step-0 baseline skipped: EleutherAI/pythia-12b@step0: no *.safetensors in the pinned revision (pickle is never fetched)"
+ },
+ "hs1": {
+  "rows": [
+   {
+    "key": "Llama-3.2-1B",
+    "family": "Llama",
+    "seen": false,
+    "role": "T1",
+    "verdict": "compressive magnitude",
+    "raw": "compressive",
+    "status": "compressive",
+    "ratio": 1.9762016209207123,
+    "ci": [
+     1.8519149369746124,
+     2.0735006518202046
+    ],
+    "se": 0.056526968072855156,
+    "a_fe": 0.036612537219487234,
+    "a_ref": 0.018526721581388773,
+    "tau_a": 0.002007676894730113,
+    "tau_a_over_a_ref": 0.10836654968394123,
+    "margin": 1.867835071236771,
+    "power": 1.0,
+    "share_mag": 0.4470605228379844,
+    "layers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     0.03430991242974378,
+     0.03841516927510107
+    ]
+   },
+   {
+    "key": "Llama-3.2-3B",
+    "family": "Llama",
+    "seen": false,
+    "role": "T1",
+    "verdict": "compressive magnitude",
+    "raw": "compressive",
+    "status": "compressive",
+    "ratio": 1.8360538274638547,
+    "ci": [
+     1.582848386421601,
+     2.0810364096357117
+    ],
+    "se": 0.1270887814321711,
+    "a_fe": 0.03397836027425584,
+    "a_ref": 0.01850618961492552,
+    "tau_a": 0.005088942204849057,
+    "tau_a_over_a_ref": 0.27498595392888164,
+    "margin": 1.561067873534973,
+    "power": 1.0,
+    "share_mag": 0.4455645454053309,
+    "layers": [
+     1,
+     3,
+     4,
+     7
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     0.02929249237079705,
+     0.038512054392282294
+    ]
+   },
+   {
+    "key": "Llama-3.1-8B",
+    "family": "Llama",
+    "seen": false,
+    "role": "T1",
+    "verdict": "compressive magnitude",
+    "raw": "compressive",
+    "status": "compressive",
+    "ratio": 2.1598864110358593,
+    "ci": [
+     1.9751540118512636,
+     2.2737039838344093
+    ],
+    "se": 0.07616070713855758,
+    "a_fe": 0.03999850366988246,
+    "a_ref": 0.018518799630161842,
+    "tau_a": 0.005480582268963724,
+    "tau_a_over_a_ref": 0.2959469500408341,
+    "margin": 1.8639394609950253,
+    "power": 1.0,
+    "share_mag": 0.4418690301557021,
+    "layers": [
+     1,
+     3,
+     5,
+     8
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     0.03657748138418386,
+     0.04210626849493017
+    ]
+   },
+   {
+    "key": "Llama-3.1-70B",
+    "family": "Llama",
+    "seen": false,
+    "role": "T1",
+    "verdict": "compressive magnitude",
+    "raw": "compressive",
+    "status": "compressive",
+    "ratio": 2.183454297241247,
+    "ci": [
+     2.0575023042467397,
+     2.384046965703973
+    ],
+    "se": 0.08330220955541662,
+    "a_fe": 0.04099178507312493,
+    "a_ref": 0.018773823260197053,
+    "tau_a": 0.010330097816979496,
+    "tau_a_over_a_ref": 0.5502394303924575,
+    "margin": 1.6332148668487896,
+    "power": 1.0,
+    "share_mag": 0.6058507447047994,
+    "layers": [
+     2,
+     8,
+     12,
+     20
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     0.03862718461737648,
+     0.04475767637813546
+    ]
+   },
+   {
+    "key": "Meta-Llama-3-8B",
+    "family": "Llama",
+    "seen": true,
+    "role": "seen",
+    "verdict": "compressive magnitude",
+    "raw": "compressive",
+    "status": "compressive",
+    "ratio": 2.1705824995407004,
+    "ci": [
+     1.979952887685873,
+     2.306379709601348
+    ],
+    "se": 0.08327214844782528,
+    "a_fe": 0.040227212624412784,
+    "a_ref": 0.018532911157684604,
+    "tau_a": 0.005170538768114173,
+    "tau_a_over_a_ref": 0.27899225999204275,
+    "margin": 1.8915902395486577,
+    "power": 1.0,
+    "share_mag": 0.46323798530432986,
+    "layers": [
+     1,
+     3,
+     5,
+     8
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     0.036694290963883366,
+     0.0427439302539282
+    ]
+   },
+   {
+    "key": "OLMo-2-0425-1B",
+    "family": "OLMo",
+    "seen": false,
+    "role": "T1",
+    "verdict": "compressive magnitude",
+    "raw": "compressive",
+    "status": "compressive",
+    "ratio": 1.8253927952450026,
+    "ci": [
+     1.6385111118600364,
+     1.9799129343271527
+    ],
+    "se": 0.08709230164977455,
+    "a_fe": 0.03416587812772245,
+    "a_ref": 0.01871700064595507,
+    "tau_a": 0.002007430182082679,
+    "tau_a_over_a_ref": 0.10725170234561617,
+    "margin": 1.7181410928993863,
+    "power": 1.0,
+    "share_mag": 0.3634728773578621,
+    "layers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     0.030668013539088865,
+     0.03705803167073612
+    ]
+   },
+   {
+    "key": "OLMo-2-1124-7B",
+    "family": "OLMo",
+    "seen": false,
+    "role": "T1",
+    "verdict": "compressive magnitude",
+    "raw": "compressive",
+    "status": "compressive",
+    "ratio": 1.7952203784166287,
+    "ci": [
+     1.5831529463007021,
+     1.9066713822856938
+    ],
+    "se": 0.08253021326147746,
+    "a_fe": 0.03338536683478984,
+    "a_ref": 0.01859680696374196,
+    "tau_a": 0.0025533767652755313,
+    "tau_a_over_a_ref": 0.13730189113936755,
+    "margin": 1.6579184872772612,
+    "power": 1.0,
+    "share_mag": 0.4601208191249692,
+    "layers": [
+     1,
+     3,
+     5,
+     8
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     0.0294415897364335,
+     0.0354579996396581
+    ]
+   },
+   {
+    "key": "OLMo-2-1124-13B",
+    "family": "OLMo",
+    "seen": false,
+    "role": "T1",
+    "verdict": "compressive magnitude",
+    "raw": "compressive",
+    "status": "compressive",
+    "ratio": 1.548562127202795,
+    "ci": [
+     1.4412360459813662,
+     1.7952370643562938
+    ],
+    "se": 0.09030638223850193,
+    "a_fe": 0.02869789828359548,
+    "a_ref": 0.01853196444590388,
+    "tau_a": 0.0034129740384158964,
+    "tau_a_over_a_ref": 0.1841668781730404,
+    "margin": 1.3643952490297546,
+    "power": 1.0,
+    "share_mag": 0.4629406717312564,
+    "layers": [
+     1,
+     4,
+     6,
+     10
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     0.02670893516228177,
+     0.033269269448619694
+    ]
+   },
+   {
+    "key": "Olmo-3-1125-32B",
+    "family": "OLMo",
+    "seen": false,
+    "role": "T1",
+    "verdict": "place-or-format (compressive component not identifiable here; power 0.00 at s_ref=0.5 with tau_a_place)",
+    "raw": "place",
+    "status": "non-compressive",
+    "ratio": 2.1402062182171018,
+    "ci": [
+     2.018353485234202,
+     2.3393986615186164
+    ],
+    "se": 0.08189927966439144,
+    "a_fe": 0.03998975310235878,
+    "a_ref": 0.018684999960271224,
+    "tau_a": 0.007499703903007604,
+    "tau_a_over_a_ref": 0.40137564457874053,
+    "margin": -0.5048164135091336,
+    "power": 0.0,
+    "share_mag": 0.5233159932119156,
+    "layers": [
+     2,
+     6,
+     10,
+     16
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     0.037712934791414354,
+     0.0437116638975339
+    ]
+   },
+   {
+    "key": "Olmo-3-1025-7B",
+    "family": "OLMo",
+    "seen": true,
+    "role": "seen",
+    "verdict": "compressive magnitude",
+    "raw": "compressive",
+    "status": "compressive",
+    "ratio": 1.5213264423905999,
+    "ci": [
+     1.393926413642107,
+     1.6139713346975997
+    ],
+    "se": 0.05613390843252364,
+    "a_fe": 0.028099557625855753,
+    "a_ref": 0.01847043267170216,
+    "tau_a": 0.0018118759172208018,
+    "tau_a_over_a_ref": 0.09809601915805184,
+    "margin": 1.4232304232325481,
+    "power": 1.0,
+    "share_mag": 0.416527840997731,
+    "layers": [
+     1,
+     3,
+     5,
+     8
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     0.025746423972483796,
+     0.02981074887158929
+    ]
+   },
+   {
+    "key": "pythia-160m",
+    "family": "Pythia",
+    "seen": false,
+    "role": "T1",
+    "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+    "raw": "neither",
+    "status": "non-compressive",
+    "ratio": 0.06589119027194475,
+    "ci": [
+     0.006104574971695789,
+     0.1275006312392404
+    ],
+    "se": 0.030968381700904237,
+    "a_fe": 0.0012091344188259517,
+    "a_ref": 0.01835047164629501,
+    "tau_a": 0.006897753519863912,
+    "tau_a_over_a_ref": 0.37588971296313134,
+    "margin": -0.3099985226911866,
+    "power": 1.0,
+    "share_mag": 0.16155475235047573,
+    "layers": [
+     1,
+     2,
+     3
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     0.00011202182993078573,
+     0.002339696718440397
+    ]
+   },
+   {
+    "key": "pythia-410m",
+    "family": "Pythia",
+    "seen": false,
+    "role": "T1",
+    "verdict": "compressive magnitude",
+    "raw": "compressive",
+    "status": "compressive",
+    "ratio": 0.39710699799153637,
+    "ci": [
+     0.34956556905407227,
+     0.5015953043979808
+    ],
+    "se": 0.03878309575099709,
+    "a_fe": 0.007440337306077009,
+    "a_ref": 0.018736354039864053,
+    "tau_a": 0.0058473722279125786,
+    "tau_a_over_a_ref": 0.3120869842377832,
+    "margin": 0.08502001375375318,
+    "power": 1.0,
+    "share_mag": 0.1975393717864487,
+    "layers": [
+     1,
+     2,
+     4,
+     6
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     0.006549584261943644,
+     0.009398067207933947
+    ]
+   },
+   {
+    "key": "pythia-1b",
+    "family": "Pythia",
+    "seen": false,
+    "role": "T1",
+    "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+    "raw": "neither",
+    "status": "non-compressive",
+    "ratio": 0.21245820522955053,
+    "ci": [
+     0.15610967957820007,
+     0.26622420172410166
+    ],
+    "se": 0.02809043932293408,
+    "a_fe": 0.00392794848224723,
+    "a_ref": 0.01848809970884992,
+    "tau_a": 0.0030494060244455647,
+    "tau_a_over_a_ref": 0.16493885647889864,
+    "margin": 0.04751934875065189,
+    "power": 1.0,
+    "share_mag": 0.17192628403766427,
+    "layers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     0.0028861713215583753,
+     0.004921979586384167
+    ]
+   },
+   {
+    "key": "pythia-2.8b",
+    "family": "Pythia",
+    "seen": false,
+    "role": "T1",
+    "verdict": "compressive magnitude",
+    "raw": "compressive",
+    "status": "compressive",
+    "ratio": 0.30836717661174307,
+    "ci": [
+     0.25555798482210135,
+     0.3653603901341275
+    ],
+    "se": 0.028010817681639332,
+    "a_fe": 0.005766842532403433,
+    "a_ref": 0.01870122039501082,
+    "tau_a": 0.0031144711968804865,
+    "tau_a_over_a_ref": 0.16653839327573383,
+    "margin": 0.14182878333600923,
+    "power": 1.0,
+    "share_mag": 0.24280465408574617,
+    "layers": [
+     1,
+     3,
+     5,
+     8
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     0.004779246197862947,
+     0.0068326851795054554
+    ]
+   },
+   {
+    "key": "pythia-6.9b",
+    "family": "Pythia",
+    "seen": false,
+    "role": "T1",
+    "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+    "raw": "neither",
+    "status": "non-compressive",
+    "ratio": 0.21370067413510163,
+    "ci": [
+     0.15494845688134315,
+     0.28951345674922896
+    ],
+    "se": 0.03432780608874638,
+    "a_fe": 0.003981496592924032,
+    "a_ref": 0.018631184057037314,
+    "tau_a": 0.0019606433441884626,
+    "tau_a_over_a_ref": 0.10523450029725268,
+    "margin": 0.10846617383784896,
+    "power": 1.0,
+    "share_mag": 0.2247020577063038,
+    "layers": [
+     1,
+     3,
+     5,
+     8
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     0.002886873219510214,
+     0.005393978499683996
+    ]
+   },
+   {
+    "key": "pythia-12b",
+    "family": "Pythia",
+    "seen": false,
+    "role": "T1",
+    "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+    "raw": "neither",
+    "status": "non-compressive",
+    "ratio": 0.23075132120460898,
+    "ci": [
+     0.13417840595252908,
+     0.35260500938663886
+    ],
+    "se": 0.05572107230461984,
+    "a_fe": 0.004317701089316159,
+    "a_ref": 0.018711490217157283,
+    "tau_a": 0.0018099073326244342,
+    "tau_a_over_a_ref": 0.09672705442588751,
+    "margin": 0.13402426677872145,
+    "power": 1.0,
+    "share_mag": 0.24816559891791656,
+    "layers": [
+     1,
+     3,
+     6,
+     9
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     0.0025106779303345063,
+     0.006597765183658745
+    ]
+   },
+   {
+    "key": "granite-4.1-3b-base",
+    "family": "Granite",
+    "seen": false,
+    "role": "T1",
+    "verdict": "compressive magnitude",
+    "raw": "compressive",
+    "status": "compressive",
+    "ratio": 1.4009346121014878,
+    "ci": [
+     1.1957808430078845,
+     1.6346161460097821
+    ],
+    "se": 0.11194778137803511,
+    "a_fe": 0.026047409442281618,
+    "a_ref": 0.018592880222445863,
+    "tau_a": 0.0027352802596743086,
+    "tau_a_over_a_ref": 0.1471143914740116,
+    "margin": 1.253820220627476,
+    "power": 1.0,
+    "share_mag": 0.35650550865425695,
+    "layers": [
+     1,
+     4,
+     6,
+     10
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     0.022233009986340938,
+     0.030392222212435958
+    ]
+   },
+   {
+    "key": "granite-4.1-8b-base",
+    "family": "Granite",
+    "seen": false,
+    "role": "T1",
+    "verdict": "compressive magnitude",
+    "raw": "compressive",
+    "status": "compressive",
+    "ratio": 1.335021540165232,
+    "ci": [
+     1.2276689547890183,
+     1.452081123928627
+    ],
+    "se": 0.05724800233153286,
+    "a_fe": 0.024863507322108333,
+    "a_ref": 0.018624049555807952,
+    "tau_a": 0.004582009552438502,
+    "tau_a_over_a_ref": 0.2460264905711439,
+    "margin": 1.0889950495940879,
+    "power": 1.0,
+    "share_mag": 0.2986288509374262,
+    "layers": [
+     1,
+     4,
+     6,
+     10
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     0.02286416745211763,
+     0.027043630811100058
+    ]
+   },
+   {
+    "key": "granite-4.1-30b-base",
+    "family": "Granite",
+    "seen": false,
+    "role": "T1",
+    "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+    "raw": "neither",
+    "status": "non-compressive",
+    "ratio": -0.05499414435744432,
+    "ci": [
+     -0.23379911862967662,
+     0.10069220511450537
+    ],
+    "se": 0.08532941932249541,
+    "a_fe": -0.001023928418790282,
+    "a_ref": 0.018618862621719787,
+    "tau_a": 0.0011203172790934578,
+    "tau_a_over_a_ref": 0.06017109110556273,
+    "margin": -0.11516523546300704,
+    "power": 1.0,
+    "share_mag": 0.15877418670845353,
+    "layers": [
+     2,
+     6,
+     10,
+     16
+    ],
+    "prereg_conformant": true,
+    "ci_a_fe": [
+     -0.004353073670845116,
+     0.001874774334105006
+    ]
+   }
+  ],
+  "N": 17,
+  "X": 11,
+  "composition": {
+   "Llama": 4,
+   "OLMo": 4,
+   "Pythia": 6,
+   "Granite": 3
+  },
+  "families": {
+   "Llama": {
+    "n": 4,
+    "x": 4
+   },
+   "OLMo": {
+    "n": 4,
+    "x": 3
+   },
+   "Pythia": {
+    "n": 6,
+    "x": 2
+   },
+   "Granite": {
+    "n": 3,
+    "x": 2
+   }
+  },
+  "unidentifiable": [],
+  "missing": [],
+  "exact_ci": [
+   0.3832836634434033,
+   0.8579025168897818
+  ],
+  "k": 15,
+  "table_row": {
+   "fams": [
+    4,
+    4,
+    6,
+    3
+   ],
+   "N": 17,
+   "k": 15,
+   "size_rho0.0": 0.0111904026329088,
+   "pow0.8_rho0.0": 0.2885118511284226,
+   "pow0.9_rho0.0": 0.730913518936004,
+   "pow0.95_rho0.0": 0.9323736006965038,
+   "size_rho0.2": 0.037647650349854435,
+   "pow0.8_rho0.2": 0.3318362383893672,
+   "pow0.9_rho0.2": 0.6688269510127247,
+   "pow0.95_rho0.2": 0.8509600676616088,
+   "size_rho0.4": 0.06685573846854564,
+   "pow0.8_rho0.4": 0.3541816318027523,
+   "pow0.9_rho0.4": 0.6429756316712308,
+   "pow0.95_rho0.4": 0.8174929903075342
+  },
+  "family_majority_clause": false,
+  "claim": false,
+  "reading": "no claim (descriptive count)"
+ },
+ "hs2": {
+  "m555": {
+   "primary": {
+    "n": 19,
+    "rank": 8,
+    "df": 11,
+    "b": -0.14513743654992545,
+    "se": 0.190540503671423,
+    "ci": [
+     -0.5645142575271138,
+     0.2742393844272629
+    ],
+    "se_unit": 0.5031090812595771,
+    "sigma": 0.3787260273545219,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -1.6269914840780688,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 5,
+      "within_ss_log10_params": 0.5314295257572819,
+      "slope": -0.033779925595252246,
+      "eligible": true
+     },
+     "OLMo": {
+      "n": 5,
+      "within_ss_log10_params": 0.703250650717353,
+      "slope": 0.11514792455166234,
+      "eligible": true
+     },
+     "Pythia": {
+      "n": 6,
+      "within_ss_log10_params": 2.280677644478552,
+      "slope": 0.0315254453132488,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.5314295257572819,
+      "OLMo": 0.703250650717353,
+      "Pythia": 2.280677644478552
+     },
+     "total": 3.9507148692088307,
+     "share": {
+      "Granite": 0.11019703083326497,
+      "Llama": 0.13451477602171422,
+      "OLMo": 0.17800592399070952,
+      "Pythia": 0.5772822691543114
+     }
+    },
+    "trend_language": false
+   },
+   "plus_log10_d_and_L": {
+    "n": 19,
+    "rank": 10,
+    "df": 9,
+    "b": -2.9513100263599865,
+    "se": 1.2438735272074657,
+    "ci": [
+     -5.765147435547423,
+     -0.13747261717255022
+    ],
+    "se_unit": 3.7679017005076267,
+    "sigma": 0.3301236672495692,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -1.6269914840780688,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 5,
+      "within_ss_log10_params": 0.5314295257572819,
+      "slope": -0.033779925595252246,
+      "eligible": true
+     },
+     "OLMo": {
+      "n": 5,
+      "within_ss_log10_params": 0.703250650717353,
+      "slope": 0.11514792455166234,
+      "eligible": true
+     },
+     "Pythia": {
+      "n": 6,
+      "within_ss_log10_params": 2.280677644478552,
+      "slope": 0.0315254453132488,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.5314295257572819,
+      "OLMo": 0.703250650717353,
+      "Pythia": 2.280677644478552
+     },
+     "total": 3.9507148692088307,
+     "share": {
+      "Granite": 0.11019703083326497,
+      "Llama": 0.13451477602171422,
+      "OLMo": 0.17800592399070952,
+      "Pythia": 0.5772822691543114
+     }
+    },
+    "trend_language": false
+   },
+   "drop_D_models": {
+    "n": 17,
+    "rank": 7,
+    "df": 10,
+    "b": -0.14084688736173054,
+    "se": 0.20184437851929132,
+    "ci": [
+     -0.5905841891955872,
+     0.3088904144721262
+    ],
+    "se_unit": 0.508680488883945,
+    "sigma": 0.39679992240736783,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -1.6269914840780688,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 3,
+      "within_ss_log10_params": 0.4453617342112978,
+      "slope": 0.024971761879553404,
+      "eligible": false
+     },
+     "OLMo": {
+      "n": 5,
+      "within_ss_log10_params": 0.703250650717353,
+      "slope": 0.11514792455166234,
+      "eligible": true
+     },
+     "Pythia": {
+      "n": 6,
+      "within_ss_log10_params": 2.280677644478552,
+      "slope": 0.0315254453132488,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.4453617342112978,
+      "OLMo": 0.703250650717353,
+      "Pythia": 2.280677644478552
+     },
+     "total": 3.864647077662847,
+     "share": {
+      "Granite": 0.11265117862170404,
+      "Llama": 0.11523994953780649,
+      "OLMo": 0.1819702126960181,
+      "Pythia": 0.5901386591444714
+     }
+    },
+    "trend_language": false
+   },
+   "drop_llama_70B": {
+    "n": 18,
+    "rank": 8,
+    "df": 10,
+    "b": -0.16675013139125763,
+    "se": 0.2111773316955901,
+    "ci": [
+     -0.6372825488009943,
+     0.3037822860184791
+    ],
+    "se_unit": 0.5341141848372377,
+    "sigma": 0.39537862444140637,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -1.6269914840780688,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 4,
+      "within_ss_log10_params": 0.08606779154598408,
+      "slope": -0.3377932266410895,
+      "eligible": false
+     },
+     "OLMo": {
+      "n": 5,
+      "within_ss_log10_params": 0.703250650717353,
+      "slope": 0.11514792455166234,
+      "eligible": true
+     },
+     "Pythia": {
+      "n": 6,
+      "within_ss_log10_params": 2.280677644478552,
+      "slope": 0.0315254453132488,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.08606779154598408,
+      "OLMo": 0.703250650717353,
+      "Pythia": 2.280677644478552
+     },
+     "total": 3.505353134997533,
+     "share": {
+      "Granite": 0.12419777166215532,
+      "Llama": 0.024553244204323126,
+      "OLMo": 0.20062191272430757,
+      "Pythia": 0.650627071409214
+     }
+    },
+    "trend_language": false
+   },
+   "new_only": {
+    "n": 17,
+    "rank": 7,
+    "df": 10,
+    "b": -0.2065239473654324,
+    "se": 0.18707478082916307,
+    "ci": [
+     -0.6233525347577076,
+     0.2103046400268428
+    ],
+    "se_unit": 0.5168981920551976,
+    "sigma": 0.3619180405436319,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -1.6269914840780688,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 4,
+      "within_ss_log10_params": 0.5314295257572819,
+      "slope": -0.033779925595252246,
+      "eligible": true
+     },
+     "OLMo": {
+      "n": 4,
+      "within_ss_log10_params": 0.495278496483053,
+      "slope": -0.2394441082855884,
+      "eligible": true
+     },
+     "Pythia": {
+      "n": 6,
+      "within_ss_log10_params": 2.280677644478552,
+      "slope": 0.0315254453132488,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.5314295257572819,
+      "OLMo": 0.495278496483053,
+      "Pythia": 2.280677644478552
+     },
+     "total": 3.742742714974531,
+     "share": {
+      "Granite": 0.11632032480186298,
+      "Llama": 0.14198932874307876,
+      "OLMo": 0.1323303615023998,
+      "Pythia": 0.6093599849526584
+     }
+    },
+    "trend_language": false
+   }
+  },
+  "g999": {
+   "primary": {
+    "n": 13,
+    "rank": 7,
+    "df": 6,
+    "b": -0.11463997183709651,
+    "se": 0.2814423295351064,
+    "ci": [
+     -0.8033045433903989,
+     0.5740245997162059
+    ],
+    "se_unit": 0.7738146083186984,
+    "sigma": 0.363707697566745,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -1.0489925467401793,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 5,
+      "within_ss_log10_params": 0.5314295257572819,
+      "slope": 0.16002056795569208,
+      "eligible": true
+     },
+     "OLMo": {
+      "n": 5,
+      "within_ss_log10_params": 0.703250650717353,
+      "slope": 0.2562295870712408,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.5314295257572819,
+      "OLMo": 0.703250650717353
+     },
+     "total": 1.6700372247302788,
+     "share": {
+      "Granite": 0.260687032485732,
+      "Llama": 0.318214179832495,
+      "OLMo": 0.42109878768177295
+     }
+    },
+    "trend_language": false
+   },
+   "plus_log10_d_and_L": {
+    "n": 13,
+    "rank": 9,
+    "df": 4,
+    "b": -2.722785827207501,
+    "se": 1.1834962897408234,
+    "ci": [
+     -6.008698307878159,
+     0.5631266534631574
+    ],
+    "se_unit": 4.036664093995881,
+    "sigma": 0.2931867161057942,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -1.0489925467401793,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 5,
+      "within_ss_log10_params": 0.5314295257572819,
+      "slope": 0.16002056795569208,
+      "eligible": true
+     },
+     "OLMo": {
+      "n": 5,
+      "within_ss_log10_params": 0.703250650717353,
+      "slope": 0.2562295870712408,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.5314295257572819,
+      "OLMo": 0.703250650717353
+     },
+     "total": 1.6700372247302788,
+     "share": {
+      "Granite": 0.260687032485732,
+      "Llama": 0.318214179832495,
+      "OLMo": 0.42109878768177295
+     }
+    },
+    "trend_language": false
+   },
+   "drop_D_models": {
+    "n": 11,
+    "rank": 6,
+    "df": 5,
+    "b": -0.08792289697350078,
+    "se": 0.312164156596906,
+    "ci": [
+     -0.8903664076582374,
+     0.7145206137112359
+    ],
+    "se_unit": 0.7945598241443346,
+    "sigma": 0.39287684465178835,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -1.0489925467401793,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 3,
+      "within_ss_log10_params": 0.4453617342112978,
+      "slope": 0.3081214283262759,
+      "eligible": false
+     },
+     "OLMo": {
+      "n": 5,
+      "within_ss_log10_params": 0.703250650717353,
+      "slope": 0.2562295870712408,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.4453617342112978,
+      "OLMo": 0.703250650717353
+     },
+     "total": 1.5839694331842948,
+     "share": {
+      "Granite": 0.27485192525491753,
+      "Llama": 0.28116813675878555,
+      "OLMo": 0.44397993798629687
+     }
+    },
+    "trend_language": false
+   },
+   "drop_llama_70B": {
+    "n": 12,
+    "rank": 7,
+    "df": 5,
+    "b": -0.26838008649764755,
+    "se": 0.3345021450521702,
+    "ci": [
+     -1.12824522455014,
+     0.5914850515548449
+    ],
+    "se_unit": 0.9036275988830775,
+    "sigma": 0.37017699046114705,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -1.0489925467401793,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 4,
+      "within_ss_log10_params": 0.08606779154598408,
+      "slope": -0.6063341255720069,
+      "eligible": false
+     },
+     "OLMo": {
+      "n": 5,
+      "within_ss_log10_params": 0.703250650717353,
+      "slope": 0.2562295870712408,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.08606779154598408,
+      "OLMo": 0.703250650717353
+     },
+     "total": 1.224675490518981,
+     "share": {
+      "Granite": 0.355487679492265,
+      "Llama": 0.07027803872314871,
+      "OLMo": 0.5742342817845864
+     }
+    },
+    "trend_language": false
+   },
+   "new_only": {
+    "n": 11,
+    "rank": 6,
+    "df": 5,
+    "b": -0.20610281198124525,
+    "se": 0.30844341593700964,
+    "ci": [
+     -0.9989818543105388,
+     0.5867762303480483
+    ],
+    "se_unit": 0.8270212127048496,
+    "sigma": 0.3729570792122935,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -1.0489925467401793,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 4,
+      "within_ss_log10_params": 0.5314295257572819,
+      "slope": 0.16002056795569208,
+      "eligible": true
+     },
+     "OLMo": {
+      "n": 4,
+      "within_ss_log10_params": 0.495278496483053,
+      "slope": 0.1419623957457584,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.5314295257572819,
+      "OLMo": 0.495278496483053
+     },
+     "total": 1.4620650704959788,
+     "share": {
+      "Granite": 0.2977685857086764,
+      "Llama": 0.3634787099981837,
+      "OLMo": 0.33875270429313986
+     }
+    },
+    "trend_language": false
+   }
+  },
+  "grid_reading": "grids agree",
+  "share_mag_m555": {
+   "primary": {
+    "n": 19,
+    "rank": 8,
+    "df": 11,
+    "b": 0.04536224270500182,
+    "se": 0.03209762095880703,
+    "ci": [
+     -0.025284144699578792,
+     0.11600863010958243
+    ],
+    "se_unit": 0.5031090812595771,
+    "sigma": 0.06379853227544184,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -0.21557616866847001,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 5,
+      "within_ss_log10_params": 0.5314295257572819,
+      "slope": 0.1450260355797128,
+      "eligible": true
+     },
+     "OLMo": {
+      "n": 5,
+      "within_ss_log10_params": 0.703250650717353,
+      "slope": 0.1265411638150696,
+      "eligible": true
+     },
+     "Pythia": {
+      "n": 6,
+      "within_ss_log10_params": 2.280677644478552,
+      "slope": 0.04691790546290893,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.5314295257572819,
+      "OLMo": 0.703250650717353,
+      "Pythia": 2.280677644478552
+     },
+     "total": 3.9507148692088307,
+     "share": {
+      "Granite": 0.11019703083326497,
+      "Llama": 0.13451477602171422,
+      "OLMo": 0.17800592399070952,
+      "Pythia": 0.5772822691543114
+     }
+    },
+    "trend_language": false
+   },
+   "plus_log10_d_and_L": {
+    "n": 19,
+    "rank": 10,
+    "df": 9,
+    "b": -0.5804285899689587,
+    "se": 0.15687992032578127,
+    "ci": [
+     -0.9353156254331365,
+     -0.22554155450478097
+    ],
+    "se_unit": 3.7679017005076267,
+    "sigma": 0.04163588458389076,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -0.21557616866847001,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 5,
+      "within_ss_log10_params": 0.5314295257572819,
+      "slope": 0.1450260355797128,
+      "eligible": true
+     },
+     "OLMo": {
+      "n": 5,
+      "within_ss_log10_params": 0.703250650717353,
+      "slope": 0.1265411638150696,
+      "eligible": true
+     },
+     "Pythia": {
+      "n": 6,
+      "within_ss_log10_params": 2.280677644478552,
+      "slope": 0.04691790546290893,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.5314295257572819,
+      "OLMo": 0.703250650717353,
+      "Pythia": 2.280677644478552
+     },
+     "total": 3.9507148692088307,
+     "share": {
+      "Granite": 0.11019703083326497,
+      "Llama": 0.13451477602171422,
+      "OLMo": 0.17800592399070952,
+      "Pythia": 0.5772822691543114
+     }
+    },
+    "trend_language": false
+   },
+   "drop_D_models": {
+    "n": 17,
+    "rank": 7,
+    "df": 10,
+    "b": 0.04645278543492949,
+    "se": 0.03395677745314599,
+    "ci": [
+     -0.029207629696676618,
+     0.1221132005665356
+    ],
+    "se_unit": 0.508680488883945,
+    "sigma": 0.06675462927160393,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -0.21557616866847001,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 3,
+      "within_ss_log10_params": 0.4453617342112978,
+      "slope": 0.1737496648038319,
+      "eligible": false
+     },
+     "OLMo": {
+      "n": 5,
+      "within_ss_log10_params": 0.703250650717353,
+      "slope": 0.1265411638150696,
+      "eligible": true
+     },
+     "Pythia": {
+      "n": 6,
+      "within_ss_log10_params": 2.280677644478552,
+      "slope": 0.04691790546290893,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.4453617342112978,
+      "OLMo": 0.703250650717353,
+      "Pythia": 2.280677644478552
+     },
+     "total": 3.864647077662847,
+     "share": {
+      "Granite": 0.11265117862170404,
+      "Llama": 0.11523994953780649,
+      "OLMo": 0.1819702126960181,
+      "Pythia": 0.5901386591444714
+     }
+    },
+    "trend_language": false
+   },
+   "drop_llama_70B": {
+    "n": 18,
+    "rank": 8,
+    "df": 10,
+    "b": 0.02905037832079256,
+    "se": 0.032268207716751235,
+    "ci": [
+     -0.042847668976864164,
+     0.10094842561844929
+    ],
+    "se_unit": 0.5341141848372377,
+    "sigma": 0.060414436899076975,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -0.21557616866847001,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 4,
+      "within_ss_log10_params": 0.08606779154598408,
+      "slope": -0.0036057010352705953,
+      "eligible": false
+     },
+     "OLMo": {
+      "n": 5,
+      "within_ss_log10_params": 0.703250650717353,
+      "slope": 0.1265411638150696,
+      "eligible": true
+     },
+     "Pythia": {
+      "n": 6,
+      "within_ss_log10_params": 2.280677644478552,
+      "slope": 0.04691790546290893,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.08606779154598408,
+      "OLMo": 0.703250650717353,
+      "Pythia": 2.280677644478552
+     },
+     "total": 3.505353134997533,
+     "share": {
+      "Granite": 0.12419777166215532,
+      "Llama": 0.024553244204323126,
+      "OLMo": 0.20062191272430757,
+      "Pythia": 0.650627071409214
+     }
+    },
+    "trend_language": false
+   },
+   "new_only": {
+    "n": 17,
+    "rank": 7,
+    "df": 10,
+    "b": 0.038682180084807144,
+    "se": 0.033338985528654705,
+    "ci": [
+     -0.03560170885739655,
+     0.11296606902701084
+    ],
+    "se_unit": 0.5168981920551976,
+    "sigma": 0.06449816625610205,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -0.21557616866847001,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 4,
+      "within_ss_log10_params": 0.5314295257572819,
+      "slope": 0.1450260355797128,
+      "eligible": true
+     },
+     "OLMo": {
+      "n": 4,
+      "within_ss_log10_params": 0.495278496483053,
+      "slope": 0.11014876910525835,
+      "eligible": true
+     },
+     "Pythia": {
+      "n": 6,
+      "within_ss_log10_params": 2.280677644478552,
+      "slope": 0.04691790546290893,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.5314295257572819,
+      "OLMo": 0.495278496483053,
+      "Pythia": 2.280677644478552
+     },
+     "total": 3.742742714974531,
+     "share": {
+      "Granite": 0.11632032480186298,
+      "Llama": 0.14198932874307876,
+      "OLMo": 0.1323303615023998,
+      "Pythia": 0.6093599849526584
+     }
+    },
+    "trend_language": false
+   }
+  },
+  "share_mag_g999": {
+   "primary": {
+    "n": 13,
+    "rank": 7,
+    "df": 6,
+    "b": 0.0615679147904665,
+    "se": 0.07701160754227464,
+    "ci": [
+     -0.12687270038045137,
+     0.25000852996138434
+    ],
+    "se_unit": 0.7738146083186984,
+    "sigma": 0.09952203888939393,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -0.23850674240144462,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 5,
+      "within_ss_log10_params": 0.5314295257572819,
+      "slope": 0.1554212637747989,
+      "eligible": true
+     },
+     "OLMo": {
+      "n": 5,
+      "within_ss_log10_params": 0.703250650717353,
+      "slope": 0.17641057606285346,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.5314295257572819,
+      "OLMo": 0.703250650717353
+     },
+     "total": 1.6700372247302788,
+     "share": {
+      "Granite": 0.260687032485732,
+      "Llama": 0.318214179832495,
+      "OLMo": 0.42109878768177295
+     }
+    },
+    "trend_language": false
+   },
+   "plus_log10_d_and_L": {
+    "n": 13,
+    "rank": 9,
+    "df": 4,
+    "b": -0.7233639233623229,
+    "se": 0.284695987496439,
+    "ci": [
+     -1.5138067043162633,
+     0.06707885759161736
+    ],
+    "se_unit": 4.036664093995881,
+    "sigma": 0.07052753978709665,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -0.23850674240144462,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 5,
+      "within_ss_log10_params": 0.5314295257572819,
+      "slope": 0.1554212637747989,
+      "eligible": true
+     },
+     "OLMo": {
+      "n": 5,
+      "within_ss_log10_params": 0.703250650717353,
+      "slope": 0.17641057606285346,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.5314295257572819,
+      "OLMo": 0.703250650717353
+     },
+     "total": 1.6700372247302788,
+     "share": {
+      "Granite": 0.260687032485732,
+      "Llama": 0.318214179832495,
+      "OLMo": 0.42109878768177295
+     }
+    },
+    "trend_language": false
+   },
+   "drop_D_models": {
+    "n": 11,
+    "rank": 6,
+    "df": 5,
+    "b": 0.06639257447464496,
+    "se": 0.08610065961989923,
+    "ci": [
+     -0.1549362171805731,
+     0.28772136612986304
+    ],
+    "se_unit": 0.7945598241443346,
+    "sigma": 0.10836271480580012,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -0.23850674240144462,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 3,
+      "within_ss_log10_params": 0.4453617342112978,
+      "slope": 0.19071810841585748,
+      "eligible": false
+     },
+     "OLMo": {
+      "n": 5,
+      "within_ss_log10_params": 0.703250650717353,
+      "slope": 0.17641057606285346,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.4453617342112978,
+      "OLMo": 0.703250650717353
+     },
+     "total": 1.5839694331842948,
+     "share": {
+      "Granite": 0.27485192525491753,
+      "Llama": 0.28116813675878555,
+      "OLMo": 0.44397993798629687
+     }
+    },
+    "trend_language": false
+   },
+   "drop_llama_70B": {
+    "n": 12,
+    "rank": 7,
+    "df": 5,
+    "b": 0.014601551331723833,
+    "se": 0.08972603231018061,
+    "ci": [
+     -0.2160465575085435,
+     0.24524966017199118
+    ],
+    "se_unit": 0.9036275988830775,
+    "sigma": 0.09929536506087888,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -0.23850674240144462,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 4,
+      "within_ss_log10_params": 0.08606779154598408,
+      "slope": -0.02722387744658165,
+      "eligible": false
+     },
+     "OLMo": {
+      "n": 5,
+      "within_ss_log10_params": 0.703250650717353,
+      "slope": 0.17641057606285346,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.08606779154598408,
+      "OLMo": 0.703250650717353
+     },
+     "total": 1.224675490518981,
+     "share": {
+      "Granite": 0.355487679492265,
+      "Llama": 0.07027803872314871,
+      "OLMo": 0.5742342817845864
+     }
+    },
+    "trend_language": false
+   },
+   "new_only": {
+    "n": 11,
+    "rank": 6,
+    "df": 5,
+    "b": 0.03276683812823855,
+    "se": 0.08244453715021237,
+    "ci": [
+     -0.1791635915175407,
+     0.2446972677740178
+    ],
+    "se_unit": 0.8270212127048496,
+    "sigma": 0.09968853988710866,
+    "within_family": {
+     "Granite": {
+      "n": 3,
+      "within_ss_log10_params": 0.4353570482556439,
+      "slope": -0.23850674240144462,
+      "eligible": true
+     },
+     "Llama": {
+      "n": 4,
+      "within_ss_log10_params": 0.5314295257572819,
+      "slope": 0.1554212637747989,
+      "eligible": true
+     },
+     "OLMo": {
+      "n": 4,
+      "within_ss_log10_params": 0.495278496483053,
+      "slope": 0.1396131526998,
+      "eligible": true
+     }
+    },
+    "leverage": {
+     "ss": {
+      "Granite": 0.4353570482556439,
+      "Llama": 0.5314295257572819,
+      "OLMo": 0.495278496483053
+     },
+     "total": 1.4620650704959788,
+     "share": {
+      "Granite": 0.2977685857086764,
+      "Llama": 0.3634787099981837,
+      "OLMo": 0.33875270429313986
+     }
+    },
+    "trend_language": false
+   }
+  }
+ },
+ "hs3": {
+  "Llama-3.2-1B": {
+   "R100": 2.4294329117025213,
+   "S_round": 0.41819519038179154,
+   "S_ci": [
+    0.3164634500582825,
+    0.5500584922095285
+   ],
+   "tH": 3.6077052198824,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "Llama-3.2-3B": {
+   "R100": 2.414895392195219,
+   "S_round": 0.3071368029279472,
+   "S_ci": [
+    0.2730085155614099,
+    0.3456098175317308
+   ],
+   "tH": 3.459370528792106,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "Llama-3.1-8B": {
+   "R100": 2.390302519950732,
+   "S_round": 0.34092916404177087,
+   "S_ci": [
+    0.296956919587955,
+    0.4056084252843611
+   ],
+   "tH": 3.877138300339656,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "Llama-3.1-70B": {
+   "R100": 2.3860210039496885,
+   "S_round": 0.2418425561196358,
+   "S_ci": [
+    0.19972264499510226,
+    0.3025096640468594
+   ],
+   "tH": 2.734631963195355,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "Meta-Llama-3-8B": {
+   "R100": 2.4774011352521668,
+   "S_round": 0.35811396505013926,
+   "S_ci": [
+    0.31548493057159,
+    0.4156550832622091
+   ],
+   "tH": 3.6412867166696334,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "Meta-Llama-3-8B-Instruct": {
+   "R100": 2.2276103729008647,
+   "S_round": 0.3051545017545575,
+   "S_ci": [
+    0.27745542514161947,
+    0.3346285616824964
+   ],
+   "tH": 3.8670729330772824,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "OLMo-2-0425-1B": {
+   "R100": 2.153677046038417,
+   "S_round": 0.295042754526034,
+   "S_ci": [
+    0.2534035975965004,
+    0.34264904779871685
+   ],
+   "tH": 2.609182643282622,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "OLMo-2-1124-7B": {
+   "R100": 2.110532763192518,
+   "S_round": 0.3130110098320081,
+   "S_ci": [
+    0.27537152678840887,
+    0.3519422483810325
+   ],
+   "tH": 4.8228088903608475,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "OLMo-2-1124-13B": {
+   "R100": 2.2328845799311328,
+   "S_round": 0.21864205729480257,
+   "S_ci": [
+    0.18857088510230252,
+    0.2585342431332733
+   ],
+   "tH": 3.7194735239054375,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "Olmo-3-1125-32B": {
+   "R100": 2.451731542737022,
+   "S_round": 0.31712823546534485,
+   "S_ci": [
+    0.2920599690591531,
+    0.3394141133761428
+   ],
+   "tH": 4.410580827567146,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "Olmo-3-1025-7B": {
+   "R100": 2.178379846531793,
+   "S_round": 0.36632833889793553,
+   "S_ci": [
+    0.33171695156281805,
+    0.3967743015537128
+   ],
+   "tH": 3.1430286602542914,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "Olmo-3-7B-Instruct": {
+   "R100": 1.949456981173633,
+   "S_round": 0.3037375158041282,
+   "S_ci": [
+    0.2748813084725241,
+    0.32674183931233924
+   ],
+   "tH": 3.037188331528242,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "pythia-160m": {
+   "R100": 1.5861943492929311,
+   "S_round": 0.034962408899616826,
+   "S_ci": [
+    -0.06868477097527736,
+    0.11742900680860144
+   ],
+   "tH": 0.4399238469681224,
+   "df": 3,
+   "tcrit": 2.3533634348018233,
+   "nN": 313,
+   "pN": 0.0031847133757961785,
+   "present": false,
+   "weakly_present": false,
+   "t_ok": false
+  },
+  "pythia-410m": {
+   "R100": 1.6154850364374136,
+   "S_round": 0.1798640151310565,
+   "S_ci": [
+    0.09581988303555347,
+    0.27011406190589976
+   ],
+   "tH": 3.6080637609006403,
+   "df": 3,
+   "tcrit": 2.3533634348018233,
+   "nN": 313,
+   "pN": 0.0031847133757961785,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "pythia-1b": {
+   "R100": 1.4417120128538705,
+   "S_round": 0.07239838292619155,
+   "S_ci": [
+    0.03095131575389701,
+    0.12008203543913287
+   ],
+   "tH": 1.2255731125006797,
+   "df": 3,
+   "tcrit": 2.3533634348018233,
+   "nN": 313,
+   "pN": 0.0031847133757961785,
+   "present": false,
+   "weakly_present": true,
+   "t_ok": false
+  },
+  "pythia-2.8b": {
+   "R100": 1.5563447381167295,
+   "S_round": 0.07114964880633196,
+   "S_ci": [
+    0.03866372128970551,
+    0.12609632199310747
+   ],
+   "tH": 4.187572969896299,
+   "df": 3,
+   "tcrit": 2.3533634348018233,
+   "nN": 313,
+   "pN": 0.0031847133757961785,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "pythia-6.9b": {
+   "R100": 1.5790133585962531,
+   "S_round": 0.13428669657698983,
+   "S_ci": [
+    0.08354834890219115,
+    0.21687852860251391
+   ],
+   "tH": 1.7466573142183008,
+   "df": 3,
+   "tcrit": 2.3533634348018233,
+   "nN": 313,
+   "pN": 0.0031847133757961785,
+   "present": false,
+   "weakly_present": true,
+   "t_ok": false
+  },
+  "pythia-12b": {
+   "R100": 1.5963532929043232,
+   "S_round": 0.07772880979806512,
+   "S_ci": [
+    0.022402360927777285,
+    0.13918505923676353
+   ],
+   "tH": 1.3694703903973948,
+   "df": 3,
+   "tcrit": 2.3533634348018233,
+   "nN": 313,
+   "pN": 0.0031847133757961785,
+   "present": false,
+   "weakly_present": true,
+   "t_ok": false
+  },
+  "granite-4.1-3b-base": {
+   "R100": 2.4194549744806477,
+   "S_round": 0.32699892250658313,
+   "S_ci": [
+    0.2555766602410307,
+    0.38176719035279433
+   ],
+   "tH": 3.2041490766942866,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "granite-4.1-8b-base": {
+   "R100": 1.924515611285136,
+   "S_round": 0.27948615680763533,
+   "S_ci": [
+    0.2398748798633605,
+    0.3104012399805003
+   ],
+   "tH": 2.646227859532782,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "granite-4.1-30b-base": {
+   "R100": 1.7203012626441034,
+   "S_round": 0.16702179939657935,
+   "S_ci": [
+    0.13371353550613727,
+    0.1948090002283055
+   ],
+   "tH": 0.6090541656889921,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.026627218934911243,
+   "present": false,
+   "weakly_present": true,
+   "t_ok": false
+  },
+  "Phi-4-mini-instruct": {
+   "R100": 2.0683810314444773,
+   "S_round": 0.19769912226807407,
+   "S_ci": [
+    0.16173298230319916,
+    0.24493291563190914
+   ],
+   "tH": 2.079734649988499,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "phi-4": {
+   "R100": 1.8764204468304444,
+   "S_round": 0.39788020922346834,
+   "S_ci": [
+    0.2638751434672949,
+    0.5821187587935697
+   ],
+   "tH": 1.5952274897677143,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.023668639053254437,
+   "present": false,
+   "weakly_present": true,
+   "t_ok": false
+  },
+  "Qwen2.5-0.5B": {
+   "R100": 3.3816450844247554,
+   "S_round": 0.19478762845482378,
+   "S_ci": [
+    0.1567061378283643,
+    0.22926743230464075
+   ],
+   "tH": 4.542549663663344,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "Qwen2.5-1.5B": {
+   "R100": 2.91455968007284,
+   "S_round": 0.17054076997650924,
+   "S_ci": [
+    0.13252980987088372,
+    0.20779291969514732
+   ],
+   "tH": 5.969731566988699,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "Qwen2.5-3B": {
+   "R100": 2.5025512246748094,
+   "S_round": 0.10908457750352174,
+   "S_ci": [
+    0.07892290545601388,
+    0.14220619372155746
+   ],
+   "tH": 5.863174931048462,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "Qwen2.5-7B": {
+   "R100": 2.21903007824822,
+   "S_round": 0.1727034200341958,
+   "S_ci": [
+    0.15193620232654273,
+    0.1929477646451977
+   ],
+   "tH": 9.082497944262832,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "Qwen2.5-14B": {
+   "R100": 3.0574602488434057,
+   "S_round": 0.22689971118326357,
+   "S_ci": [
+    0.19506195198160647,
+    0.2626113129044912
+   ],
+   "tH": 5.852900709663231,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "Qwen2.5-32B": {
+   "R100": 2.852048306674419,
+   "S_round": 0.12337229116937332,
+   "S_ci": [
+    0.10168457108203051,
+    0.1439716302552303
+   ],
+   "tH": 1.7643185244414459,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": false,
+   "weakly_present": true,
+   "t_ok": false
+  },
+  "Qwen2.5-7B-Instruct": {
+   "R100": 2.2363107522625736,
+   "S_round": 0.18314944791569499,
+   "S_ci": [
+    0.16349265979685385,
+    0.20139272546332007
+   ],
+   "tH": 9.110943381143079,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "Falcon3-1B-Base": {
+   "R100": 2.6908670390560383,
+   "S_round": 0.18142510167409232,
+   "S_ci": [
+    0.15685384696339705,
+    0.21099665256575018
+   ],
+   "tH": 5.292313275822251,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "Falcon3-3B-Base": {
+   "R100": 2.9915370828210435,
+   "S_round": 0.2608557232437876,
+   "S_ci": [
+    0.2244911106725866,
+    0.30411316685079504
+   ],
+   "tH": 5.633108825064622,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "Falcon3-7B-Base": {
+   "R100": 2.8369624114254095,
+   "S_round": 0.13426201667737914,
+   "S_ci": [
+    0.10090127807626038,
+    0.17422441083799176
+   ],
+   "tH": 1.946729222470548,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  },
+  "Falcon3-10B-Base": {
+   "R100": 2.6988661336867916,
+   "S_round": 0.2284411652467372,
+   "S_ci": [
+    0.1860941759411321,
+    0.2785655661482993
+   ],
+   "tH": 4.48948029130936,
+   "df": 7,
+   "tcrit": 1.8945786050900058,
+   "nN": 675,
+   "pN": 0.0014792899408284023,
+   "present": true,
+   "weakly_present": true,
+   "t_ok": true
+  }
+ },
+ "hs3_tally": {
+  "X": 10,
+  "N": 11,
+  "exact_ci": [
+   0.5872200830116173,
+   0.9977010277861846
+  ],
+  "by_family": {
+   "Llama": [
+    4,
+    4
+   ],
+   "OLMo": [
+    4,
+    4
+   ],
+   "Granite": [
+    2,
+    3
+   ]
+  }
+ },
+ "hs5": [
+  {
+   "base": "Meta-Llama-3-8B",
+   "instruct": "Meta-Llama-3-8B-Instruct",
+   "delta_ratio": {
+    "value": -0.07711363439118557,
+    "ci": [
+     -0.18879242950600358,
+     0.055293450103625144
+    ],
+    "method": "paired context bootstrap (M555 roots)"
+   },
+   "delta_S_round": {
+    "value": -0.052959463295581766,
+    "ci": [
+     -0.09522468642584532,
+     -0.01810464930732152
+    ],
+    "method": "paired context bootstrap (G999 roots)"
+   },
+   "grids": {
+    "ratio": "M555",
+    "S_round": "G999"
+   }
+  },
+  {
+   "base": "Olmo-3-1025-7B",
+   "instruct": "Olmo-3-7B-Instruct",
+   "delta_ratio": {
+    "value": -0.261289527825981,
+    "ci": [
+     -0.3268306063621219,
+     -0.19558794407815372
+    ],
+    "method": "paired context bootstrap (M555 roots)"
+   },
+   "delta_S_round": {
+    "value": -0.06259082309380731,
+    "ci": [
+     -0.08469555585644924,
+     -0.04436481411828921
+    ],
+    "method": "paired context bootstrap (G999 roots)"
+   },
+   "grids": {
+    "ratio": "M555",
+    "S_round": "G999"
+   }
+  },
+  {
+   "base": "Qwen2.5-7B",
+   "instruct": "Qwen2.5-7B-Instruct",
+   "delta_ratio": {
+    "value": -0.008713636673812308,
+    "ci": [
+     -0.03198519548157029,
+     0.012262756934916146
+    ],
+    "method": "paired context bootstrap (M555 roots)"
+   },
+   "delta_S_round": {
+    "value": 0.010446027881499176,
+    "ci": [
+     0.0059426279318281015,
+     0.014811776176149448
+    ],
+    "method": "paired context bootstrap (G999 roots)"
+   },
+   "grids": {
+    "ratio": "M555",
+    "S_round": "G999"
+   }
+  }
+ ],
+ "hs4": {
+  "rows": [
+   {
+    "key": "Llama-3.2-1B",
+    "grid": "m555",
+    "family": "Llama",
+    "seen": false,
+    "log10_params": 9.092018470752796,
+    "verdict": "compressive magnitude",
+    "ratio": 0.8398241808051543,
+    "ci": [
+     0.6594566452139373,
+     1.1003708480751322
+    ],
+    "a_fe": 0.015593868419485794,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "Llama-3.2-1B",
+    "grid": "g999",
+    "family": "Llama",
+    "seen": false,
+    "log10_params": 9.092018470752796,
+    "verdict": "compressive magnitude",
+    "ratio": 0.5537172574387839,
+    "ci": [
+     0.32014927288935435,
+     0.9075175969911208
+    ],
+    "a_fe": 0.009719633122027598,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "Llama-3.2-3B",
+    "grid": "m555",
+    "family": "Llama",
+    "seen": false,
+    "log10_params": 9.506910725551519,
+    "verdict": "compressive magnitude",
+    "ratio": 0.7091554223486977,
+    "ci": [
+     0.5364675543175882,
+     0.9691360205350812
+    ],
+    "a_fe": 0.013278770235404672,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "Llama-3.2-3B",
+    "grid": "g999",
+    "family": "Llama",
+    "seen": false,
+    "log10_params": 9.506910725551519,
+    "verdict": "compressive magnitude",
+    "ratio": 0.5092486614330475,
+    "ci": [
+     0.18862649058573291,
+     0.7919319126601878
+    ],
+    "a_fe": 0.008990563036220452,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "Llama-3.1-8B",
+    "grid": "m555",
+    "family": "Llama",
+    "seen": false,
+    "log10_params": 9.90471554527868,
+    "verdict": "compressive magnitude",
+    "ratio": 0.9130489950507811,
+    "ci": [
+     0.36520063978100137,
+     1.446016338905608
+    ],
+    "a_fe": 0.01727410514813698,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "Llama-3.1-8B",
+    "grid": "g999",
+    "family": "Llama",
+    "seen": false,
+    "log10_params": 9.90471554527868,
+    "verdict": "compressive magnitude",
+    "ratio": 0.5789149965496952,
+    "ci": [
+     0.19391987245522532,
+     0.9061299407876933
+    ],
+    "a_fe": 0.010101074398359335,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "Llama-3.1-70B",
+    "grid": "m555",
+    "family": "Llama",
+    "seen": false,
+    "log10_params": 10.848497018090367,
+    "verdict": "compressive magnitude",
+    "ratio": 1.0982922811045277,
+    "ci": [
+     0.6878473263044738,
+     1.702834744515022
+    ],
+    "a_fe": 0.020693007503785662,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "Llama-3.1-70B",
+    "grid": "g999",
+    "family": "Llama",
+    "seen": false,
+    "log10_params": 10.848497018090367,
+    "verdict": "compressive magnitude",
+    "ratio": 1.1876727563109362,
+    "ci": [
+     0.7588841044582347,
+     1.8031000671289295
+    ],
+    "a_fe": 0.02018620319701628,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "Meta-Llama-3-8B",
+    "grid": "m555",
+    "family": "Llama",
+    "seen": true,
+    "log10_params": 9.90471554527868,
+    "verdict": "compressive magnitude",
+    "ratio": 0.8679811067754272,
+    "ci": [
+     0.3557456811424625,
+     1.3333607131721645
+    ],
+    "a_fe": 0.015831606091372935,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "Meta-Llama-3-8B",
+    "grid": "g999",
+    "family": "Llama",
+    "seen": true,
+    "log10_params": 9.90471554527868,
+    "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+    "ratio": 0.5229283791148144,
+    "ci": [
+     0.16223566080024085,
+     0.764304584352289
+    ],
+    "a_fe": 0.00860187620145386,
+    "flip_rate": 0.27
+   },
+   {
+    "key": "OLMo-2-0425-1B",
+    "grid": "m555",
+    "family": "OLMo",
+    "seen": false,
+    "log10_params": 9.171726453653232,
+    "verdict": "compressive magnitude",
+    "ratio": 0.6292246610519984,
+    "ci": [
+     0.4650628621117531,
+     0.8250347749065606
+    ],
+    "a_fe": 0.011631340727791657,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "OLMo-2-0425-1B",
+    "grid": "g999",
+    "family": "OLMo",
+    "seen": false,
+    "log10_params": 9.171726453653232,
+    "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+    "ratio": 0.17935580478786248,
+    "ci": [
+     -0.027830258010946733,
+     0.4299320484951524
+    ],
+    "a_fe": 0.0032012901707986186,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "OLMo-2-1124-7B",
+    "grid": "m555",
+    "family": "OLMo",
+    "seen": false,
+    "log10_params": 9.863322860120457,
+    "verdict": "compressive magnitude",
+    "ratio": 0.44244067664989284,
+    "ci": [
+     0.260407832520224,
+     0.6694974181421023
+    ],
+    "a_fe": 0.008317788508752146,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "OLMo-2-1124-7B",
+    "grid": "g999",
+    "family": "OLMo",
+    "seen": false,
+    "log10_params": 9.863322860120457,
+    "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+    "ratio": 0.004610089286559185,
+    "ci": [
+     -0.2871527834038518,
+     0.31331195206584017
+    ],
+    "a_fe": 8.08719449002658e-05,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "OLMo-2-1124-13B",
+    "grid": "m555",
+    "family": "OLMo",
+    "seen": false,
+    "log10_params": 10.137354111370733,
+    "verdict": "compressive magnitude",
+    "ratio": 0.5039057617943354,
+    "ci": [
+     0.19812653832592433,
+     0.799244304984113
+    ],
+    "a_fe": 0.009263462316599492,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "OLMo-2-1124-13B",
+    "grid": "g999",
+    "family": "OLMo",
+    "seen": false,
+    "log10_params": 10.137354111370733,
+    "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+    "ratio": 0.21499695346627615,
+    "ci": [
+     -0.06245963556090602,
+     0.5076651763181355
+    ],
+    "a_fe": 0.003703071181022649,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "Olmo-3-1125-32B",
+    "grid": "m555",
+    "family": "OLMo",
+    "seen": false,
+    "log10_params": 10.508260305512334,
+    "verdict": "place-or-format (compressive component not identifiable here; power 0.00 at s_ref=0.5 with tau_a_place)",
+    "ratio": 0.8453748252806322,
+    "ci": [
+     0.48283544090562686,
+     1.4379700159785276
+    ],
+    "a_fe": 0.015495540442637375,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "Olmo-3-1125-32B",
+    "grid": "g999",
+    "family": "OLMo",
+    "seen": false,
+    "log10_params": 10.508260305512334,
+    "verdict": "place-or-format (compressive component not identifiable here; power 0.00 at s_ref=0.5 with tau_a_place)",
+    "ratio": 0.8164066750023397,
+    "ci": [
+     0.4713913043004909,
+     1.2458316051856573
+    ],
+    "a_fe": 0.014680188296313639,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "Olmo-3-1025-7B",
+    "grid": "m555",
+    "family": "OLMo",
+    "seen": true,
+    "log10_params": 9.863322860120457,
+    "verdict": "compressive magnitude",
+    "ratio": 0.5802476070552202,
+    "ci": [
+     0.4136432977539079,
+     0.8394759860681066
+    ],
+    "a_fe": 0.01092682654113567,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "Olmo-3-1025-7B",
+    "grid": "g999",
+    "family": "OLMo",
+    "seen": true,
+    "log10_params": 9.863322860120457,
+    "verdict": "compressive magnitude",
+    "ratio": 0.46241631216573037,
+    "ci": [
+     0.18522991485476373,
+     0.717480990461029
+    ],
+    "a_fe": 0.008263899176439691,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "pythia-160m",
+    "grid": "m555",
+    "family": "Pythia",
+    "seen": false,
+    "log10_params": 8.328379603438737,
+    "verdict": "compressive magnitude",
+    "ratio": 0.6990012596555267,
+    "ci": [
+     0.41837355798393977,
+     0.905899142894221
+    ],
+    "a_fe": 0.012515247851684157,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "pythia-410m",
+    "grid": "m555",
+    "family": "Pythia",
+    "seen": false,
+    "log10_params": 8.7041505168398,
+    "verdict": "compressive magnitude",
+    "ratio": 0.4398649043176464,
+    "ci": [
+     0.02638402983476138,
+     0.8189317808842277
+    ],
+    "a_fe": 0.008320979323536622,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "pythia-1b",
+    "grid": "m555",
+    "family": "Pythia",
+    "seen": false,
+    "log10_params": 9.03302144468291,
+    "verdict": "compressive magnitude",
+    "ratio": 0.6924998249391321,
+    "ci": [
+     0.5501958396811355,
+     0.8267309602161752
+    ],
+    "a_fe": 0.01289476619989148,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "pythia-2.8b",
+    "grid": "m555",
+    "family": "Pythia",
+    "seen": false,
+    "log10_params": 9.46374372124706,
+    "verdict": "compressive magnitude",
+    "ratio": 1.0854793406012837,
+    "ci": [
+     0.7060502242406761,
+     1.379652593552229
+    ],
+    "a_fe": 0.020319937193224228,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "pythia-6.9b",
+    "grid": "m555",
+    "family": "Pythia",
+    "seen": false,
+    "log10_params": 9.84447717574568,
+    "verdict": "compressive magnitude",
+    "ratio": 0.9481559365748136,
+    "ci": [
+     0.49820405215155555,
+     1.2815631398073444
+    ],
+    "a_fe": 0.017762990272697756,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "pythia-12b",
+    "grid": "m555",
+    "family": "Pythia",
+    "seen": false,
+    "log10_params": 10.079181246047625,
+    "verdict": "compressive magnitude",
+    "ratio": 1.0858418398143295,
+    "ci": [
+     0.7603574529860444,
+     1.3491204413038378
+    ],
+    "a_fe": 0.020192983903152197,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "granite-4.1-3b-base",
+    "grid": "m555",
+    "family": "Granite",
+    "seen": false,
+    "log10_params": 9.531478917042255,
+    "verdict": "compressive magnitude",
+    "ratio": 0.8231057290659174,
+    "ci": [
+     0.5394107511048316,
+     1.052073352708212
+    ],
+    "a_fe": 0.015210832412939261,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "granite-4.1-3b-base",
+    "grid": "g999",
+    "family": "Granite",
+    "seen": false,
+    "log10_params": 9.531478917042255,
+    "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+    "ratio": 0.3262937681457906,
+    "ci": [
+     -0.09354236678464556,
+     0.7148693839491839
+    ],
+    "a_fe": 0.005561560913102213,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "granite-4.1-8b-base",
+    "grid": "m555",
+    "family": "Granite",
+    "seen": false,
+    "log10_params": 9.924279286061882,
+    "verdict": "compressive magnitude",
+    "ratio": 0.4746291863859349,
+    "ci": [
+     0.1515154494881651,
+     0.8324768761245424
+    ],
+    "a_fe": 0.00908054202288172,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "granite-4.1-8b-base",
+    "grid": "g999",
+    "family": "Granite",
+    "seen": false,
+    "log10_params": 9.924279286061882,
+    "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+    "ratio": 0.16405053228968575,
+    "ci": [
+     -0.17732458249991662,
+     0.46319678156802796
+    ],
+    "a_fe": 0.002814543499928219,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "granite-4.1-30b-base",
+    "grid": "m555",
+    "family": "Granite",
+    "seen": false,
+    "log10_params": 10.460897842756548,
+    "verdict": "place-or-format (compressive component not identifiable here; power 0.00 at s_ref=0.5 with tau_a_place)",
+    "ratio": 0.7814586300793508,
+    "ci": [
+     0.4615848879186801,
+     1.0757673334781046
+    ],
+    "a_fe": 0.014626824790174811,
+    "flip_rate": 0.0
+   },
+   {
+    "key": "granite-4.1-30b-base",
+    "grid": "g999",
+    "family": "Granite",
+    "seen": false,
+    "log10_params": 10.460897842756548,
+    "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+    "ratio": 0.5039533857390378,
+    "ci": [
+     0.05790961902991713,
+     0.8589429427977069
+    ],
+    "a_fe": 0.008683576823840005,
+    "flip_rate": 0.0
+   }
+  ],
+  "spearman": {
+   "m555": {
+    "n": 19,
+    "rho": 0.32133462779631633,
+    "p": 0.17976486814849588
+   },
+   "g999": {
+    "n": 13,
+    "rho": 0.3278249354004256,
+    "p": 0.27418834583023266
+   }
+  }
+ },
+ "per_layer": {
+  "Llama-3.2-1B|R2/early": {
+   "1": 2.314513316520648,
+   "2": 1.9526565147725248,
+   "3": 1.6193371645887882,
+   "4": 2.018299466844619
+  },
+  "Llama-3.2-1B|R2/late": {
+   "8": 1.3654943521850336,
+   "9": 1.1769852915081505,
+   "10": 1.221855471567775,
+   "11": 1.02993316980158,
+   "12": 0.9239192532865614,
+   "13": 0.7393184606462939,
+   "14": 0.748133838757299,
+   "15": 0.49842907148187027,
+   "16": 0.33433478450739446
+  },
+  "Llama-3.2-3B|R2/early": {
+   "1": 2.3024552853546583,
+   "2": 1.1389306303784839,
+   "3": 1.7501956069176614,
+   "4": 2.146280809624155,
+   "5": 0.7975448732218328,
+   "6": 1.6569952303820665,
+   "7": 1.2744657606195868
+  },
+  "Llama-3.2-3B|R2/late": {
+   "14": 1.0381840090647798,
+   "15": 1.195561833610996,
+   "16": 1.1515248852265678,
+   "17": 1.071577327532515,
+   "18": 1.0544117659647552,
+   "19": 0.9112995133176186,
+   "20": 0.703651063927745,
+   "21": 0.6596928317725346,
+   "22": 0.6426966474410422,
+   "23": 0.4875461278360098,
+   "24": 0.49406282103123306,
+   "25": 0.4526487294342354,
+   "26": 0.4265163590316035,
+   "27": 0.4008631212573711,
+   "28": 0.22447412149108809
+  },
+  "Llama-3.1-8B|R2/early": {
+   "1": 3.212762508763934,
+   "3": 1.7301489960771597,
+   "5": 1.7312368041389947,
+   "8": 1.965397393659473
+  },
+  "Llama-3.1-8B|R2/late": {
+   "16": 1.2941827690820782,
+   "21": 0.957586147578679,
+   "27": 0.8232929589580618,
+   "32": 0.5771340821026314
+  },
+  "Llama-3.1-70B|R2/early": {
+   "2": 1.6732277176811723,
+   "8": 1.9209376956666757,
+   "12": 3.125836096272584,
+   "20": 2.0138156729861287
+  },
+  "Llama-3.1-70B|R2/late": {
+   "40": 1.525151023178923,
+   "52": 1.6114843240319205,
+   "68": 1.4326483900356262,
+   "80": -0.17611461477660165
+  },
+  "Meta-Llama-3-8B|R2/early": {
+   "1": 3.1490279785410515,
+   "3": 1.7323120338556155,
+   "5": 1.856635226716428,
+   "8": 1.944354736350711
+  },
+  "Meta-Llama-3-8B|R2/late": {
+   "16": 1.186917091483288,
+   "21": 0.950980959370052,
+   "27": 0.8778852683303396,
+   "32": 0.4561411286838101
+  },
+  "OLMo-2-0425-1B|R2/early": {
+   "1": 3.145345235942675,
+   "2": 1.4743935282392848,
+   "3": 0.9489779041111829,
+   "4": 1.7328544579510754
+  },
+  "OLMo-2-0425-1B|R2/late": {
+   "8": 1.101664530449041,
+   "9": 0.8504334084119025,
+   "10": 0.7496560438916678,
+   "11": 0.6591650308159975,
+   "12": 0.40412082550129913,
+   "13": 0.28307310464347846,
+   "14": 0.2770627099443933,
+   "15": 0.27685940938816234,
+   "16": 0.5604115591134432
+  },
+  "OLMo-2-1124-7B|R2/early": {
+   "1": 1.3832744618960144,
+   "3": 2.4463184427120583,
+   "5": 1.812695706496285,
+   "8": 1.5385928067098134
+  },
+  "OLMo-2-1124-7B|R2/late": {
+   "16": 0.5947490600566254,
+   "21": 0.7418185061201601,
+   "27": 0.4045258161747924,
+   "32": 0.028669358141633922
+  },
+  "OLMo-2-1124-13B|R2/early": {
+   "1": 0.783562751759884,
+   "4": 2.06526879106162,
+   "6": 2.0132941357449097,
+   "10": 1.3321228006938677
+  },
+  "OLMo-2-1124-13B|R2/late": {
+   "20": 1.0702689075953005,
+   "26": 0.7008422449746464,
+   "34": 0.36364505178251705,
+   "40": -0.11913314502502069
+  },
+  "Olmo-3-1125-32B|R2/early": {
+   "2": 1.6706871207381873,
+   "6": 2.1673959597645496,
+   "10": 3.019083842251831,
+   "16": 1.703657920318078
+  },
+  "Olmo-3-1125-32B|R2/late": {
+   "32": 1.322509293077747,
+   "42": 0.6825424178194243,
+   "54": 0.5520528989149305,
+   "64": 0.8243946973448298
+  },
+  "Olmo-3-1025-7B|R2/early": {
+   "1": 1.4496529547291168,
+   "3": 1.6094205079783208,
+   "5": 1.8307357967482716,
+   "8": 1.1954964889190238
+  },
+  "Olmo-3-1025-7B|R2/late": {
+   "16": 0.8103191872674533,
+   "21": 0.7159508756195825,
+   "27": 0.6497667567301757,
+   "32": 0.14495363862407146
+  },
+  "pythia-160m|R2/early": {
+   "1": -0.13480658305077142,
+   "2": -0.10829379778151274,
+   "3": 0.4407739113238851
+  },
+  "pythia-160m|R2/late": {
+   "6": 0.5891218083814235,
+   "7": 0.5744110799730688,
+   "8": 0.8677892045249389,
+   "9": 0.7309365657502526,
+   "10": 0.4505788312631883,
+   "11": 0.5488566324069041,
+   "12": 0.811787227747762
+  },
+  "pythia-410m|R2/early": {
+   "1": 0.22165532338370827,
+   "2": 0.18665198725930435,
+   "3": 0.08555353854284463,
+   "4": 0.3622894274307457,
+   "5": 0.7202753073293626,
+   "6": 0.8635145232646635
+  },
+  "pythia-410m|R2/late": {
+   "12": 0.7568648712968941,
+   "13": 0.8479179189914331,
+   "14": 0.7986049621462963,
+   "15": 0.7280737522888296,
+   "16": 0.5607805752057493,
+   "17": 0.42534322487167203,
+   "18": 0.28099896556433174,
+   "19": 0.10601879287534718,
+   "20": 0.09599881559225613,
+   "21": 0.7084138227126661,
+   "22": 0.563324812188995,
+   "23": 0.44522538430975184,
+   "24": 0.39719477991526925
+  },
+  "pythia-1b|R2/early": {
+   "1": 0.25038580782730263,
+   "2": -0.05081435488266077,
+   "3": 0.31208879015473606,
+   "4": 0.33817251783878605
+  },
+  "pythia-1b|R2/late": {
+   "8": 0.8001092007660389,
+   "9": 0.7723889852169193,
+   "10": 0.7003523747021212,
+   "11": 0.7024638177172712,
+   "12": 0.7043364830679063,
+   "13": 0.8389880590672855,
+   "14": 0.8117136095148355,
+   "15": 0.8162296357438629,
+   "16": 0.5256663881168495
+  },
+  "pythia-2.8b|R2/early": {
+   "1": 0.16348980353797085,
+   "2": -0.26763878309149286,
+   "3": -0.1616724394377426,
+   "4": 0.4085349488480094,
+   "5": 0.5740829663900497,
+   "6": 0.6936079406370108,
+   "7": 0.6501090080669004,
+   "8": 0.665259376032648
+  },
+  "pythia-2.8b|R2/late": {
+   "16": 1.068021135052861,
+   "17": 0.9408376403333776,
+   "18": 1.0935757832115052,
+   "19": 1.0247528768013532,
+   "20": 1.0599286240364443,
+   "21": 1.0339523411425227,
+   "22": 1.0146846861527663,
+   "23": 0.8815586040825596,
+   "24": 0.8478349121973874,
+   "25": 0.8420393359252378,
+   "26": 1.0217888164313098,
+   "27": 1.0659888233350265,
+   "28": 1.1274153602319137,
+   "29": 1.0820736374350526,
+   "30": 1.0593394371430158,
+   "31": 1.1413459665522538,
+   "32": 1.1438822200650658
+  },
+  "pythia-6.9b|R2/early": {
+   "1": 0.06796177275169067,
+   "3": 0.13926546134638557,
+   "5": 0.3459071711474289,
+   "8": 0.3016682678875326
+  },
+  "pythia-6.9b|R2/late": {
+   "16": 1.0653493457065448,
+   "21": 0.9459566009992143,
+   "27": 0.9484690865146461,
+   "32": 0.8328486797061243
+  },
+  "pythia-12b|R2/early": {
+   "1": -0.11033425943882626,
+   "3": 0.17200196650480148,
+   "6": 0.431360209817101,
+   "9": 0.42997743059559007
+  },
+  "pythia-12b|R2/late": {
+   "18": 1.170199705186285,
+   "24": 1.1441573803407175,
+   "30": 1.1471648157464855,
+   "36": 0.8818454310788345
+  },
+  "granite-4.1-3b-base|R2/early": {
+   "1": 0.7298998899979932,
+   "4": 1.2253752072311166,
+   "6": 2.08480167851455,
+   "10": 1.5636616848360727
+  },
+  "granite-4.1-3b-base|R2/late": {
+   "20": 1.3693252010257497,
+   "26": 1.1521271121611152,
+   "34": 0.7067362509023636,
+   "40": 0.06423435357157421
+  },
+  "granite-4.1-8b-base|R2/early": {
+   "1": 0.4232784172240195,
+   "4": 1.943500271929369,
+   "6": 1.2672224799925154,
+   "10": 1.7060849450193738
+  },
+  "granite-4.1-8b-base|R2/late": {
+   "20": 1.0961746641211247,
+   "26": 0.8843168255642536,
+   "34": 0.6487831943250859,
+   "40": -0.7307579846289619
+  },
+  "granite-4.1-30b-base|R2/early": {
+   "2": -1.0153970740985574,
+   "6": -0.8972169972613391,
+   "10": -0.22156794808006214,
+   "16": 1.9142054231870398
+  },
+  "granite-4.1-30b-base|R2/late": {
+   "32": 0.9939129151929201,
+   "42": 1.2738884776900263,
+   "54": 0.7392282481987508,
+   "64": 0.1188048408818084
+  }
+ },
+ "randinit": {
+  "GPT-NeoX": {
+   "runs": [
+    {
+     "key": "pythia-160m@step0",
+     "seed": null,
+     "ref": "pythia-160m",
+     "hs3": {
+      "R100": 0.982716085430118,
+      "S_round": 0.017713333728543015,
+      "S_ci": [
+       -0.004263064776876952,
+       0.03835261014143724
+      ],
+      "tH": 0.7819057029035744,
+      "df": 3,
+      "tcrit": 2.3533634348018233,
+      "nN": 313,
+      "pN": 0.6624203821656051,
+      "present": false,
+      "weakly_present": false,
+      "t_ok": false
+     },
+     "status": "non-compressive",
+     "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+     "ratio": 0.03515402202587593
+    },
+    {
+     "key": "pythia-410m@step0",
+     "seed": null,
+     "ref": "pythia-410m",
+     "hs3": {
+      "R100": 0.9531845009467272,
+      "S_round": -0.04419925320221187,
+      "S_ci": [
+       -0.06317433815722594,
+       -0.021797488284945106
+      ],
+      "tH": -3.1301268110854634,
+      "df": 3,
+      "tcrit": 2.3533634348018233,
+      "nN": 313,
+      "pN": 0.8343949044585988,
+      "present": false,
+      "weakly_present": false,
+      "t_ok": false
+     },
+     "status": "non-compressive",
+     "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+     "ratio": 0.03304774958483147
+    },
+    {
+     "key": "pythia-1b@step0",
+     "seed": null,
+     "ref": "pythia-1b",
+     "hs3": {
+      "R100": 0.9185441471383362,
+      "S_round": -0.10625183869513476,
+      "S_ci": [
+       -0.12592002526351986,
+       -0.0868283388156823
+      ],
+      "tH": -1.4517445361968504,
+      "df": 3,
+      "tcrit": 2.3533634348018233,
+      "nN": 313,
+      "pN": 0.9968152866242038,
+      "present": false,
+      "weakly_present": false,
+      "t_ok": false
+     },
+     "status": "non-compressive",
+     "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+     "ratio": -0.06488262634528714
+    },
+    {
+     "key": "pythia-2.8b@step0",
+     "seed": null,
+     "ref": "pythia-2.8b",
+     "hs3": {
+      "R100": 1.5563447381167295,
+      "S_round": 0.07114964880633196,
+      "S_ci": [
+       0.03866372128970551,
+       0.12609632199310747
+      ],
+      "tH": 4.187572969896299,
+      "df": 3,
+      "tcrit": 2.3533634348018233,
+      "nN": 313,
+      "pN": 0.0031847133757961785,
+      "present": true,
+      "weakly_present": true,
+      "t_ok": true
+     },
+     "status": "compressive",
+     "verdict": "compressive magnitude",
+     "ratio": 0.30836717661174307
+    }
+   ],
+   "seen": false,
+   "grid": "M555 (4 references)",
+   "K": 4,
+   "n_present": 1,
+   "n_compressive": 1,
+   "n_with_verdict": 4,
+   "upper95": 0.8058795503167566,
+   "ref": null,
+   "trained_ref_S_round": null,
+   "paired_contrast_S_round": [
+    0.01724907517107381,
+    0.22406326833326837,
+    0.17865022162132632,
+    0.0
+   ]
+  },
+  "OLMo-2": {
+   "runs": [
+    {
+     "key": "randinit:OLMo-2:s0",
+     "seed": 0,
+     "ref": "OLMo-2-0425-1B",
+     "hs3": {
+      "R100": 0.9235040627604589,
+      "S_round": -0.06289884451123873,
+      "S_ci": [
+       -0.11289469414165562,
+       -0.017428320665989483
+      ],
+      "tH": -1.234637682056261,
+      "df": 7,
+      "tcrit": 1.8945786050900058,
+      "nN": 675,
+      "pN": 0.9615384615384616,
+      "present": false,
+      "weakly_present": false,
+      "t_ok": false
+     },
+     "status": "non-compressive",
+     "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+     "ratio": -0.008665792914292283
+    },
+    {
+     "key": "randinit:OLMo-2:s1",
+     "seed": 1,
+     "ref": "OLMo-2-0425-1B",
+     "hs3": {
+      "R100": 1.0567117075961259,
+      "S_round": 0.06556634114131177,
+      "S_ci": [
+       0.008207789728748605,
+       0.11680173693784583
+      ],
+      "tH": 1.5667020784277623,
+      "df": 7,
+      "tcrit": 1.8945786050900058,
+      "nN": 675,
+      "pN": 0.13757396449704143,
+      "present": false,
+      "weakly_present": false,
+      "t_ok": false
+     },
+     "status": "non-compressive",
+     "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+     "ratio": -0.037661414295358464
+    },
+    {
+     "key": "randinit:OLMo-2:s2",
+     "seed": 2,
+     "ref": "OLMo-2-0425-1B",
+     "hs3": {
+      "R100": 0.9315814178389163,
+      "S_round": -0.06335326104712864,
+      "S_ci": [
+       -0.10557738270439618,
+       -0.01406265263947142
+      ],
+      "tH": -1.2873510998617723,
+      "df": 7,
+      "tcrit": 1.8945786050900058,
+      "nN": 675,
+      "pN": 0.9304733727810651,
+      "present": false,
+      "weakly_present": false,
+      "t_ok": false
+     },
+     "status": "non-compressive",
+     "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+     "ratio": 0.028687888259017573
+    }
+   ],
+   "seen": false,
+   "grid": "G999",
+   "K": 3,
+   "n_present": 0,
+   "n_compressive": 0,
+   "n_with_verdict": 3,
+   "upper95": 0.6315968501359612,
+   "ref": "OLMo-2-0425-1B",
+   "trained_ref_S_round": 0.295042754526034,
+   "paired_contrast_S_round": [
+    0.35794159903727274,
+    0.22947641338472224,
+    0.35839601557316264
+   ]
+  },
+  "Olmo-3": {
+   "runs": [
+    {
+     "key": "randinit:Olmo-3:s0",
+     "seed": 0,
+     "ref": "Olmo-3-1025-7B",
+     "hs3": {
+      "R100": 1.0387773811174466,
+      "S_round": 0.029560899023033584,
+      "S_ci": [
+       -0.005062497014367386,
+       0.06705899986961952
+      ],
+      "tH": 1.483943907408185,
+      "df": 7,
+      "tcrit": 1.8945786050900058,
+      "nN": 675,
+      "pN": 0.13757396449704143,
+      "present": false,
+      "weakly_present": false,
+      "t_ok": false
+     },
+     "status": "non-compressive",
+     "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+     "ratio": 0.04608921425177805
+    },
+    {
+     "key": "randinit:Olmo-3:s1",
+     "seed": 1,
+     "ref": "Olmo-3-1025-7B",
+     "hs3": {
+      "R100": 0.9890053071202164,
+      "S_round": -0.017005466824608746,
+      "S_ci": [
+       -0.062241574312310505,
+       0.022490304863450803
+      ],
+      "tH": -0.3399001117413461,
+      "df": 7,
+      "tcrit": 1.8945786050900058,
+      "nN": 675,
+      "pN": 0.6227810650887574,
+      "present": false,
+      "weakly_present": false,
+      "t_ok": false
+     },
+     "status": "non-compressive",
+     "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+     "ratio": 0.02773965568548893
+    },
+    {
+     "key": "randinit:Olmo-3:s2",
+     "seed": 2,
+     "ref": "Olmo-3-1025-7B",
+     "hs3": {
+      "R100": 0.9215948422629335,
+      "S_round": -0.07996192625013368,
+      "S_ci": [
+       -0.11999175075421628,
+       -0.044231434379688905
+      ],
+      "tH": -2.6608488907164114,
+      "df": 7,
+      "tcrit": 1.8945786050900058,
+      "nN": 675,
+      "pN": 0.992603550295858,
+      "present": false,
+      "weakly_present": false,
+      "t_ok": false
+     },
+     "status": "non-compressive",
+     "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+     "ratio": 0.038253628959903196
+    }
+   ],
+   "seen": false,
+   "grid": "G999",
+   "K": 3,
+   "n_present": 0,
+   "n_compressive": 0,
+   "n_with_verdict": 3,
+   "upper95": 0.6315968501359612,
+   "ref": "Olmo-3-1025-7B",
+   "trained_ref_S_round": 0.36632833889793553,
+   "paired_contrast_S_round": [
+    0.33676743987490193,
+    0.3833338057225443,
+    0.44629026514806924
+   ]
+  },
+  "Granite": {
+   "runs": [
+    {
+     "key": "randinit:Granite:s0",
+     "seed": 0,
+     "ref": "granite-4.1-3b-base",
+     "hs3": {
+      "R100": 1.0600316524446862,
+      "S_round": -0.006262262367566954,
+      "S_ci": [
+       -0.22200332696728908,
+       0.16196339463493442
+      ],
+      "tH": -0.07218636587186311,
+      "df": 7,
+      "tcrit": 1.8945786050900058,
+      "nN": 675,
+      "pN": 0.27071005917159763,
+      "present": false,
+      "weakly_present": false,
+      "t_ok": false
+     },
+     "status": "non-compressive",
+     "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+     "ratio": -0.1412204879876589
+    },
+    {
+     "key": "randinit:Granite:s1",
+     "seed": 1,
+     "ref": "granite-4.1-3b-base",
+     "hs3": {
+      "R100": 1.1842592028840488,
+      "S_round": 0.19283248502262162,
+      "S_ci": [
+       0.03714138722647477,
+       0.32676415067286907
+      ],
+      "tH": 2.4575692234203044,
+      "df": 7,
+      "tcrit": 1.8945786050900058,
+      "nN": 675,
+      "pN": 0.026627218934911243,
+      "present": true,
+      "weakly_present": true,
+      "t_ok": true
+     },
+     "status": "non-compressive",
+     "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+     "ratio": 0.011675708751622264
+    },
+    {
+     "key": "randinit:Granite:s2",
+     "seed": 2,
+     "ref": "granite-4.1-3b-base",
+     "hs3": {
+      "R100": 1.0058409188510375,
+      "S_round": 0.018711916009435437,
+      "S_ci": [
+       -0.1505548041650859,
+       0.15818013698174954
+      ],
+      "tH": 0.2201208580004546,
+      "df": 7,
+      "tcrit": 1.8945786050900058,
+      "nN": 675,
+      "pN": 0.47633136094674555,
+      "present": false,
+      "weakly_present": false,
+      "t_ok": false
+     },
+     "status": "non-compressive",
+     "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+     "ratio": 0.022932792754857746
+    }
+   ],
+   "seen": false,
+   "grid": "G999",
+   "K": 3,
+   "n_present": 1,
+   "n_compressive": 0,
+   "n_with_verdict": 3,
+   "upper95": 0.9057006759492866,
+   "ref": "granite-4.1-3b-base",
+   "trained_ref_S_round": 0.32699892250658313,
+   "paired_contrast_S_round": [
+    0.3332611848741501,
+    0.1341664374839615,
+    0.3082870064971477
+   ]
+  },
+  "Llama": {
+   "runs": [
+    {
+     "key": "randinit:Llama:s0",
+     "seed": 0,
+     "ref": "Meta-Llama-3-8B",
+     "hs3": {
+      "R100": 1.000167380217732,
+      "S_round": 0.003918574295412783,
+      "S_ci": [
+       -0.07649188775697972,
+       0.07506137374425298
+      ],
+      "tH": 0.09534541903668961,
+      "df": 7,
+      "tcrit": 1.8945786050900058,
+      "nN": 675,
+      "pN": 0.5044378698224852,
+      "present": false,
+      "weakly_present": false,
+      "t_ok": false
+     },
+     "status": "non-compressive",
+     "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+     "ratio": -0.046467368757939505
+    },
+    {
+     "key": "randinit:Llama:s1",
+     "seed": 1,
+     "ref": "Meta-Llama-3-8B",
+     "hs3": {
+      "R100": 1.0998221888783537,
+      "S_round": 0.09259244102286329,
+      "S_ci": [
+       -0.03230335914658443,
+       0.21786370498466914
+      ],
+      "tH": 1.8289601399644184,
+      "df": 7,
+      "tcrit": 1.8945786050900058,
+      "nN": 675,
+      "pN": 0.022189349112426034,
+      "present": false,
+      "weakly_present": false,
+      "t_ok": false
+     },
+     "status": "non-compressive",
+     "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+     "ratio": 0.04949669109346772
+    },
+    {
+     "key": "randinit:Llama:s2",
+     "seed": 2,
+     "ref": "Meta-Llama-3-8B",
+     "hs3": {
+      "R100": 1.0683959520310171,
+      "S_round": 0.037646969695954734,
+      "S_ci": [
+       -0.03524350949733285,
+       0.09806481502777048
+      ],
+      "tH": 0.7695737710768048,
+      "df": 7,
+      "tcrit": 1.8945786050900058,
+      "nN": 675,
+      "pN": 0.09911242603550297,
+      "present": false,
+      "weakly_present": false,
+      "t_ok": false
+     },
+     "status": "non-compressive",
+     "verdict": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+     "ratio": 0.018856148780969504
+    }
+   ],
+   "seen": true,
+   "grid": "G999",
+   "K": 3,
+   "n_present": 0,
+   "n_compressive": 0,
+   "n_with_verdict": 3,
+   "upper95": 0.6315968501359612,
+   "ref": "Meta-Llama-3-8B",
+   "trained_ref_S_round": 0.35811396505013926,
+   "paired_contrast_S_round": [
+    0.3541953907547265,
+    0.26552152402727597,
+    0.32046699535418455
+   ]
+  }
+ },
+ "wf": {
+  "Llama-3.2-1B|R2_early": {
+   "decoder_free": {
+    "slope": -0.005324945429449524,
+    "se": 0.004361030295090792,
+    "ci90": [
+     -0.012734889867369642,
+     0.0020849990084705946
+    ]
+   },
+   "ln": {
+    "r2": 0.9886461422800231,
+    "reported": true,
+    "wf": -0.05163457114969916,
+    "se": 0.03572032292339106,
+    "ci90": [
+     -0.11232793722533693,
+     0.009058794925938612
+    ],
+    "dispersion_term": -0.05224025395667192,
+    "gain_term": -0.0006056828069727631,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9809159258042427,
+    "reported": true,
+    "wf": -0.5358171829368056,
+    "se": 0.02846503949760289,
+    "ci90": [
+     -0.5841829008585261,
+     -0.487451465015085
+    ],
+    "dispersion_term": -0.029809104833646485,
+    "gain_term": 0.5060080781031591,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9700208490297572,
+    "reported": true,
+    "wf": -0.8431577450987693,
+    "se": 0.023764844833441844,
+    "ci90": [
+     -0.8835372352366453,
+     -0.8027782549608933
+    ],
+    "dispersion_term": -0.009030649243167866,
+    "gain_term": 0.8341270958556014,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Llama-3.2-1B|R2_late": {
+   "decoder_free": {
+    "slope": -0.006765067761118014,
+    "se": 0.005239264156259224,
+    "ci90": [
+     -0.015667243088166284,
+     0.002137107565930255
+    ]
+   },
+   "ln": {
+    "r2": 0.9949997551456844,
+    "reported": true,
+    "wf": -0.0959916341489656,
+    "se": 0.02539094961035518,
+    "ci90": [
+     -0.13913408286127027,
+     -0.052849185436660936
+    ],
+    "dispersion_term": -0.09494995408306343,
+    "gain_term": 0.001041680065902161,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.994506204201006,
+    "reported": true,
+    "wf": -0.5840159841946997,
+    "se": 0.026473277311243607,
+    "ci90": [
+     -0.6289974451551498,
+     -0.5390345232342496
+    ],
+    "dispersion_term": -0.05969673634644908,
+    "gain_term": 0.5243192478482507,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9917460982883111,
+    "reported": true,
+    "wf": -0.9404065321671863,
+    "se": 0.04181902028663349,
+    "ci90": [
+     -1.011462359759358,
+     -0.8693507045750147
+    ],
+    "dispersion_term": -0.0757248882029117,
+    "gain_term": 0.8646816439642746,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Llama-3.2-3B|R2_early": {
+   "decoder_free": {
+    "slope": 0.005738644623650275,
+    "se": 0.003182578659652035,
+    "ci90": [
+     0.00033103920896674927,
+     0.011146250038333801
+    ]
+   },
+   "ln": {
+    "r2": 0.9861933747692998,
+    "reported": true,
+    "wf": -0.05065069139627146,
+    "se": 0.03683958935924611,
+    "ci90": [
+     -0.11324583332296237,
+     0.011944450530419454
+    ],
+    "dispersion_term": -0.053376321585811654,
+    "gain_term": -0.0027256301895402,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9778447617038664,
+    "reported": true,
+    "wf": -0.5696333792564219,
+    "se": 0.032108625592647176,
+    "ci90": [
+     -0.6241900127857338,
+     -0.5150767457271099
+    ],
+    "dispersion_term": -0.07052720044184889,
+    "gain_term": 0.4991061788145731,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9655645423910573,
+    "reported": true,
+    "wf": -0.9040414427124718,
+    "se": 0.04552065898634669,
+    "ci90": [
+     -0.9813868246617884,
+     -0.8266960607631552
+    ],
+    "dispersion_term": -0.07271753340610192,
+    "gain_term": 0.8313239093063699,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Llama-3.2-3B|R2_late": {
+   "decoder_free": {
+    "slope": 0.006194817548954939,
+    "se": 0.005346876643812043,
+    "ci90": [
+     -0.0028902050640868242,
+     0.015279840161996702
+    ]
+   },
+   "ln": {
+    "r2": 0.9921568178633705,
+    "reported": true,
+    "wf": -0.05584078552071364,
+    "se": 0.03368181065934603,
+    "ci90": [
+     -0.11307046031459252,
+     0.0013888892731652308
+    ],
+    "dispersion_term": -0.05252397039551977,
+    "gain_term": 0.003316815125193874,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9928214968539514,
+    "reported": true,
+    "wf": -0.5226455886633634,
+    "se": 0.022378786372100213,
+    "ci90": [
+     -0.5606699894092184,
+     -0.4846211879175084
+    ],
+    "dispersion_term": -0.024931442661184824,
+    "gain_term": 0.4977141460021786,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9895092099015929,
+    "reported": true,
+    "wf": -0.8744078131176277,
+    "se": 0.022948284899674338,
+    "ci90": [
+     -0.9133998642032549,
+     -0.8354157620320005
+    ],
+    "dispersion_term": -0.012760587032527925,
+    "gain_term": 0.8616472260850997,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Llama-3.1-8B|R2_early": {
+   "decoder_free": {
+    "slope": 0.002018545471196153,
+    "se": 0.002805073207083149,
+    "ci90": [
+     -0.0027476302263638197,
+     0.006784721168756126
+    ]
+   },
+   "ln": {
+    "r2": 0.9879521567246834,
+    "reported": true,
+    "wf": -0.032795376005701316,
+    "se": 0.035309934384281004,
+    "ci90": [
+     -0.0927914398231576,
+     0.02720068781175497
+    ],
+    "dispersion_term": -0.036807352483270765,
+    "gain_term": -0.004011976477569448,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9826607652396662,
+    "reported": true,
+    "wf": -0.5541968908981201,
+    "se": 0.0310131444949941,
+    "ci90": [
+     -0.6068921628873531,
+     -0.501501618908887
+    ],
+    "dispersion_term": -0.06295600537737488,
+    "gain_term": 0.4912408855207452,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9724468357844487,
+    "reported": true,
+    "wf": -0.9002803601315487,
+    "se": 0.043357949355482914,
+    "ci90": [
+     -0.9739510236965203,
+     -0.826609696566577
+    ],
+    "dispersion_term": -0.05649807235990231,
+    "gain_term": 0.8437822877716464,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Llama-3.1-8B|R2_late": {
+   "decoder_free": {
+    "slope": 0.004332176398382324,
+    "se": 0.002842724527689511,
+    "ci90": [
+     -0.0004979736756045962,
+     0.009162326472369243
+    ]
+   },
+   "ln": {
+    "r2": 0.994304805529548,
+    "reported": true,
+    "wf": -0.07109817174236241,
+    "se": 0.039060507048459946,
+    "ci90": [
+     -0.13746693493850287,
+     -0.004729408546221947
+    ],
+    "dispersion_term": -0.06865107593083716,
+    "gain_term": 0.002447095811525255,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9950847343151752,
+    "reported": true,
+    "wf": -0.5978381487654137,
+    "se": 0.04340128004592537,
+    "ci90": [
+     -0.6715824366775945,
+     -0.524093860853233
+    ],
+    "dispersion_term": -0.09641448150848192,
+    "gain_term": 0.5014236672569319,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9918755936658936,
+    "reported": true,
+    "wf": -1.0181843446372358,
+    "se": 0.040872175713834696,
+    "ci90": [
+     -1.0876313630258385,
+     -0.9487373262486333
+    ],
+    "dispersion_term": -0.11929445506797431,
+    "gain_term": 0.8988898895692615,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Llama-3.1-70B|R2_early": {
+   "decoder_free": {
+    "slope": 0.0025846074718330917,
+    "se": 0.002892258070813793,
+    "ci90": [
+     -0.0023297063839962584,
+     0.007498921327662442
+    ]
+   },
+   "ln": {
+    "r2": 0.992238895286402,
+    "reported": true,
+    "wf": -0.003097669786963384,
+    "se": 0.029870357953109716,
+    "ci90": [
+     -0.0538512022773219,
+     0.04765586270339514
+    ],
+    "dispersion_term": -0.005611720394752822,
+    "gain_term": -0.002514050607789438,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9926352569226682,
+    "reported": true,
+    "wf": -0.5135763405182151,
+    "se": 0.03643881233231608,
+    "ci90": [
+     -0.5754905113668355,
+     -0.4516621696695947
+    ],
+    "dispersion_term": -0.008486737143297046,
+    "gain_term": 0.505089603374918,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9883193101952327,
+    "reported": true,
+    "wf": -0.8246504523113869,
+    "se": 0.05986374836256682,
+    "ci90": [
+     -0.9263665650638245,
+     -0.7229343395589493
+    ],
+    "dispersion_term": 0.031078801269287963,
+    "gain_term": 0.8557292535806749,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Llama-3.1-70B|R2_late": {
+   "decoder_free": {
+    "slope": 0.01800625175671248,
+    "se": 0.00665507424729544,
+    "ci90": [
+     0.006698435239545724,
+     0.02931406827387923
+    ]
+   },
+   "ln": {
+    "r2": 0.9945523643467488,
+    "reported": true,
+    "wf": 0.057066462034105224,
+    "se": 0.06101982570766536,
+    "ci90": [
+     -0.046613972980152484,
+     0.16074689704836292
+    ],
+    "dispersion_term": 0.056125979182409,
+    "gain_term": -0.0009404828516962147,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9945464942708724,
+    "reported": true,
+    "wf": -0.48023301305330895,
+    "se": 0.05038536128180068,
+    "ci90": [
+     -0.5658441421488709,
+     -0.39462188395774694
+    ],
+    "dispersion_term": 0.008531898064918747,
+    "gain_term": 0.48876491111822773,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9930434577534358,
+    "reported": true,
+    "wf": -0.9144382355378339,
+    "se": 0.06426417735900862,
+    "ci90": [
+     -1.0236312361264674,
+     -0.8052452349492003
+    ],
+    "dispersion_term": 0.01362884282259395,
+    "gain_term": 0.9280670783604279,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Meta-Llama-3-8B|R2_early": {
+   "decoder_free": {
+    "slope": 0.0026692085163756416,
+    "se": 0.0027809877037517057,
+    "ci90": [
+     -0.002056042851526213,
+     0.007394459884277496
+    ]
+   },
+   "ln": {
+    "r2": 0.9895704416577206,
+    "reported": true,
+    "wf": -0.009293772282805346,
+    "se": 0.031621185067780465,
+    "ci90": [
+     -0.0630221824424886,
+     0.0444346378768779
+    ],
+    "dispersion_term": -0.013058653387814345,
+    "gain_term": -0.0037648811050089983,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9855902449886017,
+    "reported": true,
+    "wf": -0.5167000790195193,
+    "se": 0.027278792464350415,
+    "ci90": [
+     -0.5630502125468954,
+     -0.4703499454921432
+    ],
+    "dispersion_term": -0.02642355573174857,
+    "gain_term": 0.4902765232877707,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9766594244934929,
+    "reported": true,
+    "wf": -0.851941655589445,
+    "se": 0.04214700389831139,
+    "ci90": [
+     -0.9235547690004786,
+     -0.7803285421784114
+    ],
+    "dispersion_term": 0.0016201575977470677,
+    "gain_term": 0.853561813187192,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Meta-Llama-3-8B|R2_late": {
+   "decoder_free": {
+    "slope": 0.002481917857718198,
+    "se": 0.00351474593866863,
+    "ci90": [
+     -0.003490081958072518,
+     0.008453917673508914
+    ]
+   },
+   "ln": {
+    "r2": 0.9949008752261764,
+    "reported": true,
+    "wf": -0.07439532248688766,
+    "se": 0.041936321830324766,
+    "ci90": [
+     -0.1456504603021992,
+     -0.0031401846715761322
+    ],
+    "dispersion_term": -0.07288796755975022,
+    "gain_term": 0.0015073549271374456,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9947319017247455,
+    "reported": true,
+    "wf": -0.6050149629697678,
+    "se": 0.04011945659268723,
+    "ci90": [
+     -0.6731830159562401,
+     -0.5368469099832954
+    ],
+    "dispersion_term": -0.09989573178276764,
+    "gain_term": 0.5051192311870001,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9903789196401089,
+    "reported": true,
+    "wf": -1.0146785555430236,
+    "se": 0.04286542248207266,
+    "ci90": [
+     -1.0875123533860898,
+     -0.9418447576999573
+    ],
+    "dispersion_term": -0.12415078982388256,
+    "gain_term": 0.8905277657191409,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Meta-Llama-3-8B-Instruct|R2_early": {
+   "decoder_free": {
+    "slope": 0.004030146452286493,
+    "se": 0.0035143397837129157,
+    "ci90": [
+     -0.001941163254642008,
+     0.010001456159214994
+    ]
+   },
+   "ln": {
+    "r2": 0.9876143654277776,
+    "reported": true,
+    "wf": -0.027173010251890593,
+    "se": 0.04116552683895641,
+    "ci90": [
+     -0.09711846946545148,
+     0.042772448961670304
+    ],
+    "dispersion_term": -0.03389384087789914,
+    "gain_term": -0.006720830626008547,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9828801877344224,
+    "reported": true,
+    "wf": -0.5198903721041578,
+    "se": 0.03965372228105015,
+    "ci90": [
+     -0.5872670833345436,
+     -0.45251366087377193
+    ],
+    "dispersion_term": -0.040370535173520086,
+    "gain_term": 0.4795198369306377,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9733078904620994,
+    "reported": true,
+    "wf": -0.9000109868737888,
+    "se": 0.07328509990183359,
+    "ci90": [
+     -1.0245316807592015,
+     -0.775490292988376
+    ],
+    "dispersion_term": -0.053916329453100785,
+    "gain_term": 0.846094657420688,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Meta-Llama-3-8B-Instruct|R2_late": {
+   "decoder_free": {
+    "slope": 0.0010767906598718887,
+    "se": 0.004195095440975259,
+    "ci90": [
+     -0.006051209382776635,
+     0.008204790702520412
+    ]
+   },
+   "ln": {
+    "r2": 0.9945782309692408,
+    "reported": true,
+    "wf": -0.05114179837570168,
+    "se": 0.039097553721449525,
+    "ci90": [
+     -0.11757350857516188,
+     0.015289911823758523
+    ],
+    "dispersion_term": -0.04855243467507782,
+    "gain_term": 0.002589363700623866,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9944969845976034,
+    "reported": true,
+    "wf": -0.5626344927122944,
+    "se": 0.029825331285089327,
+    "ci90": [
+     -0.6133115191741048,
+     -0.511957466250484
+    ],
+    "dispersion_term": -0.06226231074836165,
+    "gain_term": 0.5003721819639327,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9913408556575715,
+    "reported": true,
+    "wf": -1.017643701055318,
+    "se": 0.08225059846306801,
+    "ci90": [
+     -1.1573979158524714,
+     -0.8778894862581647
+    ],
+    "dispersion_term": -0.12957490866748705,
+    "gain_term": 0.888068792387831,
+    "label": "WF slope, lin target"
+   }
+  },
+  "OLMo-2-0425-1B|R2_early": {
+   "decoder_free": {
+    "slope": -0.0040613557137163595,
+    "se": 0.004453311519463071,
+    "ci90": [
+     -0.01162809767400902,
+     0.0035053862465763003
+    ]
+   },
+   "ln": {
+    "r2": 0.9802078271034913,
+    "reported": true,
+    "wf": -0.16987277819273294,
+    "se": 0.04299101349775872,
+    "ci90": [
+     -0.24291997112484115,
+     -0.09682558526062472
+    ],
+    "dispersion_term": -0.15469903701436372,
+    "gain_term": 0.015173741178369234,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9686926275876062,
+    "reported": true,
+    "wf": -0.613420512242288,
+    "se": 0.03276180154256628,
+    "ci90": [
+     -0.6690869746811892,
+     -0.5577540498033868
+    ],
+    "dispersion_term": -0.13624507336892697,
+    "gain_term": 0.47717543887336106,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.952325406621886,
+    "reported": true,
+    "wf": -0.8352408719169115,
+    "se": 0.028226003169653048,
+    "ci90": [
+     -0.8832004367534892,
+     -0.7872813070803338
+    ],
+    "dispersion_term": -0.1039868177203278,
+    "gain_term": 0.7312540541965837,
+    "label": "WF slope, lin target"
+   }
+  },
+  "OLMo-2-0425-1B|R2_late": {
+   "decoder_free": {
+    "slope": 0.007481231537596847,
+    "se": 0.002118673509082164,
+    "ci90": [
+     0.003881336117914778,
+     0.011081126957278916
+    ]
+   },
+   "ln": {
+    "r2": 0.9877387876561358,
+    "reported": true,
+    "wf": 0.0014962756152970404,
+    "se": 0.030764335744968164,
+    "ci90": [
+     -0.050776238702328905,
+     0.053768789932922986
+    ],
+    "dispersion_term": 0.008521959869077823,
+    "gain_term": 0.007025684253780779,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9877238901441397,
+    "reported": true,
+    "wf": -0.5043677109152269,
+    "se": 0.04025496648100412,
+    "ci90": [
+     -0.5727660124153011,
+     -0.4359694094151528
+    ],
+    "dispersion_term": 0.028372194531962786,
+    "gain_term": 0.5327399054471897,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9828930738213849,
+    "reported": true,
+    "wf": -0.765740652974721,
+    "se": 0.042387496274191507,
+    "ci90": [
+     -0.8377623934812878,
+     -0.6937189124681543
+    ],
+    "dispersion_term": 0.0190604430316558,
+    "gain_term": 0.7848010960063768,
+    "label": "WF slope, lin target"
+   }
+  },
+  "OLMo-2-1124-7B|R2_early": {
+   "decoder_free": {
+    "slope": 0.01941631340091975,
+    "se": 0.003943216593943435,
+    "ci90": [
+     0.012716287514675097,
+     0.026116339287164402
+    ]
+   },
+   "ln": {
+    "r2": 0.9845181894565134,
+    "reported": true,
+    "wf": 0.0285091921892679,
+    "se": 0.04075347074801011,
+    "ci90": [
+     -0.0407361313837184,
+     0.09775451576225419
+    ],
+    "dispersion_term": 0.0380311693961118,
+    "gain_term": 0.009521977206843899,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9862889985701196,
+    "reported": true,
+    "wf": -0.5331849680381588,
+    "se": 0.04033042197333286,
+    "ci90": [
+     -0.6017114780045492,
+     -0.46465845807176853
+    ],
+    "dispersion_term": -0.02614896357765917,
+    "gain_term": 0.5070360044604996,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9803818817266403,
+    "reported": true,
+    "wf": -0.8572661791559677,
+    "se": 0.052276564102330794,
+    "ci90": [
+     -0.9460907020765488,
+     -0.7684416562353866
+    ],
+    "dispersion_term": -0.04099135604065757,
+    "gain_term": 0.8162748231153102,
+    "label": "WF slope, lin target"
+   }
+  },
+  "OLMo-2-1124-7B|R2_late": {
+   "decoder_free": {
+    "slope": 0.0034649556845048717,
+    "se": 0.005322110699229798,
+    "ci90": [
+     -0.005577986442759569,
+     0.012507897811769312
+    ]
+   },
+   "ln": {
+    "r2": 0.9928506724005377,
+    "reported": true,
+    "wf": -0.04851814580729598,
+    "se": 0.03668242750325885,
+    "ci90": [
+     -0.11084624977693877,
+     0.013809958162346814
+    ],
+    "dispersion_term": -0.047019466671773244,
+    "gain_term": 0.0014986791355227273,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9930272508046878,
+    "reported": true,
+    "wf": -0.5285749557529841,
+    "se": 0.03127807429027689,
+    "ci90": [
+     -0.5817203771175161,
+     -0.4754295343884521
+    ],
+    "dispersion_term": -0.012676684634052863,
+    "gain_term": 0.5158982711189313,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9884546901795889,
+    "reported": true,
+    "wf": -0.8632988104811851,
+    "se": 0.03679002072242667,
+    "ci90": [
+     -0.9258097289973877,
+     -0.8007878919649825
+    ],
+    "dispersion_term": -0.0037825728701145573,
+    "gain_term": 0.8595162376110705,
+    "label": "WF slope, lin target"
+   }
+  },
+  "OLMo-2-1124-13B|R2_early": {
+   "decoder_free": {
+    "slope": 0.021885435422864755,
+    "se": 0.0030603221410161895,
+    "ci90": [
+     0.016685559363165292,
+     0.02708531148256422
+    ]
+   },
+   "ln": {
+    "r2": 0.9818692705841433,
+    "reported": true,
+    "wf": -0.017478112252363127,
+    "se": 0.03286671231793903,
+    "ci90": [
+     -0.07332283142507474,
+     0.03836660692034849
+    ],
+    "dispersion_term": -0.005226682378948914,
+    "gain_term": 0.012251429873414214,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9812413729003937,
+    "reported": true,
+    "wf": -0.5323612424383876,
+    "se": 0.03464809883706894,
+    "ci90": [
+     -0.5912327635904553,
+     -0.4734897212863199
+    ],
+    "dispersion_term": -0.047745347293325094,
+    "gain_term": 0.4846158951450624,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9748804165710583,
+    "reported": true,
+    "wf": -0.8552997880348701,
+    "se": 0.053112093520168754,
+    "ci90": [
+     -0.9455439815707635,
+     -0.7650555944989766
+    ],
+    "dispersion_term": -0.03174002082654,
+    "gain_term": 0.82355976720833,
+    "label": "WF slope, lin target"
+   }
+  },
+  "OLMo-2-1124-13B|R2_late": {
+   "decoder_free": {
+    "slope": 0.0012967202942660836,
+    "se": 0.005286903256471585,
+    "ci90": [
+     -0.007686399915472746,
+     0.010279840504004913
+    ]
+   },
+   "ln": {
+    "r2": 0.9924133673923383,
+    "reported": true,
+    "wf": -0.023706472872072754,
+    "se": 0.053437930243358044,
+    "ci90": [
+     -0.11450430439057416,
+     0.06709135864642865
+    ],
+    "dispersion_term": -0.01906778048112099,
+    "gain_term": 0.004638692390951765,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9936127907743237,
+    "reported": true,
+    "wf": -0.5280907850809964,
+    "se": 0.04587699872609367,
+    "ci90": [
+     -0.606041633512745,
+     -0.4501399366492478
+    ],
+    "dispersion_term": -0.020611759967913923,
+    "gain_term": 0.5074790251130825,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9913555708610228,
+    "reported": true,
+    "wf": -0.8909157551702693,
+    "se": 0.060223301469619614,
+    "ci90": [
+     -0.9932427943243745,
+     -0.7885887160161642
+    ],
+    "dispersion_term": -0.0056462283804493505,
+    "gain_term": 0.88526952678982,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Olmo-3-1125-32B|R2_early": {
+   "decoder_free": {
+    "slope": 0.0018077687804163272,
+    "se": 0.003983401073399157,
+    "ci90": [
+     -0.004960535640918724,
+     0.008576073201751378
+    ]
+   },
+   "ln": {
+    "r2": 0.9835673460774232,
+    "reported": true,
+    "wf": 0.010458679281462784,
+    "se": 0.0398226020176551,
+    "ci90": [
+     -0.057204980073622375,
+     0.07812233863654794
+    ],
+    "dispersion_term": 0.016952376968922198,
+    "gain_term": 0.00649369768745942,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.986143216795614,
+    "reported": true,
+    "wf": -0.5098529069014048,
+    "se": 0.04323522738748267,
+    "ci90": [
+     -0.5833150502537979,
+     -0.43639076354901174
+    ],
+    "dispersion_term": -0.012326050078714445,
+    "gain_term": 0.4975268568226904,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9817088517674628,
+    "reported": true,
+    "wf": -0.8415390688970886,
+    "se": 0.06367543487421316,
+    "ci90": [
+     -0.9497317212181378,
+     -0.7333464165760395
+    ],
+    "dispersion_term": 0.0036909193331902106,
+    "gain_term": 0.8452299882302787,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Olmo-3-1125-32B|R2_late": {
+   "decoder_free": {
+    "slope": 0.01205571905690763,
+    "se": 0.005427382079442038,
+    "ci90": [
+     0.0028339074824040907,
+     0.02127753063141117
+    ]
+   },
+   "ln": {
+    "r2": 0.9917891854855947,
+    "reported": true,
+    "wf": 0.01997391056667438,
+    "se": 0.03843745205735214,
+    "ci90": [
+     -0.045336203055058234,
+     0.085284024188407
+    ],
+    "dispersion_term": 0.022965695923913836,
+    "gain_term": 0.0029917853572394523,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9922615123944214,
+    "reported": true,
+    "wf": -0.5069285651146987,
+    "se": 0.04293484424293697,
+    "ci90": [
+     -0.5798803193478791,
+     -0.4339768108815184
+    ],
+    "dispersion_term": -0.018089649245615066,
+    "gain_term": 0.4888389158690837,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9866734525833086,
+    "reported": true,
+    "wf": -0.885094219062159,
+    "se": 0.05728338937834759,
+    "ci90": [
+     -0.9824259741263512,
+     -0.7877624639979668
+    ],
+    "dispersion_term": -0.014224167903235649,
+    "gain_term": 0.8708700511589235,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Olmo-3-1025-7B|R2_early": {
+   "decoder_free": {
+    "slope": 0.0023453379713315016,
+    "se": 0.007134406317491633,
+    "ci90": [
+     -0.009776924620989856,
+     0.014467600563652861
+    ]
+   },
+   "ln": {
+    "r2": 0.9756345411635104,
+    "reported": true,
+    "wf": 0.03956382266804155,
+    "se": 0.04445146265175264,
+    "ci90": [
+     -0.03596485889249573,
+     0.11509250422857883
+    ],
+    "dispersion_term": 0.044559810462309016,
+    "gain_term": 0.0049959877942674785,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.969204022340921,
+    "reported": true,
+    "wf": -0.5174456387123804,
+    "se": 0.03886242309801837,
+    "ci90": [
+     -0.5834778321148031,
+     -0.4514134453099577
+    ],
+    "dispersion_term": -0.008289715315982247,
+    "gain_term": 0.5091559233963981,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9573988443901906,
+    "reported": true,
+    "wf": -0.7257440074257944,
+    "se": 0.05698945718935697,
+    "ci90": [
+     -0.8225763343637045,
+     -0.6289116804878843
+    ],
+    "dispersion_term": -0.0032075538471263987,
+    "gain_term": 0.722536453578668,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Olmo-3-1025-7B|R2_late": {
+   "decoder_free": {
+    "slope": 0.003924646105460942,
+    "se": 0.0027261979756320665,
+    "ci90": [
+     -0.0007075105546164116,
+     0.008556802765538295
+    ]
+   },
+   "ln": {
+    "r2": 0.9954358920019841,
+    "reported": true,
+    "wf": 0.01714014289468097,
+    "se": 0.02996842002473853,
+    "ci90": [
+     -0.03378000951185993,
+     0.06806029530122187
+    ],
+    "dispersion_term": 0.016131088687779932,
+    "gain_term": -0.0010090542069010413,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9939009960378118,
+    "reported": true,
+    "wf": -0.4620766815041203,
+    "se": 0.03659659130234765,
+    "ci90": [
+     -0.5242589388649399,
+     -0.3998944241433007
+    ],
+    "dispersion_term": 0.0395064158661193,
+    "gain_term": 0.5015830973702397,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9885926007989048,
+    "reported": true,
+    "wf": -0.7419263033166097,
+    "se": 0.04255951603652468,
+    "ci90": [
+     -0.8142403272504546,
+     -0.6696122793827648
+    ],
+    "dispersion_term": 0.06982678672765956,
+    "gain_term": 0.8117530900442691,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Olmo-3-7B-Instruct|R2_early": {
+   "decoder_free": {
+    "slope": 0.016190995438200344,
+    "se": 0.005881748486863861,
+    "ci90": [
+     0.006197157620897453,
+     0.026184833255503234
+    ]
+   },
+   "ln": {
+    "r2": 0.9749115114340604,
+    "reported": true,
+    "wf": 0.08806231925519942,
+    "se": 0.04232592007860294,
+    "ci90": [
+     0.01614520452674835,
+     0.1599794339836505
+    ],
+    "dispersion_term": 0.09400589861779607,
+    "gain_term": 0.00594357936259668,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9703979431835056,
+    "reported": true,
+    "wf": -0.49837793093877414,
+    "se": 0.04404756910832354,
+    "ci90": [
+     -0.5732203460638287,
+     -0.4235355158137196
+    ],
+    "dispersion_term": 0.008232276834486945,
+    "gain_term": 0.506610207773261,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9595905559277149,
+    "reported": true,
+    "wf": -0.7947025634466797,
+    "se": 0.0734527127425544,
+    "ci90": [
+     -0.9195080528397552,
+     -0.6698970740536041
+    ],
+    "dispersion_term": -0.06279254067990045,
+    "gain_term": 0.7319100227667793,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Olmo-3-7B-Instruct|R2_late": {
+   "decoder_free": {
+    "slope": 0.01142543664207973,
+    "se": 0.004095540028281716,
+    "ci90": [
+     0.004466593891776501,
+     0.01838427939238296
+    ]
+   },
+   "ln": {
+    "r2": 0.9928819475465559,
+    "reported": true,
+    "wf": -0.01151795249228299,
+    "se": 0.04787660642790992,
+    "ci90": [
+     -0.0928663884126521,
+     0.06983048342808612
+    ],
+    "dispersion_term": -0.011565320554905282,
+    "gain_term": -4.7368062622284445e-05,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9918959519245966,
+    "reported": true,
+    "wf": -0.44897886183251673,
+    "se": 0.0442219834072716,
+    "ci90": [
+     -0.5241176290067278,
+     -0.3738400946583057
+    ],
+    "dispersion_term": 0.04993049153268484,
+    "gain_term": 0.4989093533652016,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9879867759886252,
+    "reported": true,
+    "wf": -0.7868565526996928,
+    "se": 0.08116521288794452,
+    "ci90": [
+     -0.9247665595319443,
+     -0.6489465458674413
+    ],
+    "dispersion_term": 0.05236198999864896,
+    "gain_term": 0.8392185426983417,
+    "label": "WF slope, lin target"
+   }
+  },
+  "pythia-160m|R2_early": {
+   "decoder_free": {
+    "slope": -0.005451602292462006,
+    "se": 0.0015278331055161658,
+    "ci90": [
+     -0.008047584814077129,
+     -0.002855619770846884
+    ]
+   },
+   "ln": {
+    "r2": 0.9565450971750292,
+    "reported": true,
+    "wf": -0.04582450825340075,
+    "se": 0.03985174153355804,
+    "ci90": [
+     -0.1135376793474967,
+     0.021888662840695204
+    ],
+    "dispersion_term": -0.053568110205014445,
+    "gain_term": -0.0077436019516136925,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9486757895643634,
+    "reported": true,
+    "wf": -0.5329414500928774,
+    "se": 0.03386222996778161,
+    "ci90": [
+     -0.5904776802098277,
+     -0.47540521997592716
+    ],
+    "dispersion_term": -0.06353347328536413,
+    "gain_term": 0.4694079768075133,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9308228840115057,
+    "reported": true,
+    "wf": -0.7683249169482247,
+    "se": 0.03419387363120586,
+    "ci90": [
+     -0.8264246517768776,
+     -0.7102251821195718
+    ],
+    "dispersion_term": -0.04526158550639373,
+    "gain_term": 0.723063331441831,
+    "label": "WF slope, lin target"
+   }
+  },
+  "pythia-160m|R2_late": {
+   "decoder_free": {
+    "slope": -0.004961161411285813,
+    "se": 0.00427314444615977,
+    "ci90": [
+     -0.012221776628037393,
+     0.002299453805465766
+    ]
+   },
+   "ln": {
+    "r2": 0.9842647118237409,
+    "reported": true,
+    "wf": -0.11659604236825033,
+    "se": 0.049960019681848225,
+    "ci90": [
+     -0.2014844620558241,
+     -0.03170762268067655
+    ],
+    "dispersion_term": -0.12449880075951089,
+    "gain_term": -0.00790275839126057,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9839265692939085,
+    "reported": true,
+    "wf": -0.5918506782764609,
+    "se": 0.02703471458234266,
+    "ci90": [
+     -0.6377860924779385,
+     -0.5459152640749833
+    ],
+    "dispersion_term": -0.12693154674155083,
+    "gain_term": 0.4649191315349101,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.976338078886307,
+    "reported": true,
+    "wf": -0.887817599737567,
+    "se": 0.025410353295905262,
+    "ci90": [
+     -0.9309930177764042,
+     -0.8446421816987298
+    ],
+    "dispersion_term": -0.11015302512220534,
+    "gain_term": 0.7776645746153616,
+    "label": "WF slope, lin target"
+   }
+  },
+  "pythia-410m|R2_early": {
+   "decoder_free": {
+    "slope": -0.0014194839795125484,
+    "se": 0.0019140088790108672,
+    "ci90": [
+     -0.004671628194864996,
+     0.001832660235839899
+    ]
+   },
+   "ln": {
+    "r2": 0.9600243908955561,
+    "reported": true,
+    "wf": -0.10284078362694249,
+    "se": 0.026645310888834546,
+    "ci90": [
+     -0.14811455148854855,
+     -0.057567015765336425
+    ],
+    "dispersion_term": -0.10600807379693644,
+    "gain_term": -0.0031672901699939583,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9616109706572338,
+    "reported": true,
+    "wf": -0.5809732544770353,
+    "se": 0.01968079185038925,
+    "ci90": [
+     -0.6144134198136119,
+     -0.5475330891404587
+    ],
+    "dispersion_term": -0.13321941767760132,
+    "gain_term": 0.447753836799434,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9472683458333326,
+    "reported": true,
+    "wf": -0.79084050931596,
+    "se": 0.015499817567641518,
+    "ci90": [
+     -0.8171766682514784,
+     -0.7645043503804415
+    ],
+    "dispersion_term": -0.10096317368837399,
+    "gain_term": 0.6898773356275859,
+    "label": "WF slope, lin target"
+   }
+  },
+  "pythia-410m|R2_late": {
+   "decoder_free": {
+    "slope": -0.015160657745772634,
+    "se": 0.003661349140852933,
+    "ci90": [
+     -0.021381755024571052,
+     -0.008939560466974215
+    ]
+   },
+   "ln": {
+    "r2": 0.9913764029557016,
+    "reported": true,
+    "wf": -0.19842901762716886,
+    "se": 0.04266454714506074,
+    "ci90": [
+     -0.2709215027561541,
+     -0.1259365324981836
+    ],
+    "dispersion_term": -0.2032863716302441,
+    "gain_term": -0.004857354003075189,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9899960152011307,
+    "reported": true,
+    "wf": -0.668670506258168,
+    "se": 0.040573612534745,
+    "ci90": [
+     -0.7376102278800516,
+     -0.5997307846362845
+    ],
+    "dispersion_term": -0.19445300716450456,
+    "gain_term": 0.47421749909366334,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9856286009038274,
+    "reported": true,
+    "wf": -0.98834354939677,
+    "se": 0.044308250154995454,
+    "ci90": [
+     -1.06362889473353,
+     -0.9130582040600103
+    ],
+    "dispersion_term": -0.1466571034937358,
+    "gain_term": 0.8416864459030342,
+    "label": "WF slope, lin target"
+   }
+  },
+  "pythia-1b|R2_early": {
+   "decoder_free": {
+    "slope": -0.0007298664752958684,
+    "se": 0.00255927821959281,
+    "ci90": [
+     -0.005078405266624543,
+     0.0036186723160328057
+    ]
+   },
+   "ln": {
+    "r2": 0.9719459699129243,
+    "reported": true,
+    "wf": -0.16826618461464043,
+    "se": 0.04798635930671264,
+    "ci90": [
+     -0.24980110461762312,
+     -0.08673126461165777
+    ],
+    "dispersion_term": -0.16725116516117675,
+    "gain_term": 0.0010150194534636623,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9769525749386783,
+    "reported": true,
+    "wf": -0.6482274099691748,
+    "se": 0.040973508280564494,
+    "ci90": [
+     -0.717846605260576,
+     -0.5786082146777737
+    ],
+    "dispersion_term": -0.17683667124522234,
+    "gain_term": 0.47139073872395243,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9695007030802743,
+    "reported": true,
+    "wf": -0.8857363563221758,
+    "se": 0.036189055655411737,
+    "ci90": [
+     -0.9472261588510108,
+     -0.8242465537933409
+    ],
+    "dispersion_term": -0.14787443589696841,
+    "gain_term": 0.7378619204252073,
+    "label": "WF slope, lin target"
+   }
+  },
+  "pythia-1b|R2_late": {
+   "decoder_free": {
+    "slope": 0.0019690983101996263,
+    "se": 0.005344224451548068,
+    "ci90": [
+     -0.007111417891286854,
+     0.011049614511686106
+    ]
+   },
+   "ln": {
+    "r2": 0.9906029143732397,
+    "reported": true,
+    "wf": -0.06713547410149087,
+    "se": 0.030182938171912737,
+    "ci90": [
+     -0.11842012008957736,
+     -0.015850828113404387
+    ],
+    "dispersion_term": -0.0770686213104475,
+    "gain_term": -0.009933147208956612,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.992820609070495,
+    "reported": true,
+    "wf": -0.6815428394647698,
+    "se": 0.029924911181072853,
+    "ci90": [
+     -0.7323890648191451,
+     -0.6306966141103945
+    ],
+    "dispersion_term": -0.21271908891413352,
+    "gain_term": 0.4688237505506362,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9903169846793091,
+    "reported": true,
+    "wf": -1.0857177117576242,
+    "se": 0.04116534619209297,
+    "ci90": [
+     -1.1556628640292173,
+     -1.0157725594860312
+    ],
+    "dispersion_term": -0.22929507301011193,
+    "gain_term": 0.8564226387475123,
+    "label": "WF slope, lin target"
+   }
+  },
+  "pythia-2.8b|R2_early": {
+   "decoder_free": {
+    "slope": -0.0016378332237458096,
+    "se": 0.0004502266760329175,
+    "ci90": [
+     -0.002402825537059681,
+     -0.0008728409104319382
+    ]
+   },
+   "ln": {
+    "r2": 0.9793507225336164,
+    "reported": true,
+    "wf": -0.10463259363781582,
+    "se": 0.03176245621321744,
+    "ci90": [
+     -0.1586010414187804,
+     -0.050664145856851264
+    ],
+    "dispersion_term": -0.08523461621571571,
+    "gain_term": 0.019397977422100122,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9834640403211801,
+    "reported": true,
+    "wf": -0.5515059115282834,
+    "se": 0.030089246196884474,
+    "ci90": [
+     -0.6026313629494301,
+     -0.5003804601071368
+    ],
+    "dispersion_term": -0.042688842524459744,
+    "gain_term": 0.5088170690038237,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9775577501233733,
+    "reported": true,
+    "wf": -0.8128443145109472,
+    "se": 0.028584066129356617,
+    "ci90": [
+     -0.8614122737995578,
+     -0.7642763552223366
+    ],
+    "dispersion_term": -0.014416210103232121,
+    "gain_term": 0.7984281044077151,
+    "label": "WF slope, lin target"
+   }
+  },
+  "pythia-2.8b|R2_late": {
+   "decoder_free": {
+    "slope": 0.0018222919247528585,
+    "se": 0.0030841070337898433,
+    "ci90": [
+     -0.0034179976890815226,
+     0.00706258153858724
+    ]
+   },
+   "ln": {
+    "r2": 0.9934789154340126,
+    "reported": true,
+    "wf": 0.0032436270833836565,
+    "se": 0.03991245630387066,
+    "ci90": [
+     -0.06457270611786023,
+     0.07105996028462755
+    ],
+    "dispersion_term": -0.002173615416080606,
+    "gain_term": -0.005417242499464255,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9940363451490093,
+    "reported": true,
+    "wf": -0.5366779125368331,
+    "se": 0.04112192072451696,
+    "ci90": [
+     -0.6065492794228278,
+     -0.46680654565083834
+    ],
+    "dispersion_term": -0.06044773179632843,
+    "gain_term": 0.4762301807405045,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.991991610721106,
+    "reported": true,
+    "wf": -0.9699424084116802,
+    "se": 0.04517257253552746,
+    "ci90": [
+     -1.0466963472648396,
+     -0.8931884695585207
+    ],
+    "dispersion_term": -0.05681453170440027,
+    "gain_term": 0.9131278767072799,
+    "label": "WF slope, lin target"
+   }
+  },
+  "pythia-6.9b|R2_early": {
+   "decoder_free": {
+    "slope": 0.007167943035928734,
+    "se": 0.0023082182480579287,
+    "ci90": [
+     0.0032459870275157073,
+     0.011089899044341761
+    ]
+   },
+   "ln": {
+    "r2": 0.9800000732180421,
+    "reported": true,
+    "wf": -0.06083860963222103,
+    "se": 0.04010395387567127,
+    "ci90": [
+     -0.1289803215332269,
+     0.0073031022687848335
+    ],
+    "dispersion_term": -0.05837145299411174,
+    "gain_term": 0.002467156638109282,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9818643346892089,
+    "reported": true,
+    "wf": -0.5192523667057684,
+    "se": 0.042110621382982466,
+    "ci90": [
+     -0.5908036616017133,
+     -0.44770107180982344
+    ],
+    "dispersion_term": -0.054606827107811826,
+    "gain_term": 0.4646455395979565,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9755165268252627,
+    "reported": true,
+    "wf": -0.8209130959292446,
+    "se": 0.04331317512069803,
+    "ci90": [
+     -0.8945076823818009,
+     -0.7473185094766882
+    ],
+    "dispersion_term": -0.018376901003741022,
+    "gain_term": 0.8025361949255034,
+    "label": "WF slope, lin target"
+   }
+  },
+  "pythia-6.9b|R2_late": {
+   "decoder_free": {
+    "slope": 0.005169168749238313,
+    "se": 0.005035511616410614,
+    "ci90": [
+     -0.0033868051306283386,
+     0.013725142629104965
+    ]
+   },
+   "ln": {
+    "r2": 0.9945087538590036,
+    "reported": true,
+    "wf": 0.12671347367118496,
+    "se": 0.042316396055514634,
+    "ci90": [
+     0.054812541467764556,
+     0.19861440587460538
+    ],
+    "dispersion_term": 0.12531301566944525,
+    "gain_term": -0.0014004580017397067,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9971230838396912,
+    "reported": true,
+    "wf": -0.48690178788682736,
+    "se": 0.03460511848411933,
+    "ci90": [
+     -0.5457002799595885,
+     -0.4281032958140663
+    ],
+    "dispersion_term": -0.00680840336944544,
+    "gain_term": 0.48009338451738204,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9960303211246865,
+    "reported": true,
+    "wf": -0.9013050161094904,
+    "se": 0.039435556636207875,
+    "ci90": [
+     -0.9683110361964636,
+     -0.8342989960225172
+    ],
+    "dispersion_term": 0.00018827548122358172,
+    "gain_term": 0.9014932915907138,
+    "label": "WF slope, lin target"
+   }
+  },
+  "pythia-12b|R2_early": {
+   "decoder_free": {
+    "slope": -0.009292488545960114,
+    "se": 0.0034003943390638835,
+    "ci90": [
+     -0.015070190468335068,
+     -0.00351478662358516
+    ]
+   },
+   "ln": {
+    "r2": 0.9798364460104046,
+    "reported": true,
+    "wf": -0.10969964802220142,
+    "se": 0.0409961439866168,
+    "ci90": [
+     -0.17935730425352076,
+     -0.040041991790882095
+    ],
+    "dispersion_term": -0.1094278039537944,
+    "gain_term": 0.0002718440684070226,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9830306039713461,
+    "reported": true,
+    "wf": -0.5853981838143902,
+    "se": 0.04356735095350044,
+    "ci90": [
+     -0.6594246472939528,
+     -0.5113717203348277
+    ],
+    "dispersion_term": -0.09884458040253638,
+    "gain_term": 0.48655360341185383,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9791268512545566,
+    "reported": true,
+    "wf": -0.9106179375135334,
+    "se": 0.054337429358736825,
+    "ci90": [
+     -1.0029441322893178,
+     -0.818291742737749
+    ],
+    "dispersion_term": -0.07650124412809625,
+    "gain_term": 0.8341166933854371,
+    "label": "WF slope, lin target"
+   }
+  },
+  "pythia-12b|R2_late": {
+   "decoder_free": {
+    "slope": 0.0004096869067900641,
+    "se": 0.005133761163533705,
+    "ci90": [
+     -0.008313225433938108,
+     0.009132599247518237
+    ]
+   },
+   "ln": {
+    "r2": 0.9960613976961639,
+    "reported": true,
+    "wf": -0.012431291415481851,
+    "se": 0.03554724063602963,
+    "ci90": [
+     -0.07283056869884959,
+     0.04796798586788589
+    ],
+    "dispersion_term": -0.014033336875374117,
+    "gain_term": -0.0016020454598922671,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9959481522351752,
+    "reported": true,
+    "wf": -0.5043868104948264,
+    "se": 0.03375050494510874,
+    "ci90": [
+     -0.5617332056062131,
+     -0.44704041538343964
+    ],
+    "dispersion_term": -0.03085904622776941,
+    "gain_term": 0.47352776426705684,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9937656481142678,
+    "reported": true,
+    "wf": -0.8413767059705808,
+    "se": 0.04588135079849145,
+    "ci90": [
+     -0.9193349491261619,
+     -0.7634184628149997
+    ],
+    "dispersion_term": 0.07950692331850337,
+    "gain_term": 0.9208836292890841,
+    "label": "WF slope, lin target"
+   }
+  },
+  "granite-4.1-3b-base|R2_early": {
+   "decoder_free": {
+    "slope": -0.003630690409405822,
+    "se": 0.0028853315361473037,
+    "ci90": [
+     -0.008533235202983118,
+     0.0012718543841714748
+    ]
+   },
+   "ln": {
+    "r2": 0.9798594153737809,
+    "reported": true,
+    "wf": -0.10952999414670878,
+    "se": 0.03040631887018126,
+    "ci90": [
+     -0.16119419231642923,
+     -0.05786579597698832
+    ],
+    "dispersion_term": -0.11117317301366605,
+    "gain_term": -0.001643178866957305,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.973241165399306,
+    "reported": true,
+    "wf": -0.6341501173202806,
+    "se": 0.032087517170537795,
+    "ci90": [
+     -0.688670884959099,
+     -0.5796293496814622
+    ],
+    "dispersion_term": -0.13444485810592544,
+    "gain_term": 0.4997052592143552,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9565751763931981,
+    "reported": true,
+    "wf": -0.880709226624368,
+    "se": 0.031564843246240974,
+    "ci90": [
+     -0.9343419048723494,
+     -0.8270765483763867
+    ],
+    "dispersion_term": -0.12509024074593392,
+    "gain_term": 0.7556189858784341,
+    "label": "WF slope, lin target"
+   }
+  },
+  "granite-4.1-3b-base|R2_late": {
+   "decoder_free": {
+    "slope": -0.0064204258082755745,
+    "se": 0.00411936487384022,
+    "ci90": [
+     -0.013419749997570243,
+     0.0005788983810190943
+    ]
+   },
+   "ln": {
+    "r2": 0.9944889144635283,
+    "reported": true,
+    "wf": -0.05815563508592645,
+    "se": 0.0366117171540016,
+    "ci90": [
+     -0.12036359319009063,
+     0.004052323018237727
+    ],
+    "dispersion_term": -0.052088817846668814,
+    "gain_term": 0.0060668172392576375,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9911426626848068,
+    "reported": true,
+    "wf": -0.5939980272724207,
+    "se": 0.035694698565311656,
+    "ci90": [
+     -0.6546478543087082,
+     -0.5333482002361332
+    ],
+    "dispersion_term": -0.07620885484162689,
+    "gain_term": 0.5177891724307938,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9842708314260449,
+    "reported": true,
+    "wf": -0.942354629584137,
+    "se": 0.03721667055171708,
+    "ci90": [
+     -1.0055904803561528,
+     -0.8791187788121211
+    ],
+    "dispersion_term": -0.09022847216653088,
+    "gain_term": 0.852126157417606,
+    "label": "WF slope, lin target"
+   }
+  },
+  "granite-4.1-8b-base|R2_early": {
+   "decoder_free": {
+    "slope": -0.003538441523912317,
+    "se": 0.0015190687705360936,
+    "ci90": [
+     -0.006119532327093205,
+     -0.0009573507207314286
+    ]
+   },
+   "ln": {
+    "r2": 0.9717371551967888,
+    "reported": true,
+    "wf": -0.030419410434908457,
+    "se": 0.015516774335914061,
+    "ci90": [
+     -0.0567843810736814,
+     -0.004054439796135515
+    ],
+    "dispersion_term": -0.04208787084009767,
+    "gain_term": -0.011668460405189207,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9532562739288234,
+    "reported": true,
+    "wf": -0.4888271675433039,
+    "se": 0.02195327197086312,
+    "ci90": [
+     -0.5261285652698378,
+     -0.45152576981677006
+    ],
+    "dispersion_term": -0.01694728640793279,
+    "gain_term": 0.47187988113537105,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9351023808313318,
+    "reported": true,
+    "wf": -0.7502962500488053,
+    "se": 0.026024084508658046,
+    "ci90": [
+     -0.7945144753782579,
+     -0.7060780247193527
+    ],
+    "dispersion_term": -0.0049162196451148915,
+    "gain_term": 0.7453800304036904,
+    "label": "WF slope, lin target"
+   }
+  },
+  "granite-4.1-8b-base|R2_late": {
+   "decoder_free": {
+    "slope": -0.005711772022338209,
+    "se": 0.004331439187961547,
+    "ci90": [
+     -0.013071437410389979,
+     0.001647893365713561
+    ]
+   },
+   "ln": {
+    "r2": 0.9916674445890112,
+    "reported": true,
+    "wf": -0.05472229974962583,
+    "se": 0.03166835606313518,
+    "ci90": [
+     -0.10853085942238476,
+     -0.000913740076866898
+    ],
+    "dispersion_term": -0.05437903746122693,
+    "gain_term": 0.0003432622883989102,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9924067459267111,
+    "reported": true,
+    "wf": -0.5453370370383149,
+    "se": 0.030881643208034867,
+    "ci90": [
+     -0.5978088716368516,
+     -0.49286520243977827
+    ],
+    "dispersion_term": -0.04355745996737186,
+    "gain_term": 0.5017795770709431,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9883375766873022,
+    "reported": true,
+    "wf": -0.8807696472494974,
+    "se": 0.044228494522942294,
+    "ci90": [
+     -0.9559194776363173,
+     -0.8056198168626774
+    ],
+    "dispersion_term": -0.014040299739919552,
+    "gain_term": 0.8667293475095778,
+    "label": "WF slope, lin target"
+   }
+  },
+  "granite-4.1-30b-base|R2_early": {
+   "decoder_free": {
+    "slope": 0.0026668000246889744,
+    "se": 0.0017814473576768036,
+    "ci90": [
+     -0.00036010532708636873,
+     0.0056937053764643175
+    ]
+   },
+   "ln": {
+    "r2": 0.9053489169153381,
+    "reported": true,
+    "wf": -0.10145169198516608,
+    "se": 0.007418804382665042,
+    "ci90": [
+     -0.11405718301631741,
+     -0.08884620095401476
+    ],
+    "dispersion_term": -0.02631923939480326,
+    "gain_term": 0.07513245259036282,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.924317899297451,
+    "reported": true,
+    "wf": -0.5479080840054793,
+    "se": 0.019176158734005824,
+    "ci90": [
+     -0.580490813575525,
+     -0.5153253544354336
+    ],
+    "dispersion_term": -0.008112640446800042,
+    "gain_term": 0.5397954435586794,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9139233241861383,
+    "reported": true,
+    "wf": -0.6979704796948707,
+    "se": 0.019040957415311026,
+    "ci90": [
+     -0.7303234850502991,
+     -0.6656174743394423
+    ],
+    "dispersion_term": 0.005350347498000393,
+    "gain_term": 0.7033208271928713,
+    "label": "WF slope, lin target"
+   }
+  },
+  "granite-4.1-30b-base|R2_late": {
+   "decoder_free": {
+    "slope": 0.0018597959012586597,
+    "se": 0.007704179493448176,
+    "ci90": [
+     -0.011230583693324286,
+     0.014950175495841607
+    ]
+   },
+   "ln": {
+    "r2": 0.9903252939339531,
+    "reported": true,
+    "wf": -0.048008337895538,
+    "se": 0.0439153364550295,
+    "ci90": [
+     -0.12262607294559037,
+     0.026609397154514366
+    ],
+    "dispersion_term": -0.04397665372019653,
+    "gain_term": 0.004031684175341458,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9906981996913078,
+    "reported": true,
+    "wf": -0.586001112552417,
+    "se": 0.047456838513485734,
+    "ci90": [
+     -0.6666363094645165,
+     -0.5053659156403176
+    ],
+    "dispersion_term": -0.06848717710232333,
+    "gain_term": 0.5175139354500937,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9861962930434278,
+    "reported": true,
+    "wf": -0.9086865866666599,
+    "se": 0.06541664566426368,
+    "ci90": [
+     -1.0198377772999756,
+     -0.7975353960333441
+    ],
+    "dispersion_term": -0.030654350289827458,
+    "gain_term": 0.8780322363768325,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Phi-4-mini-instruct|R2_early": {
+   "decoder_free": {
+    "slope": 0.005111689296474093,
+    "se": 0.0037882850348002262,
+    "ci90": [
+     -0.0013250881903673628,
+     0.011548466783315548
+    ]
+   },
+   "ln": {
+    "r2": 0.9778533600396648,
+    "reported": true,
+    "wf": -0.0616637701761827,
+    "se": 0.043915994699509395,
+    "ci90": [
+     -0.13628262366722094,
+     0.012955083314855537
+    ],
+    "dispersion_term": -0.04719315402670535,
+    "gain_term": 0.01447061614947734,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9888417023583538,
+    "reported": true,
+    "wf": -0.48929366633013366,
+    "se": 0.028748781582768747,
+    "ci90": [
+     -0.5381414980973245,
+     -0.44044583456294284
+    ],
+    "dispersion_term": -0.005699462026153353,
+    "gain_term": 0.48359420430398026,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9887542324970435,
+    "reported": true,
+    "wf": -0.7677583373048935,
+    "se": 0.04118463703840487,
+    "ci90": [
+     -0.8377362671748197,
+     -0.6977804074349673
+    ],
+    "dispersion_term": 0.05078723076396771,
+    "gain_term": 0.8185455680688613,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Phi-4-mini-instruct|R2_late": {
+   "decoder_free": {
+    "slope": 0.006522992894886756,
+    "se": 0.0034945608338860998,
+    "ci90": [
+     0.0005852901361654474,
+     0.012460695653608064
+    ]
+   },
+   "ln": {
+    "r2": 0.9925537344197519,
+    "reported": true,
+    "wf": -0.04615685073979631,
+    "se": 0.04544526519964344,
+    "ci90": [
+     -0.1233741290684927,
+     0.031060427588900083
+    ],
+    "dispersion_term": -0.04484367979068485,
+    "gain_term": 0.0013131709491114702,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.991628178662129,
+    "reported": true,
+    "wf": -0.49876626771525634,
+    "se": 0.01749772809139393,
+    "ci90": [
+     -0.5284971304182782,
+     -0.4690354050122345
+    ],
+    "dispersion_term": -0.007371914047010328,
+    "gain_term": 0.491394353668246,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9874882109349535,
+    "reported": true,
+    "wf": -0.8675494216015475,
+    "se": 0.02605705874021588,
+    "ci90": [
+     -0.9118236743390191,
+     -0.8232751688640758
+    ],
+    "dispersion_term": -0.00991380296249013,
+    "gain_term": 0.8576356186390575,
+    "label": "WF slope, lin target"
+   }
+  },
+  "phi-4|R2_early": {
+   "decoder_free": {
+    "slope": -0.0036658196944069107,
+    "se": 0.0016663182430902588,
+    "ci90": [
+     -0.006497106056047384,
+     -0.0008345333327664378
+    ]
+   },
+   "ln": {
+    "r2": 0.9812874525644363,
+    "reported": true,
+    "wf": -0.06540429568158831,
+    "se": 0.04039495967151143,
+    "ci90": [
+     -0.13404046339518408,
+     0.003231872032007449
+    ],
+    "dispersion_term": -0.04916846981138581,
+    "gain_term": 0.01623582587020251,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9862426382906705,
+    "reported": true,
+    "wf": -0.5110622873820498,
+    "se": 0.0181247839165376,
+    "ci90": [
+     -0.5418585975847185,
+     -0.48026597717938113
+    ],
+    "dispersion_term": -0.02338201879017183,
+    "gain_term": 0.48768026859187796,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.984005243554672,
+    "reported": true,
+    "wf": -0.8723918348502125,
+    "se": 0.033423528032066226,
+    "ci90": [
+     -0.9291826546515962,
+     -0.8156010150488289
+    ],
+    "dispersion_term": -0.03729161722411238,
+    "gain_term": 0.8351002176261002,
+    "label": "WF slope, lin target"
+   }
+  },
+  "phi-4|R2_late": {
+   "decoder_free": {
+    "slope": 0.0004657381753888632,
+    "se": 0.002718179416261314,
+    "ci90": [
+     -0.004152793933747781,
+     0.005084270284525507
+    ]
+   },
+   "ln": {
+    "r2": 0.9961835451804557,
+    "reported": true,
+    "wf": 0.13431543580899744,
+    "se": 0.07534720586007844,
+    "ci90": [
+     0.006290961958355046,
+     0.2623399096596398
+    ],
+    "dispersion_term": 0.13595085195565332,
+    "gain_term": 0.00163541614665587,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.995649054682936,
+    "reported": true,
+    "wf": -0.5005073285925496,
+    "se": 0.06803436018081394,
+    "ci90": [
+     -0.616106348708685,
+     -0.3849083084764143
+    ],
+    "dispersion_term": 0.0069314836318444956,
+    "gain_term": 0.5074388122243941,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.993503676852504,
+    "reported": true,
+    "wf": -0.9394551547174635,
+    "se": 0.06857848973236741,
+    "ci90": [
+     -1.055978720060579,
+     -0.8229315893743481
+    ],
+    "dispersion_term": -0.07370816653055137,
+    "gain_term": 0.8657469881869122,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Qwen2.5-0.5B|R2_early": {
+   "decoder_free": {
+    "slope": -0.0008927687206702153,
+    "se": 0.0025755797045227263,
+    "ci90": [
+     -0.005269005805615939,
+     0.0034834683642755086
+    ]
+   },
+   "ln": {
+    "r2": 0.768447603410039,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.7486063876798869,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.7476253746068109,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Qwen2.5-0.5B|R2_late": {
+   "decoder_free": {
+    "slope": 0.0032024912835896015,
+    "se": 0.003874354256235953,
+    "ci90": [
+     -0.0033805287435459937,
+     0.009785511310725196
+    ]
+   },
+   "ln": {
+    "r2": 0.9912703623484255,
+    "reported": true,
+    "wf": -0.04377179937823319,
+    "se": 0.019067207479340136,
+    "ci90": [
+     -0.07616940692690166,
+     -0.011374191829564721
+    ],
+    "dispersion_term": -0.05302814588244228,
+    "gain_term": -0.0092563465042091,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9860797469155844,
+    "reported": true,
+    "wf": -0.4669635441101945,
+    "se": 0.02147711236100277,
+    "ci90": [
+     -0.503455886174671,
+     -0.43047120204571804
+    ],
+    "dispersion_term": -0.020607599830089335,
+    "gain_term": 0.446355944280105,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9764453331298191,
+    "reported": true,
+    "wf": -0.6793750785414352,
+    "se": 0.05356523401507281,
+    "ci90": [
+     -0.7703892153390368,
+     -0.5883609417438336
+    ],
+    "dispersion_term": -0.0010362979327422982,
+    "gain_term": 0.6783387806086929,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Qwen2.5-1.5B|R2_early": {
+   "decoder_free": {
+    "slope": -0.0069606615921645925,
+    "se": 0.0027301673006576203,
+    "ci90": [
+     -0.01159956263966996,
+     -0.002321760544659225
+    ]
+   },
+   "ln": {
+    "r2": 0.8714859072863543,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.8276976699800179,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.80314500599254,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Qwen2.5-1.5B|R2_late": {
+   "decoder_free": {
+    "slope": -0.005879228850997689,
+    "se": 0.009600261232944489,
+    "ci90": [
+     -0.022191292173675468,
+     0.01043283447168009
+    ]
+   },
+   "ln": {
+    "r2": 0.9892315451391755,
+    "reported": true,
+    "wf": -0.12512777315843612,
+    "se": 0.032486435320823334,
+    "ci90": [
+     -0.18032635340777947,
+     -0.06992919290909279
+    ],
+    "dispersion_term": -0.12932138178908026,
+    "gain_term": -0.004193608630644128,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9714122259725707,
+    "reported": true,
+    "wf": -0.5078566274128353,
+    "se": 0.02631638116843668,
+    "ci90": [
+     -0.5525715018966832,
+     -0.4631417529289874
+    ],
+    "dispersion_term": -0.034481762170819726,
+    "gain_term": 0.47337486524201555,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9504729522945692,
+    "reported": true,
+    "wf": -0.8803698858240201,
+    "se": 0.08936644951743457,
+    "ci90": [
+     -1.0322148354644347,
+     -0.7285249361836056
+    ],
+    "dispersion_term": -0.012868817028343643,
+    "gain_term": 0.8675010687956766,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Qwen2.5-3B|R2_early": {
+   "decoder_free": {
+    "slope": -0.013238633264327664,
+    "se": 0.003787951750249457,
+    "ci90": [
+     -0.019674844458381382,
+     -0.006802422070273946
+    ]
+   },
+   "ln": {
+    "r2": 0.8956873485105563,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.8054690483288608,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.7685675164211992,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Qwen2.5-3B|R2_late": {
+   "decoder_free": {
+    "slope": 0.005688099600626278,
+    "se": 0.007822874995704249,
+    "ci90": [
+     -0.007603958729767929,
+     0.018980157931020487
+    ]
+   },
+   "ln": {
+    "r2": 0.9933884252076025,
+    "reported": true,
+    "wf": -0.06527615611195361,
+    "se": 0.02817475807728268,
+    "ci90": [
+     -0.11314864902710758,
+     -0.017403663196799653
+    ],
+    "dispersion_term": -0.06519949893255096,
+    "gain_term": 7.665717940265218e-05,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9904178044662749,
+    "reported": true,
+    "wf": -0.5171577157168457,
+    "se": 0.02599222387367968,
+    "ci90": [
+     -0.561321805780324,
+     -0.47299362565336733
+    ],
+    "dispersion_term": -0.028752442897558673,
+    "gain_term": 0.4884052728192869,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9844536507008481,
+    "reported": true,
+    "wf": -0.8980913671803759,
+    "se": 0.06377020877675782,
+    "ci90": [
+     -1.0064450524006487,
+     -0.789737681960103
+    ],
+    "dispersion_term": -0.04150084357015865,
+    "gain_term": 0.856590523610217,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Qwen2.5-14B|R2_early": {
+   "decoder_free": {
+    "slope": 0.004890937712067609,
+    "se": 0.00413245894005582,
+    "ci90": [
+     -0.0021306349590212055,
+     0.011912510383156423
+    ]
+   },
+   "ln": {
+    "r2": 0.9852000503075633,
+    "reported": true,
+    "wf": 0.016084962432867844,
+    "se": 0.02215745016821424,
+    "ci90": [
+     -0.02156335998701416,
+     0.05373328485274985
+    ],
+    "dispersion_term": 0.01531012900603963,
+    "gain_term": -0.0007748334268282111,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.88099498516677,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.8183096783650639,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Qwen2.5-14B|R2_late": {
+   "decoder_free": {
+    "slope": 0.02071398900127136,
+    "se": 0.00750552464329342,
+    "ci90": [
+     0.007961149231538322,
+     0.033466828771004396
+    ]
+   },
+   "ln": {
+    "r2": 0.9938977597770029,
+    "reported": true,
+    "wf": -0.027529502009951298,
+    "se": 0.053319852799482814,
+    "ci90": [
+     -0.11812670495234032,
+     0.06306770093243771
+    ],
+    "dispersion_term": -0.03061751727457839,
+    "gain_term": -0.003088015264627095,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.99307116499462,
+    "reported": true,
+    "wf": -0.4837750799333894,
+    "se": 0.041393244001960594,
+    "ci90": [
+     -0.5541074595330162,
+     -0.41344270033376257
+    ],
+    "dispersion_term": 0.0013962803323027545,
+    "gain_term": 0.48517136026569213,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9894939349908842,
+    "reported": true,
+    "wf": -0.9146094049279779,
+    "se": 0.07000217148590304,
+    "ci90": [
+     -1.0335519864157083,
+     -0.7956668234402475
+    ],
+    "dispersion_term": 0.013052515962349442,
+    "gain_term": 0.9276619208903274,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Qwen2.5-32B|R2_early": {
+   "decoder_free": {
+    "slope": 0.00560193860869981,
+    "se": 0.003375091420708171,
+    "ci90": [
+     -0.0001327704412467821,
+     0.011336647658646403
+    ]
+   },
+   "ln": {
+    "r2": 0.978780422586277,
+    "reported": true,
+    "wf": 0.0037610639413889757,
+    "se": 0.025113359593406125,
+    "ci90": [
+     -0.038909724070821654,
+     0.046431851953599605
+    ],
+    "dispersion_term": 0.0033881069839945335,
+    "gain_term": -0.0003729569573944487,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.880068749642271,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.8248253764070679,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Qwen2.5-32B|R2_late": {
+   "decoder_free": {
+    "slope": 0.026321196110864163,
+    "se": 0.005943334457909843,
+    "ci90": [
+     0.016222715905701734,
+     0.03641967631602659
+    ]
+   },
+   "ln": {
+    "r2": 0.9951604724575457,
+    "reported": true,
+    "wf": -0.0028725043464633195,
+    "se": 0.0544054946773253,
+    "ci90": [
+     -0.09531435074463107,
+     0.08956934205170444
+    ],
+    "dispersion_term": -0.00480846479210354,
+    "gain_term": -0.0019359604456402194,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9951852036587368,
+    "reported": true,
+    "wf": -0.46828604826352926,
+    "se": 0.042685611713492506,
+    "ci90": [
+     -0.5408143247700392,
+     -0.3957577717570193
+    ],
+    "dispersion_term": 0.03181491816430483,
+    "gain_term": 0.5001009664278342,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9929033717587321,
+    "reported": true,
+    "wf": -0.8534575752989629,
+    "se": 0.04881900066230411,
+    "ci90": [
+     -0.9364072587326405,
+     -0.7705078918652853
+    ],
+    "dispersion_term": 0.059792388402489356,
+    "gain_term": 0.9132499637014524,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Qwen2.5-7B-Instruct|R2_early": {
+   "decoder_free": {
+    "slope": 0.009354313934151964,
+    "se": 0.007418914626298334,
+    "ci90": [
+     -0.003251364414936198,
+     0.021959992283240123
+    ]
+   },
+   "ln": {
+    "r2": 0.8737295846981531,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.8327690046830754,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.8102414501609824,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Qwen2.5-7B-Instruct|R2_late": {
+   "decoder_free": {
+    "slope": 0.01755318628694088,
+    "se": 0.008126409159723664,
+    "ci90": [
+     0.0037453848549850316,
+     0.03136098771889673
+    ]
+   },
+   "ln": {
+    "r2": 0.9918091447423589,
+    "reported": true,
+    "wf": -0.05368891587932147,
+    "se": 0.04755747987070569,
+    "ci90": [
+     -0.1344951152414603,
+     0.027117283482817348
+    ],
+    "dispersion_term": -0.055002696333381826,
+    "gain_term": -0.001313780454060361,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9926079530314722,
+    "reported": true,
+    "wf": -0.5103792756041351,
+    "se": 0.04117319223987752,
+    "ci90": [
+     -0.5803377593075703,
+     -0.44042079190069994
+    ],
+    "dispersion_term": -0.0177683310313528,
+    "gain_term": 0.4926109445727822,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9889984663370949,
+    "reported": true,
+    "wf": -0.9098349819556346,
+    "se": 0.0417769731922144,
+    "ci90": [
+     -0.9808193661932915,
+     -0.8388505977179778
+    ],
+    "dispersion_term": -0.009568146361655865,
+    "gain_term": 0.9002668355939787,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Falcon3-1B-Base|R2_early": {
+   "decoder_free": {
+    "slope": -0.01704362314458838,
+    "se": 0.0035833711219607402,
+    "ci90": [
+     -0.023132225864011535,
+     -0.010955020425165225
+    ]
+   },
+   "ln": {
+    "r2": 0.82934678543066,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.7745303312080953,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.7337418375435951,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Falcon3-1B-Base|R2_late": {
+   "decoder_free": {
+    "slope": 0.005593769928930229,
+    "se": 0.002303300589850541,
+    "ci90": [
+     0.0016801696464846284,
+     0.00950737021137583
+    ]
+   },
+   "ln": {
+    "r2": 0.985513611966081,
+    "reported": true,
+    "wf": -0.06252924227750328,
+    "se": 0.056712000689516005,
+    "ci90": [
+     -0.15889013537784627,
+     0.033831650822839704
+    ],
+    "dispersion_term": -0.06615161917621734,
+    "gain_term": -0.003622376898714069,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.977610510420279,
+    "reported": true,
+    "wf": -0.44349235774994344,
+    "se": 0.049799863582626,
+    "ci90": [
+     -0.5281086518808645,
+     -0.3588760636190223
+    ],
+    "dispersion_term": 0.024867346928796375,
+    "gain_term": 0.4683597046787398,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9646640124863708,
+    "reported": true,
+    "wf": -0.8348480077298089,
+    "se": 0.07383653397321537,
+    "ci90": [
+     -0.960305658149258,
+     -0.7093903573103599
+    ],
+    "dispersion_term": 0.039335936913992064,
+    "gain_term": 0.874183944643801,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Falcon3-3B-Base|R2_early": {
+   "decoder_free": {
+    "slope": -0.010209281741134113,
+    "se": 0.0031424679221985067,
+    "ci90": [
+     -0.01554873391775616,
+     -0.004869829564512066
+    ]
+   },
+   "ln": {
+    "r2": 0.8456788878075889,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.8038283938220503,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.7812340224930434,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Falcon3-3B-Base|R2_late": {
+   "decoder_free": {
+    "slope": -5.5947328696354624e-06,
+    "se": 0.0023478641012994656,
+    "ci90": [
+     -0.003994914082015339,
+     0.003983724616276068
+    ]
+   },
+   "ln": {
+    "r2": 0.9940756046040662,
+    "reported": true,
+    "wf": -0.09413982416089764,
+    "se": 0.0385288107306431,
+    "ci90": [
+     -0.15960516777352715,
+     -0.028674480548268128
+    ],
+    "dispersion_term": -0.10025265024492204,
+    "gain_term": -0.0061128260840243994,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9902767294271847,
+    "reported": true,
+    "wf": -0.5306485423886436,
+    "se": 0.04044754996408938,
+    "ci90": [
+     -0.5993740676896918,
+     -0.4619230170875953
+    ],
+    "dispersion_term": -0.052017258959188295,
+    "gain_term": 0.47863128342945516,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9823763702207131,
+    "reported": true,
+    "wf": -0.9297197190595156,
+    "se": 0.05008699154519517,
+    "ci90": [
+     -1.0148238800717115,
+     -0.8446155580473197
+    ],
+    "dispersion_term": -0.04895832852888629,
+    "gain_term": 0.8807613905306294,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Falcon3-7B-Base|R2_early": {
+   "decoder_free": {
+    "slope": -0.007340736925634594,
+    "se": 0.005471881367531747,
+    "ci90": [
+     -0.016638158443192858,
+     0.0019566845919236717
+    ]
+   },
+   "ln": {
+    "r2": 0.8292067650371779,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.8084400058337307,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.7902766281887073,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Falcon3-7B-Base|R2_late": {
+   "decoder_free": {
+    "slope": 0.001531078378774138,
+    "se": 0.0026578613293432815,
+    "ci90": [
+     -0.0029849656386912804,
+     0.006047122396239556
+    ]
+   },
+   "ln": {
+    "r2": 0.9898765753289397,
+    "reported": true,
+    "wf": -0.14177708268552486,
+    "se": 0.04015095473685061,
+    "ci90": [
+     -0.2099986550200309,
+     -0.07355551035101883
+    ],
+    "dispersion_term": -0.1458469416129969,
+    "gain_term": -0.0040698589274720635,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9877404570302305,
+    "reported": true,
+    "wf": -0.570775175724098,
+    "se": 0.041565299894245504,
+    "ci90": [
+     -0.6413999001403804,
+     -0.5001504513078155
+    ],
+    "dispersion_term": -0.07469606939055448,
+    "gain_term": 0.4960791063335436,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9836580726106238,
+    "reported": true,
+    "wf": -0.9148330267096693,
+    "se": 0.040708395680100734,
+    "ci90": [
+     -0.9840017620165479,
+     -0.8456642914027906
+    ],
+    "dispersion_term": -0.036559053288425694,
+    "gain_term": 0.8782739734212435,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Falcon3-10B-Base|R2_early": {
+   "decoder_free": {
+    "slope": 0.00035803525906400943,
+    "se": 0.0036396187112828883,
+    "ci90": [
+     -0.005826139259553765,
+     0.006542209777681784
+    ]
+   },
+   "ln": {
+    "r2": 0.8377470965084173,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.8026593177280372,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.7909718460817732,
+    "reported": false,
+    "wf": null,
+    "se": null,
+    "ci90": null,
+    "dispersion_term": null,
+    "gain_term": null,
+    "label": "WF slope, lin target"
+   }
+  },
+  "Falcon3-10B-Base|R2_late": {
+   "decoder_free": {
+    "slope": 0.00806950864799274,
+    "se": 0.0023445279564223375,
+    "ci90": [
+     0.004085857832772197,
+     0.012053159463213284
+    ]
+   },
+   "ln": {
+    "r2": 0.9862278132139982,
+    "reported": true,
+    "wf": -0.12911368489981162,
+    "se": 0.04785643714060213,
+    "ci90": [
+     -0.21042785063901015,
+     -0.04779951916061309
+    ],
+    "dispersion_term": -0.12629582358804028,
+    "gain_term": 0.0028178613117713176,
+    "label": "WF slope, ln-n target"
+   },
+   "sqrt": {
+    "r2": 0.9824714529815335,
+    "reported": true,
+    "wf": -0.5743939617346004,
+    "se": 0.04244475114473794,
+    "ci90": [
+     -0.6465129855391133,
+     -0.5022749379300876
+    ],
+    "dispersion_term": -0.07106914872193149,
+    "gain_term": 0.5033248130126688,
+    "label": "WF slope, sqrt target"
+   },
+   "lin": {
+    "r2": 0.9763751735059514,
+    "reported": true,
+    "wf": -0.9493477786595548,
+    "se": 0.041574038278643935,
+    "ci90": [
+     -1.019987350700937,
+     -0.8787082066181727
+    ],
+    "dispersion_term": -0.05168421769871058,
+    "gain_term": 0.8976635609608443,
+    "label": "WF slope, lin target"
+   }
+  }
+ },
+ "hs6": {
+  "Llama-3.2-1B": {
+   "family": "Llama",
+   "role": "T1",
+   "digit": false,
+   "S_round": 0.41819519038179154,
+   "tH": 3.6077052198824
+  },
+  "Llama-3.2-3B": {
+   "family": "Llama",
+   "role": "T1",
+   "digit": false,
+   "S_round": 0.3071368029279472,
+   "tH": 3.459370528792106
+  },
+  "Llama-3.1-8B": {
+   "family": "Llama",
+   "role": "T1",
+   "digit": false,
+   "S_round": 0.34092916404177087,
+   "tH": 3.877138300339656
+  },
+  "Llama-3.1-70B": {
+   "family": "Llama",
+   "role": "T1",
+   "digit": false,
+   "S_round": 0.2418425561196358,
+   "tH": 2.734631963195355
+  },
+  "Meta-Llama-3-8B": {
+   "family": "Llama",
+   "role": "seen",
+   "digit": false,
+   "S_round": 0.35811396505013926,
+   "tH": 3.6412867166696334
+  },
+  "Meta-Llama-3-8B-Instruct": {
+   "family": "Llama",
+   "role": "pair_inst",
+   "digit": false,
+   "S_round": 0.3051545017545575,
+   "tH": 3.8670729330772824
+  },
+  "OLMo-2-0425-1B": {
+   "family": "OLMo",
+   "role": "T1",
+   "digit": false,
+   "S_round": 0.295042754526034,
+   "tH": 2.609182643282622
+  },
+  "OLMo-2-1124-7B": {
+   "family": "OLMo",
+   "role": "T1",
+   "digit": false,
+   "S_round": 0.3130110098320081,
+   "tH": 4.8228088903608475
+  },
+  "OLMo-2-1124-13B": {
+   "family": "OLMo",
+   "role": "T1",
+   "digit": false,
+   "S_round": 0.21864205729480257,
+   "tH": 3.7194735239054375
+  },
+  "Olmo-3-1125-32B": {
+   "family": "OLMo",
+   "role": "T1",
+   "digit": false,
+   "S_round": 0.31712823546534485,
+   "tH": 4.410580827567146
+  },
+  "Olmo-3-1025-7B": {
+   "family": "OLMo",
+   "role": "seen",
+   "digit": false,
+   "S_round": 0.36632833889793553,
+   "tH": 3.1430286602542914
+  },
+  "Olmo-3-7B-Instruct": {
+   "family": "OLMo",
+   "role": "pair_inst",
+   "digit": false,
+   "S_round": 0.3037375158041282,
+   "tH": 3.037188331528242
+  },
+  "pythia-160m": {
+   "family": "Pythia",
+   "role": "T1",
+   "digit": false,
+   "S_round": 0.034962408899616826,
+   "tH": 0.4399238469681224
+  },
+  "pythia-410m": {
+   "family": "Pythia",
+   "role": "T1",
+   "digit": false,
+   "S_round": 0.1798640151310565,
+   "tH": 3.6080637609006403
+  },
+  "pythia-1b": {
+   "family": "Pythia",
+   "role": "T1",
+   "digit": false,
+   "S_round": 0.07239838292619155,
+   "tH": 1.2255731125006797
+  },
+  "pythia-2.8b": {
+   "family": "Pythia",
+   "role": "T1",
+   "digit": false,
+   "S_round": 0.07114964880633196,
+   "tH": 4.187572969896299
+  },
+  "pythia-6.9b": {
+   "family": "Pythia",
+   "role": "T1",
+   "digit": false,
+   "S_round": 0.13428669657698983,
+   "tH": 1.7466573142183008
+  },
+  "pythia-12b": {
+   "family": "Pythia",
+   "role": "T1",
+   "digit": false,
+   "S_round": 0.07772880979806512,
+   "tH": 1.3694703903973948
+  },
+  "granite-4.1-3b-base": {
+   "family": "Granite",
+   "role": "T1",
+   "digit": false,
+   "S_round": 0.32699892250658313,
+   "tH": 3.2041490766942866
+  },
+  "granite-4.1-8b-base": {
+   "family": "Granite",
+   "role": "T1",
+   "digit": false,
+   "S_round": 0.27948615680763533,
+   "tH": 2.646227859532782
+  },
+  "granite-4.1-30b-base": {
+   "family": "Granite",
+   "role": "T1",
+   "digit": false,
+   "S_round": 0.16702179939657935,
+   "tH": 0.6090541656889921
+  },
+  "Phi-4-mini-instruct": {
+   "family": "Phi-4",
+   "role": "descr_single",
+   "digit": false,
+   "S_round": 0.19769912226807407,
+   "tH": 2.079734649988499
+  },
+  "phi-4": {
+   "family": "Phi-4",
+   "role": "descr_single",
+   "digit": false,
+   "S_round": 0.39788020922346834,
+   "tH": 1.5952274897677143
+  },
+  "Qwen2.5-0.5B": {
+   "family": "Qwen",
+   "role": "descr_digit",
+   "digit": true,
+   "S_round": 0.19478762845482378,
+   "tH": 4.542549663663344
+  },
+  "Qwen2.5-1.5B": {
+   "family": "Qwen",
+   "role": "descr_digit",
+   "digit": true,
+   "S_round": 0.17054076997650924,
+   "tH": 5.969731566988699
+  },
+  "Qwen2.5-3B": {
+   "family": "Qwen",
+   "role": "descr_digit",
+   "digit": true,
+   "S_round": 0.10908457750352174,
+   "tH": 5.863174931048462
+  },
+  "Qwen2.5-7B": {
+   "family": "Qwen",
+   "role": "descr_digit_seen",
+   "digit": true,
+   "S_round": 0.1727034200341958,
+   "tH": 9.082497944262832
+  },
+  "Qwen2.5-14B": {
+   "family": "Qwen",
+   "role": "descr_digit",
+   "digit": true,
+   "S_round": 0.22689971118326357,
+   "tH": 5.852900709663231
+  },
+  "Qwen2.5-32B": {
+   "family": "Qwen",
+   "role": "descr_digit",
+   "digit": true,
+   "S_round": 0.12337229116937332,
+   "tH": 1.7643185244414459
+  },
+  "Qwen2.5-7B-Instruct": {
+   "family": "Qwen",
+   "role": "pair_inst",
+   "digit": false,
+   "S_round": 0.18314944791569499,
+   "tH": 9.110943381143079
+  },
+  "Falcon3-1B-Base": {
+   "family": "Falcon3",
+   "role": "descr_digit",
+   "digit": true,
+   "S_round": 0.18142510167409232,
+   "tH": 5.292313275822251
+  },
+  "Falcon3-3B-Base": {
+   "family": "Falcon3",
+   "role": "descr_digit",
+   "digit": true,
+   "S_round": 0.2608557232437876,
+   "tH": 5.633108825064622
+  },
+  "Falcon3-7B-Base": {
+   "family": "Falcon3",
+   "role": "descr_digit",
+   "digit": true,
+   "S_round": 0.13426201667737914,
+   "tH": 1.946729222470548
+  },
+  "Falcon3-10B-Base": {
+   "family": "Falcon3",
+   "role": "descr_digit",
+   "digit": true,
+   "S_round": 0.2284411652467372,
+   "tH": 4.48948029130936
+  }
+ },
+ "hs6_rank": {
+  "S_round": {
+   "U": 11.0,
+   "p": 0.0021899994345199467,
+   "n_digit": 10,
+   "n_t1": 11
+  },
+  "tH": {
+   "U": 88.0,
+   "p": 0.022103704915562395,
+   "n_digit": 10,
+   "n_t1": 11
+  }
+ }
+}

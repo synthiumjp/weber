@@ -1,0 +1,396 @@
+{
+ "tiiuae/Falcon3-1B-Base": {
+  "sha": "cb37ef3559b157b5c9d9226296ba01a5162da1f7",
+  "license": "other",
+  "license_name": "falcon-llm-license",
+  "license_link": "https://falconllm.tii.ae/falcon-terms-and-conditions.html",
+  "gated": false,
+  "last_modified": "2025-03-10T04:53:37.000Z",
+  "tags": [
+   "transformers",
+   "safetensors",
+   "llama",
+   "text-generation",
+   "falcon3",
+   "en",
+   "fr",
+   "es",
+   "pt",
+   "license:other",
+   "text-generation-inference",
+   "endpoints_compatible",
+   "region:us"
+  ],
+  "base_model": null,
+  "safetensors": {
+   "parameters": {
+    "BF16": 1669408768
+   },
+   "total": 1669408768
+  },
+  "weight_files": [
+   {
+    "name": "model.safetensors",
+    "size": 3338836632,
+    "sha256": "9c2c3117923ab2e22e8d07a92cd8fd069ce70a8b1c8557894194bbfd8fcee196"
+   }
+  ],
+  "weight_bytes": 3338836632,
+  "other_files": [
+   {
+    "name": ".gitattributes",
+    "size": 1519,
+    "blob_id": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+   },
+   {
+    "name": "README.md",
+    "size": 6163,
+    "blob_id": "e1697c8f982c4f4d583915a727e7f5fe7779470e"
+   },
+   {
+    "name": "config.json",
+    "size": 653,
+    "blob_id": "bdd40927feb26d5386ab912424324edc8a37c59c"
+   },
+   {
+    "name": "generation_config.json",
+    "size": 91,
+    "blob_id": "e3244af1c441bc924b4582e121d81804e4903608"
+   },
+   {
+    "name": "special_tokens_map.json",
+    "size": 826,
+    "blob_id": "220f2d25715974c52c2d263f523ab419fad51a93"
+   },
+   {
+    "name": "tokenizer.json",
+    "size": 9780754,
+    "blob_id": "08c336b4b25e04ffba3c47693c880747cf010009"
+   },
+   {
+    "name": "tokenizer_config.json",
+    "size": 362401,
+    "blob_id": "305b8ae56f74882288fe05b316fababe95226766"
+   }
+  ],
+  "fetched": {
+   "config.json": "b9be6e41dc8db67b2343521be7e5696d827685bf868243fccc6157b528be8cea",
+   "tokenizer.json": "96c1b62711ea59cb36cf4ab46cc551fc64b2168ac0a288448026088fb9ec7f4a",
+   "tokenizer_config.json": "c903682be7d186ef877a9742482509136f79f859c96bb42ee96bd646e1d03195",
+   "generation_config.json": "d73b51e1439fa01071982bae4dadae8220bb3da55f0baf3ccf2760ddbf534d8a",
+   "special_tokens_map.json": "1d14eedf90af206dde753809a93b13ff59c5bbc424f3e54c02bca1a26b982f37",
+   "README.md": "80e71fd7f30eab54702bda974219037b482c4916d76ebba3c708f4759c45be38"
+  }
+ },
+ "tiiuae/Falcon3-3B-Base": {
+  "sha": "092c29e3114ff551bd06b93b85424cdb525d227c",
+  "license": "other",
+  "license_name": "falcon-llm-license",
+  "license_link": "https://falconllm.tii.ae/falcon-terms-and-conditions.html",
+  "gated": false,
+  "last_modified": "2024-12-20T12:19:53.000Z",
+  "tags": [
+   "transformers",
+   "safetensors",
+   "llama",
+   "text-generation",
+   "falcon3",
+   "en",
+   "fr",
+   "es",
+   "pt",
+   "license:other",
+   "text-generation-inference",
+   "endpoints_compatible",
+   "deploy:sagemaker",
+   "deploy:azure",
+   "region:us"
+  ],
+  "base_model": null,
+  "safetensors": {
+   "parameters": {
+    "BF16": 3227655168
+   },
+   "total": 3227655168
+  },
+  "weight_files": [
+   {
+    "name": "model-00001-of-00002.safetensors",
+    "size": 4989378032,
+    "sha256": "8f8a63e9867330c7f211e00479c51d76ca2c24523d40571c651182f270e40363"
+   },
+   {
+    "name": "model-00002-of-00002.safetensors",
+    "size": 1465955608,
+    "sha256": "dea5f9d277c03a9f04d80b2c1d065763ffae625f13ceacc05d2429bbb59362ea"
+   }
+  ],
+  "weight_bytes": 6455333640,
+  "other_files": [
+   {
+    "name": ".gitattributes",
+    "size": 1519,
+    "blob_id": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+   },
+   {
+    "name": "README.md",
+    "size": 6075,
+    "blob_id": "c9ad40642baf6fe1ca86374209dcdb8b6921ead8"
+   },
+   {
+    "name": "config.json",
+    "size": 655,
+    "blob_id": "b48fbb6785f6ac538947d3456f16265f81d340f7"
+   },
+   {
+    "name": "generation_config.json",
+    "size": 91,
+    "blob_id": "e3244af1c441bc924b4582e121d81804e4903608"
+   },
+   {
+    "name": "model.safetensors.index.json",
+    "size": 16519,
+    "blob_id": "deb9a2c16306eb616f684217c4673d4a4b575d89"
+   },
+   {
+    "name": "special_tokens_map.json",
+    "size": 826,
+    "blob_id": "220f2d25715974c52c2d263f523ab419fad51a93"
+   },
+   {
+    "name": "tokenizer.json",
+    "size": 9780754,
+    "blob_id": "08c336b4b25e04ffba3c47693c880747cf010009"
+   },
+   {
+    "name": "tokenizer_config.json",
+    "size": 362401,
+    "blob_id": "305b8ae56f74882288fe05b316fababe95226766"
+   }
+  ],
+  "fetched": {
+   "config.json": "6683fbccd54b8164cc987e3f7c88819cbac89eaaaab2b7c1f7572bc358fbd099",
+   "tokenizer.json": "96c1b62711ea59cb36cf4ab46cc551fc64b2168ac0a288448026088fb9ec7f4a",
+   "tokenizer_config.json": "c903682be7d186ef877a9742482509136f79f859c96bb42ee96bd646e1d03195",
+   "generation_config.json": "d73b51e1439fa01071982bae4dadae8220bb3da55f0baf3ccf2760ddbf534d8a",
+   "special_tokens_map.json": "1d14eedf90af206dde753809a93b13ff59c5bbc424f3e54c02bca1a26b982f37",
+   "README.md": "9bf9c314b8173b7efa247fab536d6b505982fa25a1e114890dc784266835f7ad"
+  }
+ },
+ "tiiuae/Falcon3-7B-Base": {
+  "sha": "bf3d7ed586cb22a921520e2d681a9d3d7642cde8",
+  "license": "other",
+  "license_name": "falcon-llm-license",
+  "license_link": "https://falconllm.tii.ae/falcon-terms-and-conditions.html",
+  "gated": false,
+  "last_modified": "2024-12-17T16:23:16.000Z",
+  "tags": [
+   "transformers",
+   "safetensors",
+   "llama",
+   "text-generation",
+   "falcon3",
+   "en",
+   "fr",
+   "es",
+   "pt",
+   "license:other",
+   "text-generation-inference",
+   "endpoints_compatible",
+   "deploy:sagemaker",
+   "deploy:azure",
+   "region:us"
+  ],
+  "base_model": null,
+  "safetensors": {
+   "parameters": {
+    "BF16": 7455550464
+   },
+   "total": 7455550464
+  },
+  "weight_files": [
+   {
+    "name": "model-00001-of-00004.safetensors",
+    "size": 4938900432,
+    "sha256": "53d9c6da709ba945fc753a055e3735dc96778ed7c21fc5e18fda7e46a2ebe558"
+   },
+   {
+    "name": "model-00002-of-00004.safetensors",
+    "size": 4942085160,
+    "sha256": "f1a991d77660a3415a6cdb23b4cbda1d5f94860902eb178768d19323bb96380c"
+   },
+   {
+    "name": "model-00003-of-00004.safetensors",
+    "size": 4224838512,
+    "sha256": "64d3170c20cb059ff47b5c4ca8d4d9aa92877a07e2f4deb5d8c2aaf8179c1445"
+   },
+   {
+    "name": "model-00004-of-00004.safetensors",
+    "size": 805306496,
+    "sha256": "ee9ce0968e247936874716ae370e08f2239f8eb3f73d21f8664658a52763f360"
+   }
+  ],
+  "weight_bytes": 14911130600,
+  "other_files": [
+   {
+    "name": ".gitattributes",
+    "size": 1519,
+    "blob_id": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+   },
+   {
+    "name": "README.md",
+    "size": 6044,
+    "blob_id": "1e532a14ef4415da228f8d9b79f3d1db4bf752b2"
+   },
+   {
+    "name": "config.json",
+    "size": 659,
+    "blob_id": "79d9aca37699461c57b505ef0f74b0219af7ad0d"
+   },
+   {
+    "name": "generation_config.json",
+    "size": 113,
+    "blob_id": "4a82f6ae596bfb8b5eb0c7e772e1249795851446"
+   },
+   {
+    "name": "model.safetensors.index.json",
+    "size": 20978,
+    "blob_id": "e08d23a8c068cb77d1fc75ad018a1ee3b91c3e03"
+   },
+   {
+    "name": "special_tokens_map.json",
+    "size": 686,
+    "blob_id": "344c54d994fe147b410ef7dcf4da29a36106eb5f"
+   },
+   {
+    "name": "tokenizer.json",
+    "size": 9780770,
+    "blob_id": "76b53d411d71f8e849be8681691dffb0d5e70b61"
+   },
+   {
+    "name": "tokenizer_config.json",
+    "size": 362285,
+    "blob_id": "47668811c60ec37ca710f1121edaa66e485724c3"
+   }
+  ],
+  "fetched": {
+   "config.json": "5e9612ae5bb5938e906c84825e247b96ab11c8998fb51e7ae44622c898e43e79",
+   "tokenizer.json": "e2e711116dd552812f739848c8592d4a1938a6db8a64e63ef1ccbbd5d8786a52",
+   "tokenizer_config.json": "7bb745a83100c2afffd587adc5f62bf8c7a6e897e2d7c6a874bf393d2b498b29",
+   "generation_config.json": "615d05e2d3d650048a367a891cf42aaac3bd1be6964ca17089f8020b2058258e",
+   "special_tokens_map.json": "3efa6030d8bc43c277b6eaf693c68a3d7f14ee8176540694c247ad157f90683e",
+   "README.md": "3ff53e710f412f703ed5f1f1f3520d903d03d69d358aaeb03d255b3954773d43"
+  }
+ },
+ "tiiuae/Falcon3-10B-Base": {
+  "sha": "34bb99a889fe0426412da3dd2b46e6f64c8fd003",
+  "license": "other",
+  "license_name": "falcon-llm-license",
+  "license_link": "https://falconllm.tii.ae/falcon-terms-and-conditions.html",
+  "gated": false,
+  "last_modified": "2024-12-18T04:17:10.000Z",
+  "tags": [
+   "transformers",
+   "safetensors",
+   "llama",
+   "text-generation",
+   "falcon3",
+   "en",
+   "fr",
+   "es",
+   "pt",
+   "license:other",
+   "model-index",
+   "text-generation-inference",
+   "endpoints_compatible",
+   "deploy:sagemaker",
+   "deploy:azure",
+   "region:us"
+  ],
+  "base_model": null,
+  "safetensors": {
+   "parameters": {
+    "BF16": 10305653760
+   },
+   "total": 10305653760
+  },
+  "weight_files": [
+   {
+    "name": "model-00001-of-00005.safetensors",
+    "size": 4938900432,
+    "sha256": "3679dcbf72d62354d88fc30839b3ea59cf16773213a8cfd1636cc34abe112798"
+   },
+   {
+    "name": "model-00002-of-00005.safetensors",
+    "size": 4942085160,
+    "sha256": "d75fed6dc2ff55975fe3cc11160490afc984a5a98cbd3e5752e0d1e9691c5acc"
+   },
+   {
+    "name": "model-00003-of-00005.safetensors",
+    "size": 4891740544,
+    "sha256": "70d1672b993d8cb6ce45f1f36ce801311a234617d06d52868a87f67f7b55298b"
+   },
+   {
+    "name": "model-00004-of-00005.safetensors",
+    "size": 4891740536,
+    "sha256": "6286c3cb7c53f79207b94035a67b7946c22cc769df2adbf71d04384327517885"
+   },
+   {
+    "name": "model-00005-of-00005.safetensors",
+    "size": 946883120,
+    "sha256": "e484cd6df773bfe23c49fb09068aaa685a84fdff1f92bc86afa9950f58c2dcc1"
+   }
+  ],
+  "weight_bytes": 20611349792,
+  "other_files": [
+   {
+    "name": ".gitattributes",
+    "size": 1519,
+    "blob_id": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+   },
+   {
+    "name": "README.md",
+    "size": 9088,
+    "blob_id": "7a40f00286c2f98bda5de10525fdc56d27259c35"
+   },
+   {
+    "name": "config.json",
+    "size": 659,
+    "blob_id": "b048eeea1e975ebcf5ff40a3b34bd3d23fc56148"
+   },
+   {
+    "name": "generation_config.json",
+    "size": 91,
+    "blob_id": "e3244af1c441bc924b4582e121d81804e4903608"
+   },
+   {
+    "name": "model.safetensors.index.json",
+    "size": 29894,
+    "blob_id": "591d8810b095f5f5b1599c2153fcda961ae278a5"
+   },
+   {
+    "name": "special_tokens_map.json",
+    "size": 826,
+    "blob_id": "220f2d25715974c52c2d263f523ab419fad51a93"
+   },
+   {
+    "name": "tokenizer.json",
+    "size": 9780754,
+    "blob_id": "08c336b4b25e04ffba3c47693c880747cf010009"
+   },
+   {
+    "name": "tokenizer_config.json",
+    "size": 362401,
+    "blob_id": "305b8ae56f74882288fe05b316fababe95226766"
+   }
+  ],
+  "fetched": {
+   "config.json": "c2a1e6513eb01c2b8fee330fed72cc65b9e45452beec4e24f3cfb5f8ab898eaa",
+   "tokenizer.json": "96c1b62711ea59cb36cf4ab46cc551fc64b2168ac0a288448026088fb9ec7f4a",
+   "tokenizer_config.json": "c903682be7d186ef877a9742482509136f79f859c96bb42ee96bd646e1d03195",
+   "generation_config.json": "d73b51e1439fa01071982bae4dadae8220bb3da55f0baf3ccf2760ddbf534d8a",
+   "special_tokens_map.json": "1d14eedf90af206dde753809a93b13ff59c5bbc424f3e54c02bca1a26b982f37",
+   "README.md": "4f364dc4732c1266d6f1cd2e6352bddb24f682e130f2c29faa76f47335f3a741"
+  }
+ }
+}

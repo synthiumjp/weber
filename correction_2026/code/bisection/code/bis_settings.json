@@ -1,0 +1,107 @@
+{
+ "_comment": "Settings of the bisection run code (plan v1.0). Part of the filed code hashes. Machine-specific paths and the priority-process pattern are NOT here (they come from the sweep's local configuration or the environment). start_free_gb = own cap + start_free_extra_gb for every model (plan section 10).",
+ "plan_16": [
+  "pythia-1b",
+  "Llama-3.2-1B",
+  "granite-4.1-3b-base",
+  "pythia-6.9b",
+  "OLMo-2-1124-7B",
+  "Llama-3.1-8B",
+  "Llama-3.2-3B",
+  "OLMo-2-0425-1B",
+  "OLMo-2-1124-13B",
+  "Olmo-3-1125-32B",
+  "pythia-160m",
+  "pythia-410m",
+  "pythia-2.8b",
+  "pythia-12b",
+  "granite-4.1-8b-base",
+  "granite-4.1-30b-base"
+ ],
+ "first_six": [
+  "pythia-1b",
+  "Llama-3.2-1B",
+  "granite-4.1-3b-base",
+  "pythia-6.9b",
+  "OLMo-2-1124-7B",
+  "Llama-3.1-8B"
+ ],
+ "common_set_families": [
+  "Pythia"
+ ],
+ "own_memory_cap_gb": {
+  "default": 60,
+  "pythia-160m": 60,
+  "pythia-410m": 60,
+  "pythia-1b": 60,
+  "pythia-2.8b": 60,
+  "pythia-6.9b": 60,
+  "pythia-12b": 60,
+  "Llama-3.2-1B": 60,
+  "Llama-3.2-3B": 60,
+  "Llama-3.1-8B": 60,
+  "OLMo-2-0425-1B": 60,
+  "OLMo-2-1124-7B": 60,
+  "OLMo-2-1124-13B": 70,
+  "Olmo-3-1125-32B": 150,
+  "granite-4.1-3b-base": 60,
+  "granite-4.1-8b-base": 60,
+  "granite-4.1-30b-base": 140
+ },
+ "bytes_per_param": 4,
+ "peak_overhead_gb": 1.5,
+ "mlx_cache_limit_gb": 2.0,
+ "batch": 16,
+ "chunk": 256,
+ "guard_every_s": 20,
+ "batch_tol": 0.001,
+ "n_batch_check": 6,
+ "cost_ceiling_gpu_hours": 30.0,
+ "gpu_hours_estimate": 16.0,
+ "interim_n_models": 6,
+ "interim_min_not_unusable": 2,
+ "not_diagnostic_labels": [
+  "Unusable"
+ ],
+ "child_poll_s": 5,
+ "child_guard_every_s": 60,
+ "child_memory_unreadable_limit": 6,
+ "start_free_extra_gb": 50,
+ "start_free_gb": {
+  "pythia-1b": 110,
+  "Llama-3.2-1B": 110,
+  "granite-4.1-3b-base": 110,
+  "pythia-6.9b": 110,
+  "OLMo-2-1124-7B": 110,
+  "Llama-3.1-8B": 110,
+  "Llama-3.2-3B": 110,
+  "OLMo-2-0425-1B": 110,
+  "OLMo-2-1124-13B": 120,
+  "Olmo-3-1125-32B": 200,
+  "pythia-160m": 110,
+  "pythia-410m": 110,
+  "pythia-2.8b": 110,
+  "pythia-12b": 110,
+  "granite-4.1-8b-base": 110,
+  "granite-4.1-30b-base": 190
+ },
+ "labels": {
+  "unusable": "Unusable",
+  "steps": "Steps at hundreds",
+  "not_single": "Not a single power mean",
+  "near_geometric": "Near the geometric mean",
+  "near_arithmetic": "Near the arithmetic mean",
+  "between": "Between",
+  "outside": "Outside",
+  "not_located": "Not located"
+ },
+ "start_token_families": [
+  "Llama"
+ ],
+ "frozen_known_changes": {
+  "sims_v2/summarize.py": {
+   "sha256_now": "a6c2c6b83d4333142e658b42bd0ca30f432c05d998cc1ee560d858b9b2b579ac",
+   "why": "repaired after the validation (one quotation-mark error; it only counts labels), documented in sims_v2/README.md"
+  }
+ }
+}

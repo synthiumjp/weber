@@ -1,0 +1,62 @@
+{
+ "tiiuae__Falcon3-1B-Base": {
+  "vocab": 131072,
+  "n_single": 9,
+  "by_digits_single": {
+   "1": 9,
+   "2": 0,
+   "3": 0
+  },
+  "nonsingle_ranges": "990 numbers (e.g. 10-21)",
+  "n_nonsingle": 990,
+  "max_tokens_per_number": 3,
+  "space_merged_into_number_token": false,
+  "id_varies_across_frames": 0,
+  "tokenizer_sha256": "96c1b62711ea"
+ },
+ "tiiuae__Falcon3-3B-Base": {
+  "vocab": 131072,
+  "n_single": 9,
+  "by_digits_single": {
+   "1": 9,
+   "2": 0,
+   "3": 0
+  },
+  "nonsingle_ranges": "990 numbers (e.g. 10-21)",
+  "n_nonsingle": 990,
+  "max_tokens_per_number": 3,
+  "space_merged_into_number_token": false,
+  "id_varies_across_frames": 0,
+  "tokenizer_sha256": "96c1b62711ea"
+ },
+ "tiiuae__Falcon3-7B-Base": {
+  "vocab": 131072,
+  "n_single": 9,
+  "by_digits_single": {
+   "1": 9,
+   "2": 0,
+   "3": 0
+  },
+  "nonsingle_ranges": "990 numbers (e.g. 10-21)",
+  "n_nonsingle": 990,
+  "max_tokens_per_number": 3,
+  "space_merged_into_number_token": false,
+  "id_varies_across_frames": 0,
+  "tokenizer_sha256": "e2e711116dd5"
+ },
+ "tiiuae__Falcon3-10B-Base": {
+  "vocab": 131072,
+  "n_single": 9,
+  "by_digits_single": {
+   "1": 9,
+   "2": 0,
+   "3": 0
+  },
+  "nonsingle_ranges": "990 numbers (e.g. 10-21)",
+  "n_nonsingle": 990,
+  "max_tokens_per_number": 3,
+  "space_merged_into_number_token": false,
+  "id_varies_across_frames": 0,
+  "tokenizer_sha256": "96c1b62711ea"
+ }
+}

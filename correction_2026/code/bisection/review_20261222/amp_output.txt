@@ -1,0 +1,26 @@
+per frame: anchor |y| median | lowest/highest 10% of interior: mean D | share of single interior passes on the correct side in those outer tenths | label bias / recency size | corr(D, log x position)
+== Llama-3.2-1B
+  f1: anchors 2.90 | low -0.18 high +0.10 | 0.64 | bias 0.23 order spread 0.37 | 0.59
+  f2: anchors 2.06 | low -0.32 high +0.19 | 0.71 | bias 0.10 order spread 0.61 | 0.78
+  f3: anchors 2.89 | low -0.25 high +0.08 | 0.58 | bias 0.26 order spread 0.33 | 0.69
+  f4: anchors 1.72 | low -0.24 high +0.08 | 0.64 | bias 0.06 order spread 0.67 | 0.75
+== granite-4.1-3b-base
+  f1: anchors 4.76 | low -0.13 high -0.03 | 0.52 | bias 0.15 order spread 0.69 | 0.13
+  f2: anchors 3.95 | low -0.32 high -0.01 | 0.59 | bias 0.26 order spread 0.42 | 0.44
+  f3: anchors 6.57 | low -0.46 high +0.37 | 0.77 | bias 0.26 order spread 0.11 | 0.64
+  f4: anchors 6.03 | low -0.64 high +0.56 | 0.79 | bias 0.38 order spread 0.82 | 0.68
+== pythia-6.9b__rerun1
+  f1: anchors 3.27 | low -0.45 high +0.35 | 0.73 | bias 0.08 order spread 1.90 | 0.81
+  f2: anchors 2.55 | low -0.46 high +0.45 | 0.73 | bias 0.54 order spread 1.36 | 0.84
+  f3: anchors 3.86 | low -0.60 high +0.34 | 0.65 | bias 0.28 order spread 1.46 | 0.80
+  f4: anchors 2.80 | low -0.51 high +0.30 | 0.84 | bias 0.08 order spread 0.65 | 0.80
+== OLMo-2-1124-7B
+  f1: anchors 5.52 | low -0.51 high +0.24 | 0.60 | bias 0.09 order spread 2.07 | 0.70
+  f2: anchors 2.53 | low -0.24 high +0.28 | 0.70 | bias 0.10 order spread 1.01 | 0.75
+  f3: anchors 5.94 | low -0.56 high +0.29 | 0.75 | bias 0.06 order spread 1.11 | 0.74
+  f4: anchors 3.47 | low -0.34 high +0.21 | 0.75 | bias 0.27 order spread 0.32 | 0.74
+== Llama-3.1-8B
+  f1: anchors 6.52 | low -0.24 high +0.01 | 0.61 | bias 0.09 order spread 0.38 | 0.53
+  f2: anchors 5.02 | low -0.52 high +0.46 | 0.95 | bias 0.11 order spread 0.24 | 0.88
+  f3: anchors 6.71 | low -0.40 high +0.35 | 0.85 | bias 0.13 order spread 0.40 | 0.64
+  f4: anchors 5.58 | low -0.40 high +0.38 | 0.73 | bias 0.42 order spread 0.38 | 0.67

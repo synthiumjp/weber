@@ -1,0 +1,12 @@
+== m555 stored: a_fe 0.00056, a_fe/a_ref 0.0303, verdict: linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)
+ s_ref 0.50 n=50 tau_a 0.00368 | thr-only (point a > tau_a) 1.00 (stored 1.00); stricter variant a_lo > tau_a 1.00 | with floor 0.25*a_ref: {'median_a': 1.0, 'mean_a': 1.0, 'stored_a_ref': 1.0} (stored 1.00) | stored a_ref 0.01864, median a 0.01864, mean a 0.01792
+ s_ref 0.75 n=50 tau_a 0.00368 | thr-only (point a > tau_a) 1.00 (stored 1.00); stricter variant a_lo > tau_a 1.00 | with floor 0.25*a_ref: {'median_a': 1.0, 'mean_a': 1.0, 'stored_a_ref': 1.0} (stored 1.00) | stored a_ref 0.00701, median a 0.00701, mean a 0.00717
+ s_ref 0.90 n=50 tau_a 0.00368 | thr-only (point a > tau_a) 0.04 (stored 0.04); stricter variant a_lo > tau_a 0.04 | with floor 0.25*a_ref: {'median_a': 0.04, 'mean_a': 0.04, 'stored_a_ref': 0.04} (stored 0.04) | stored a_ref 0.00250, median a 0.00250, mean a 0.00258
+ place power (reference place code, s_ref 0.5, n=50): recomputed 1.00 stored 1.00
+ ratio a_fe/a_ref recomputed 0.0303 ; a_fe CI [-5.1299666950272636e-05, 0.0019475914860848681]
+== g999 stored: a_fe -0.00038, a_fe/a_ref -0.0210, verdict: linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)
+ s_ref 0.50 n=50 tau_a 0.00539 | thr-only (point a > tau_a) 1.00 (stored 1.00); stricter variant a_lo > tau_a 1.00 | with floor 0.25*a_ref: {'median_a': 1.0, 'mean_a': 1.0, 'stored_a_ref': 1.0} (stored 1.00) | stored a_ref 0.01798, median a 0.01798, mean a 0.01780
+ s_ref 0.75 n=50 tau_a 0.00539 | thr-only (point a > tau_a) 0.92 (stored 0.92); stricter variant a_lo > tau_a 0.88 | with floor 0.25*a_ref: {'median_a': 0.92, 'mean_a': 0.92, 'stored_a_ref': 0.92} (stored 0.92) | stored a_ref 0.00731, median a 0.00731, mean a 0.00743
+ s_ref 0.90 n=50 tau_a 0.00539 | thr-only (point a > tau_a) 0.00 (stored 0.00); stricter variant a_lo > tau_a 0.00 | with floor 0.25*a_ref: {'median_a': 0.0, 'mean_a': 0.0, 'stored_a_ref': 0.0} (stored 0.00) | stored a_ref 0.00240, median a 0.00240, mean a 0.00239
+ place power (reference place code, s_ref 0.5, n=50): recomputed 1.00 stored 1.00
+ ratio a_fe/a_ref recomputed -0.0210 ; a_fe CI [-0.0016291924647275403, 0.00044392404266201395]

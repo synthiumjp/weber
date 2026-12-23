@@ -1,0 +1,24 @@
+n trials 1500 ; recomputed correct (chose A == correct A) agrees with stored t[correct] flag in 1500 trials
+
+RAW accuracy by ratio (Llama-3-8B-Instruct, B1, all 5 baselines pooled, n=250 each):
+  ratio 1.05  acc 0.752  [0.695, 0.801]  (A-correct 0.824, B-correct 0.680)
+  ratio 1.10  acc 0.724  [0.666, 0.776]  (A-correct 0.784, B-correct 0.664)
+  ratio 1.20  acc 0.748  [0.691, 0.798]  (A-correct 0.760, B-correct 0.736)
+  ratio 1.50  acc 0.768  [0.712, 0.816]  (A-correct 0.832, B-correct 0.704)
+  ratio 2.00  acc 0.828  [0.776, 0.870]  (A-correct 0.904, B-correct 0.752)
+  ratio 3.00  acc 0.892  [0.847, 0.925]  (A-correct 0.920, B-correct 0.864)
+  monotone increasing across the six ratios? False  (differences [-0.028, 0.024, 0.02, 0.06, 0.064])
+  3.0 vs 1.05: difference 0.140, z 4.09, two-sided p 4.3e-05 (descriptive; one contrast chosen after seeing the endpoints)
+
+position-corrected pooled accuracy: [0.752, 0.724, 0.748, 0.768, 0.828, 0.892]
+stored aggregate_accuracy: {'1.05': 0.752, '1.1': 0.724, '1.2': 0.748, '1.5': 0.768, '2.0': 0.828, '3.0': 0.892}
+
+ORIGINAL MODEL (floor = lapse/2) point fit: mu -1.0153 sigma 1.7767 lapse 0.00e+00 -> P(correct) at ratio 1 = 0.7162; 75% crossing = ratio 1.2009 (WF 0.2009); nll 765.135
+   stored: mu -1.0153 sigma 1.7767 lapse 1.49e-14 WF 0.2009 nll 765.135 ; stored curve at ln ratio 0 = 0.7162
+   bootstrap (own seeds, 6000 reps, original exclusion rule 0<WF<10): valid 5854; median WF 0.202; percentile 95% [0.038, 0.363]; BCa (jackknife a=0.0076, z0=-0.011) [0.039, 0.363]; P(correct at ratio 1) 2.5-97.5%: [0.678, 0.750]
+
+SENSITIVITY: 2AFC floor 0.5 point fit: mu 0.1901 sigma 1.2186 lapse 0.00e+00 -> P(correct) at ratio 1 = 0.7190; 75% crossing = ratio 1.2094 (WF 0.2094); nll 764.941
+   bootstrap (own seeds, 6000 reps, original exclusion rule 0<WF<10): valid 5841; median WF 0.212; percentile 95% [0.037, 0.386]; BCa (jackknife a=0.0073, z0=-0.022) [0.036, 0.386]; P(correct at ratio 1) 2.5-97.5%: [0.682, 0.751]
+
+logistic trend, correct ~ ln ratio (trial level, baselines pooled, no random effects): delta deviance 29.75, slope 0.987; (preprint v2 reports delta deviance 7.51 for an unspecified model)
+b1_refit-style logit P(choose A) = 0.282 + 2.525 * signed ln ratio ; 75% point ratio 1.55 (original out: +0.282 + 2.525, ratio 1.55)

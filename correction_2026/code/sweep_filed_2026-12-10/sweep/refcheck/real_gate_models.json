@@ -1,0 +1,8 @@
+{"note": "gate model per architecture group (registration section 5): the smallest registered real model of that architecture that fits the CPU comparison (first 6 blocks and the embedding in fp32 <= 11 GB); olmo3 uses the seen Olmo-3-1025-7B (the 32B would need about 16 GB). qwen2 (descriptive models, Study 1 path) has no gate model. Each repo is at its pinned commit in sweep/pins.json.",
+ "gpt_neox": {"repo": "EleutherAI/pythia-160m"},
+ "olmo2": {"repo": "allenai/OLMo-2-0425-1B"},
+ "olmo3": {"repo": "allenai/Olmo-3-1025-7B", "seen": true},
+ "granite": {"repo": "ibm-granite/granite-4.1-3b-base"},
+ "phi3": {"repo": "microsoft/Phi-4-mini-instruct"},
+ "llama": {"repo": "NousResearch/Llama-3.2-1B", "note": "also the first check of the llama3 rope scaling of Llama-3.1 / 3.2 (the tiny check used Llama-3-8B's config, which has none)"},
+ "falcon3": {"repo": "tiiuae/Falcon3-1B-Base"}}

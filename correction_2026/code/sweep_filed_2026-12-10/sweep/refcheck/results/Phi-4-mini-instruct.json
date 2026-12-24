@@ -1,0 +1,68 @@
+{
+ "model": "Phi-4-mini-instruct",
+ "model_type": "phi3",
+ "n_blocks_compared": 4,
+ "n_blocks": 4,
+ "n_prompts": 360,
+ "tol_rel": 0.0001,
+ "worst_rel": 1.3026209295441924e-06,
+ "worst_abs": 5.841255187988281e-06,
+ "per_layer": {
+  "R1/L1": {
+   "max_abs": 2.2649765014648438e-06,
+   "max_rel": 8.507126467269944e-07,
+   "max_ref": 3.309490203857422
+  },
+  "R1/L2": {
+   "max_abs": 3.7401914596557617e-06,
+   "max_rel": 1.0396995912757644e-06,
+   "max_ref": 4.96021842956543
+  },
+  "R1/L3": {
+   "max_abs": 4.410743713378906e-06,
+   "max_rel": 1.16034161938284e-06,
+   "max_ref": 6.4806036949157715
+  },
+  "R1/L4": {
+   "max_abs": 5.841255187988281e-06,
+   "max_rel": 1.3026209295441924e-06,
+   "max_ref": 7.063389778137207
+  },
+  "R2/L1": {
+   "max_abs": 2.2649765014648438e-06,
+   "max_rel": 8.472698287958111e-07,
+   "max_ref": 3.3170223236083984
+  },
+  "R2/L2": {
+   "max_abs": 3.5762786865234375e-06,
+   "max_rel": 9.96725691274678e-07,
+   "max_ref": 5.5125732421875
+  },
+  "R2/L3": {
+   "max_abs": 5.066394805908203e-06,
+   "max_rel": 1.1110097097884646e-06,
+   "max_ref": 5.7796430587768555
+  },
+  "R2/L4": {
+   "max_abs": 5.7220458984375e-06,
+   "max_rel": 1.2943570917466982e-06,
+   "max_ref": 7.003664970397949
+  }
+ },
+ "logits": {
+  "max_rel": 8.281382518064694e-07,
+  "max_abs": 4.0531158447265625e-06,
+  "n_prompts": 3
+ },
+ "tokenisation": {
+  "n_prompts": 360,
+  "n_different": 0,
+  "n_different_from_tokenizers_lib": 0,
+  "kinds": {},
+  "bos_first_extractor": false,
+  "note": "ids fed to the reference are the EXTRACTOR's; this compares them with the transformers tokenizer's default"
+ },
+ "torch": "2.13.0+cpu",
+ "transformers": "5.14.1",
+ "PASS": true
+}

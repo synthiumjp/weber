@@ -1,120 +1,56 @@
-# Classical Minds, Modern Machines — Psychophysics of LLM Representations
+# Classical Minds, Modern Machines: Psychophysics of LLM Representations
 
-This repository contains code, stimuli, and results for three papers in the *Classical Minds, Modern Machines* programme, which applies formal cognitive science tools to large language model representations.
+Code and results for "Psychophysics of Number in Language Models: Scale, Spread and Boundaries", a preregistered
+study of 17 base models, and for the three earlier preprints that it replaces.
 
-**Anonymous repository:** [anonymous.4open.science/r/weber-B02C](https://anonymous.4open.science/r/weber-B02C/README.md)
+> **Notice.** The three preprints are replaced by one paper, https://arxiv.org/abs/2603.20642v2.
+> Please cite that paper instead of the preprints for any claim in the table below that is not marked "stands".
+> Code and results of the new study, and a script that recomputes its numbers, are in
+> [`correction_2026/`](correction_2026/README.md). The preregistrations and amendments are on OSF: https://osf.io/u4wp5.
 
----
+## What the paper finds
 
-## Paper 1: Weber's Law in Transformer Magnitude Representations
+- **Scale.** Eleven of 17 models met a preregistered criterion for a compressed number scale at the token after the
+  number. A general claim needed 15, so none is made.
+- **Spread.** Whether spread grows with number size depends mostly on the readout chosen.
+- **Boundaries.** There is a step at 100 in 10 of 11 models. Every number tested in them is a single token, so token
+  count does not explain it. Written length, roundness and the number 100 itself remain possible.
 
-> **Weber's Law in Transformer Magnitude Representations: Efficient Coding, Representational Geometry, and Psychophysical Laws in Language Models**
+See the paper for the full statements and limits.
 
-**Pre-registration:** [OSF (v2.7 + v2.8 amendment)](https://osf.io/u4wp5/overview?view_only=516e8b0c44964c688f6c3161f4d16da4)
+## The earlier preprints: what stands and what does not
 
-**Status:** Under review at *Computational Brain & Behavior*
+| Preprint and claim | Status |
+|---|---|
+| **Weber's law, [2603.20642v1](https://arxiv.org/abs/2603.20642v1)** | |
+| Distances between representations of number, time and space correlate with a logarithmic pattern (.68 to .96) | Stands as an observation (small sets of numbers) |
+| This shows log compression, with digit structure secondary | Not supported as stated: digits and place value were not separated from a compressed scale |
+| Llama-3-8B-Instruct has a human-range Weber fraction of 0.20 | Not supported: the threshold is barely determined |
+| Mistral cannot compare written numerals, so instruction tuning decides whether the geometry is used | Wrong: a scoring error; with labelled options Mistral was correct on 98.8% of 413 pairs |
+| Models know the geometry of time and space but cannot use it | Not supported: the task mixed units |
+| Early layers are used causally and late layers are not | Not supported: ceiling in the preregistered test; exploratory test limited |
+| Number frequencies follow a power law (0.77), so training statistics suffice | Not supported: the exponent depends on the fit (0.77 or 1.35); no training data manipulated |
+| **Categorical perception, [2603.28258](https://arxiv.org/abs/2603.28258)** | |
+| Hidden states show a step at 10 and at 100 in all six models | Stands as an observation, more clearly at 100 |
+| The step is a form of categorical perception | Not supported: the written numbers change abruptly at 10 and 100 |
+| The step carries through to the gap between the model's answer scores | Not supported as stated: the larger number also had more digits before the decimal point in 299 of 300 crossing pairs, against 2 of 600 others |
+| The step corresponds to decade effects found in people | Not supported as stated: the cited studies compared two-digit numbers, where a decade does not change the digit count |
+| Two types of model, "classic" and "structural", as a property of architecture | Not supported: one prompt wording, two models against three |
+| Early layers do the causal work and late layers do not | Partly stands, in one model |
+| **Scalar variability, [2604.04469](https://arxiv.org/abs/2604.04469)** | |
+| Variability falls as numbers grow, the opposite of the human pattern | Not supported: the method gives a negative slope when there is no trend |
+| Frequency drives variability | Not supported: frequency and size are almost the same variable across 26 numbers |
 
-**Code:** Root directory (`scripts/`, `stimuli/`, `results/`)
+## Contents of this repository
 
-### Overview
+- Root (`scripts/`, `stimuli/`, `results/`): code, stimuli and results of the first preprint (Weber's law), and of
+  the scalar-variability preprint (`scripts/scalar_variability_*.py`, `results/scalar_variability/`). Treat the
+  outputs of the scalar-variability scripts as a record of the original analysis, not as findings.
+- `m3_pilot/`: code, stimuli and results of the categorical-perception preprint.
+- `correction_2026/`: results and code behind the new paper (17-model study, reanalyses, behavioural
+  experiment code and results, `check_tables.py`).
 
-Four converging psychophysics paradigms test whether transformer LLMs develop log-compressed magnitude representations consistent with efficient coding theory.
-
-| Paradigm | Question | Method |
-|----------|----------|--------|
-| **A** | Is distance structure log-compressive? | RSA + AIC model comparison |
-| **B** | Do models show Weber's Law behaviourally? | Forced-choice discrimination, psychometric functions |
-| **C** | Does precision decrease with magnitude? | Local precision gradient analysis |
-| **D** | Which layers are functionally implicated? | Activation patching along probe direction |
-
-Three magnitude domains (numerical, temporal, spatial) across three models:
-
-- **Llama-3-8B-Instruct** (Meta) — primary
-- **Mistral-7B-Instruct-v0.3** (Mistral AI) — primary
-- **Qwen-2.5-7B-Instruct** (Alibaba) — exploratory
-
-### Key Findings
-
-1. **Log-compressive geometry is universal.** RSA ρ = .68–.96 across all 96 model × domain × layer cells.
-2. **Geometry dissociates from behaviour.** Llama and Qwen show human-range Weber fractions (WF ≈ 0.20); Mistral does not. Temporal/spatial: chance performance despite strong geometry.
-3. **Causal layer inversion.** Early layers (weak geometry) are functionally active (4.1× specificity); late layers (strong geometry) are not causally engaged (1.2×).
-4. **Geometry is a pretraining property; behaviour is an instruction-tuning property.** Base Llama has equal geometry but zero behavioural competence.
-
----
-
-## Paper 2: Categorical Perception in LLM Hidden States
-
-> **Categorical Perception in Large Language Model Hidden States: Structural Warping at Digit-Count Boundaries**
-
-**Pre-registration:** [OSF](https://osf.io/qrxf3/overview?view_only=4afe7fbd28764087a65a4222578ad625)
-
-**Status:** Targeting *Neural Computation*
-
-**Code:** `m3_pilot/` directory
-
-### Overview
-
-Five paradigms test whether LLM hidden states exhibit categorical perception — geometric warping at digit-count boundaries — using the Weber paper's log-compressive geometry as the continuous baseline.
-
-| Paradigm | Question | Method |
-|----------|----------|--------|
-| **A** | Does representational geometry warp at boundaries? | RSA + Mantel permutation tests |
-| **B0** | Can models explicitly identify the category? | Counterbalanced forced-choice identification |
-| **B** | Does discrimination confidence track boundaries? | Forced-choice with |Δlogit| confidence |
-| **C** | Does precision spike at the boundary? | Local precision gradient |
-| **E** | Are boundary representations causally implicated? | Activation patching along category direction |
-
-Six models from five architecture families:
-
-- **Llama-3-8B-Instruct** (Meta) — primary
-- **Mistral-7B-Instruct-v0.3** (Mistral AI) — primary
-- **Gemma-2-9B-IT** (Google) — primary
-- **Qwen2.5-7B-Instruct** (Alibaba) — primary
-- **Phi-3.5-mini-instruct** (Microsoft) — primary (scale probe)
-- **Llama-3-8B-Base** (Meta) — exploratory (instruction-tuning control)
-
-Three control conditions: temperature domain (linguistic boundary, no tokenisation discontinuity), non-boundary positions (15, 150), nonce-token remapping (ordinal context without numerical surface form).
-
-### Key Findings
-
-1. **Universal geometric CP.** CP-Additive > Continuous at 100% of primary layers for all 6 models at both decade boundaries (10 and 100).
-2. **Structural, not semantic.** Temperature domain shows no CP; nonce tokens show 3–10× weaker effects than real numbers. Tokenisation discontinuity is the dominant driver.
-3. **Classic vs structural CP dissociation.** Gemma/Qwen show both identification and geometry ("classic CP"); Llama/Mistral/Phi show geometry without identification ("structural CP"). The dissociation is architecture-dependent, not stimulus-dependent.
-4. **Geometry-function dissociation.** Early layers are causally implicated (specificity 44–70×); late layers where geometry peaks are causally inert. Replicates the Weber finding for magnitude.
-
----
-
-## Paper 3: Scalar Variability in Transformer Magnitude Representations
-
-> **Same Geometry, Opposite Noise: Transformer Magnitude Representations Lack Scalar Variability**
-
-**Pre-registration:** [OSF](https://osf.io/w4892/overview)
-
-**Status:** arXiv preprint
-
-**Code:** `scripts/scalar_variability_v2.py`, `scripts/scalar_variability_exploratory.py`
-
-### Overview
-
-Pre-registered companion analysis to Paper 1 (Weber). Tests whether transformer magnitude representations exhibit scalar variability — the biological signature that representational noise scales proportionally with magnitude (constant CV; Gibbon, 1977). Uses existing Paradigm A hidden states (no new model inference).
-
-| Hypothesis | Prediction | Result |
-|---|---|---|
-| **H1** (α > 0) | Variability increases with magnitude | **Not supported** (α ≈ −0.04, all layers, all models) |
-| **H2** (α ≈ 1) | Constant CV (scalar property) | **Not supported** |
-| **H3** (α < 1) | Sub-scalar (no metabolic constraint) | **Supported** (3/3 models, 48/48 cells) |
-| **H4** (layerwise) | Non-flat α profile | **Not supported** (stable across depth) |
-
-### Key Findings
-
-1. **Anti-scalar variability.** Representational variability *decreases* with magnitude (α ≈ −0.04 raw, −0.19 on the magnitude axis). The opposite of biological scalar variability.
-2. **Corpus frequency mechanism.** Per-magnitude variability correlates with corpus frequency (ρ = .84): frequent numbers appear in more diverse contexts, producing wider representational dispersion.
-3. **Magnitude-specific.** The anti-scalar pattern is 3–5× stronger along the magnitude axis (PC1) than orthogonal dimensions.
-4. **Instruction tuning amplifies.** Llama-Instruct is more anti-scalar than Llama-Base (p < .001).
-
----
-
-## Repository Structure
+## Repository structure
 
 ```
 weber/
@@ -144,8 +80,8 @@ weber/
 │   ├── generate_paper_figures.py   # Combined manuscript figures
 │   ├── phase0_verify.py            # Phase 0 infrastructure verification
 │   ├── phase1_compliance.py        # Pre-registration compliance audit
-│   ├── scalar_variability_v2.py    # Paper 3: scalar variability analysis (H1-H4)
-│   ├── scalar_variability_exploratory.py  # Paper 3: exploratory analyses (E4-E6)
+│   ├── scalar_variability_v2.py    # scalar-variability analysis (H1-H4)
+│   ├── scalar_variability_exploratory.py  # scalar-variability exploratory analyses (E4-E6)
 │   └── check_*.py / debug_*.py     # Diagnostic scripts
 │
 ├── stimuli/                        # Weber stimuli (deterministic, seed 42)
@@ -182,10 +118,12 @@ weber/
 │   │   └── m3_discrimination_stimuli.json
 │   │
 │   ├── extractions/                # Hidden states (gitignored — regenerate via m3_extract.py)
-│   ├── results/                    # Per-model RSA results + cross-model summaries
+│   ├── results/                    # RSA results (NOT in git, regenerate with the analysis scripts)
 │   ├── discrimination_results/     # Paradigm B results
 │   ├── causal_results/             # E5 activation patching results
-│   └── logs/                       # Extraction logs
+│   └── logs/                       # Extraction logs (NOT in git)
+│
+├── correction_2026/                # Results and code behind the new paper (see its README)
 │
 └── models/                         # NOT in git — download from HuggingFace
 ```
@@ -223,7 +161,7 @@ python generate_paper_figures.py
 python evaluate_hypotheses.py
 ```
 
-### Scalar variability paper (Paper 3)
+### Scalar-variability preprint
 
 Requires existing Paradigm A hidden states in `results/paradigm_a/` (generated above). No GPU needed — pure numpy on saved tensors.
 
@@ -277,32 +215,45 @@ CUDA users can ignore the ROCm environment variable. Any GPU with ≥16 GB VRAM 
 
 ## Citation
 
+If you cite this work, cite the new paper:
+
+```bibtex
+@article{cacioli2026number,
+  title={Psychophysics of Number in Language Models: Scale, Spread and Boundaries},
+  author={Cacioli, Jon-Paul},
+  year={2026},
+  note={arXiv:2603.20642v2. Pre-registered: \url{https://osf.io/u4wp5}}
+}
+```
+
+The earlier preprints:
+
 ```bibtex
 @article{cacioli2026weber,
-  title={Weber's Law in Transformer Magnitude Representations: Efficient Coding, 
+  title={Weber's Law in Transformer Magnitude Representations: Efficient Coding,
          Representational Geometry, and Psychophysical Laws in Language Models},
   author={Cacioli, JP},
   year={2026},
-  note={Pre-registered: \url{https://osf.io/u4wp5}}
+  note={arXiv:2603.20642v1. Pre-registered: \url{https://osf.io/u4wp5}}
 }
 
 @article{cacioli2026cp,
-  title={Categorical Perception in Large Language Model Hidden States: 
+  title={Categorical Perception in Large Language Model Hidden States:
          Structural Warping at Digit-Count Boundaries},
   author={Cacioli, JP},
   year={2026},
-  note={Pre-registered: \url{https://osf.io/qrxf3}}
+  note={arXiv:2603.28258. Pre-registered: \url{https://osf.io/qrxf3}}
 }
 
 @article{cacioli2026scalar,
-  title={Same Geometry, Opposite Noise: Transformer Magnitude Representations 
+  title={Same Geometry, Opposite Noise: Transformer Magnitude Representations
          Lack Scalar Variability},
   author={Cacioli, JP},
   year={2026},
-  note={Pre-registered: \url{https://osf.io/w4892}}
+  note={arXiv:2604.04469. Pre-registered: \url{https://osf.io/w4892}}
 }
 ```
 
 ## Licence
 
-MIT
+MIT. Model weights are not included; each model keeps its own licence (see `correction_2026/README.md`).

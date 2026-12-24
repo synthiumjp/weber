@@ -1,0 +1,19 @@
+{
+ "validation_max_abs_diff": {
+  "R100": 0.0,
+  "S_round": 0.0,
+  "tH": 0.0,
+  "pN": 0.0
+ },
+ "tcrit_uncorr": 1.8945786050900062,
+ "tcrit_bonf11": 3.5704944642988976,
+ "count_bonf_tH": 5,
+ "models_bonf_tH": [
+  "OLMo-2-1124-7B",
+  "Olmo-3-1125-32B",
+  "Llama-3.1-8B",
+  "OLMo-2-1124-13B",
+  "Llama-3.2-1B"
+ ],
+ "holm": 7
+}

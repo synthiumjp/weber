@@ -1,0 +1,68 @@
+{
+ "model": "Olmo-3-1025-7B",
+ "model_type": "olmo3",
+ "n_blocks_compared": 4,
+ "n_blocks": 4,
+ "n_prompts": 360,
+ "tol_rel": 0.0001,
+ "worst_rel": 1.6803278190015747e-06,
+ "worst_abs": 1.0073184967041016e-05,
+ "per_layer": {
+  "R1/L1": {
+   "max_abs": 2.86102294921875e-06,
+   "max_rel": 6.294913692846213e-07,
+   "max_ref": 6.245205879211426
+  },
+  "R1/L2": {
+   "max_abs": 4.76837158203125e-06,
+   "max_rel": 8.832790491355956e-07,
+   "max_ref": 7.959228038787842
+  },
+  "R1/L3": {
+   "max_abs": 7.510185241699219e-06,
+   "max_rel": 9.216564701335467e-07,
+   "max_ref": 10.52847957611084
+  },
+  "R1/L4": {
+   "max_abs": 1.0013580322265625e-05,
+   "max_rel": 1.3047541425393284e-06,
+   "max_ref": 12.36681079864502
+  },
+  "R2/L1": {
+   "max_abs": 2.86102294921875e-06,
+   "max_rel": 6.391396722067594e-07,
+   "max_ref": 5.927643775939941
+  },
+  "R2/L2": {
+   "max_abs": 5.066394805908203e-06,
+   "max_rel": 9.957954629792477e-07,
+   "max_ref": 7.958312511444092
+  },
+  "R2/L3": {
+   "max_abs": 6.4373016357421875e-06,
+   "max_rel": 1.3578624474649461e-06,
+   "max_ref": 9.822654724121094
+  },
+  "R2/L4": {
+   "max_abs": 1.0073184967041016e-05,
+   "max_rel": 1.6803278190015747e-06,
+   "max_ref": 10.689118385314941
+  }
+ },
+ "logits": {
+  "max_rel": 5.576485362675989e-07,
+  "max_abs": 1.6689300537109375e-06,
+  "n_prompts": 3
+ },
+ "tokenisation": {
+  "n_prompts": 360,
+  "n_different": 0,
+  "n_different_from_tokenizers_lib": 0,
+  "kinds": {},
+  "bos_first_extractor": false,
+  "note": "ids fed to the reference are the EXTRACTOR's; this compares them with the transformers tokenizer's default"
+ },
+ "torch": "2.13.0+cpu",
+ "transformers": "5.14.1",
+ "PASS": true
+}

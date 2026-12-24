@@ -1,0 +1,58 @@
+{
+ "OLMo-2": {
+  "config_source": "scale_plan/tok/allenai__OLMo-2-0425-1B/config.json",
+  "config_sha256": "3dc581384d61b3366fc34a95d12c20e595014ea62352469c17c3e3a77f32882a",
+  "model_type": "olmo2",
+  "initializer_range": 0.02,
+  "tie_word_embeddings": false,
+  "pad_token_id": 100277,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "layer_table_tag": "OLMo-2-0425-1B"
+ },
+ "Olmo-3": {
+  "config_source": "scale_plan/tok/allenai__Olmo-3-1025-7B/config.json",
+  "config_sha256": "277d7ea5c6159d4c2d6986a8a23757d1ef06acaa7abc2c40e0513446f7db0f85",
+  "model_type": "olmo3",
+  "initializer_range": 0.02,
+  "tie_word_embeddings": false,
+  "pad_token_id": 100277,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "layer_table_tag": "Olmo-3-1025-7B"
+ },
+ "Granite": {
+  "config_source": "scale_plan/v03/granite/3b.config.json",
+  "config_sha256": "9a0e589b69e7d3ad9fb9fb2c844aa7d7156e052cb7ea4211de7de48ab7c8525c",
+  "model_type": "granite",
+  "initializer_range": 0.1,
+  "tie_word_embeddings": true,
+  "pad_token_id": 100256,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "layer_table_tag": "granite-4.1-3b-base"
+ },
+ "Llama": {
+  "config_source": "Study 1 (Meta-Llama-3-8B, seeds 0-2 run on 2026-12-07, study1/results_randinit_20261207)",
+  "config_sha256": null,
+  "model_type": "llama",
+  "initializer_range": 0.02,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "layer_table_tag": "Meta-Llama-3-8B",
+  "status": "done in Study 1, seen"
+ },
+ "_note": "Filed table of the random-init design (plan 7.1): per architecture K = 3 seeds {0,1,2}; GPT-NeoX uses Pythia step-0 checkpoints (no table row); Falcon3 has no random-init arm (Llama architecture, covered by the Llama seeds). The config.json hashes are those of the files in scale_plan/tok (OLMo-2-0425-1B, Olmo-3-1025-7B) and scale_plan/v03/granite (3B), which are the config files the random-init runs are built from."
+}

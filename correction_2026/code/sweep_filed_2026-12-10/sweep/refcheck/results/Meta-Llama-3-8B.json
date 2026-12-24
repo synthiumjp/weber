@@ -1,0 +1,68 @@
+{
+ "model": "Meta-Llama-3-8B",
+ "model_type": "llama",
+ "n_blocks_compared": 4,
+ "n_blocks": 4,
+ "n_prompts": 360,
+ "tol_rel": 0.0001,
+ "worst_rel": 8.533127753095357e-07,
+ "worst_abs": 1.4007091522216797e-06,
+ "per_layer": {
+  "R1/L1": {
+   "max_abs": 5.662441253662109e-07,
+   "max_rel": 6.47457421070209e-07,
+   "max_ref": 1.1839083433151245
+  },
+  "R1/L2": {
+   "max_abs": 8.344650268554688e-07,
+   "max_rel": 6.980387528308043e-07,
+   "max_ref": 1.7907795906066895
+  },
+  "R1/L3": {
+   "max_abs": 1.1920928955078125e-06,
+   "max_rel": 6.379652371418095e-07,
+   "max_ref": 2.6463847160339355
+  },
+  "R1/L4": {
+   "max_abs": 1.3709068298339844e-06,
+   "max_rel": 6.218158402044358e-07,
+   "max_ref": 2.835658550262451
+  },
+  "R2/L1": {
+   "max_abs": 5.364418029785156e-07,
+   "max_rel": 6.272186267254708e-07,
+   "max_ref": 1.2453052997589111
+  },
+  "R2/L2": {
+   "max_abs": 9.834766387939453e-07,
+   "max_rel": 8.533127753095357e-07,
+   "max_ref": 1.746416687965393
+  },
+  "R2/L3": {
+   "max_abs": 1.2069940567016602e-06,
+   "max_rel": 8.070752678568982e-07,
+   "max_ref": 2.202930212020874
+  },
+  "R2/L4": {
+   "max_abs": 1.4007091522216797e-06,
+   "max_rel": 7.945303715372744e-07,
+   "max_ref": 2.588343858718872
+  }
+ },
+ "logits": {
+  "max_rel": 4.768903990349609e-07,
+  "max_abs": 1.5497207641601562e-06,
+  "n_prompts": 3
+ },
+ "tokenisation": {
+  "n_prompts": 360,
+  "n_different": 0,
+  "n_different_from_tokenizers_lib": 0,
+  "kinds": {},
+  "bos_first_extractor": true,
+  "note": "ids fed to the reference are the EXTRACTOR's; this compares them with the transformers tokenizer's default"
+ },
+ "torch": "2.13.0+cpu",
+ "transformers": "5.14.1",
+ "PASS": true
+}

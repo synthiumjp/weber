@@ -1,0 +1,157 @@
+{
+ "exponents": null,
+ "frames": [
+  [
+   "T1",
+   "arb"
+  ],
+  [
+   "T1",
+   "sem"
+  ],
+  [
+   "T2",
+   "arb"
+  ],
+  [
+   "T2",
+   "sem"
+  ]
+ ],
+ "frames_used": [],
+ "gates": [
+  {
+   "gate": "1 anchors",
+   "passed": false,
+   "reason": "a frame is used when the share of anchor cells with the demonstrated sign is at least 0.9 under each label assignment separately; 0 frames used, at least 2 needed. Shares (assignment 0/1): frame 1: 0.805/0.867 not used; frame 2: 0.773/0.766 not used; frame 3: 0.844/0.910 not used; frame 4: 0.758/0.766 not used"
+  },
+  {
+   "gate": "2 monotone function",
+   "passed": null,
+   "reason": "not evaluated (gate 1 failed)"
+  },
+  {
+   "gate": "3 frames agree",
+   "passed": null,
+   "reason": "not evaluated (gate 1 failed)"
+  }
+ ],
+ "label": "Unusable",
+ "label_key": "unusable",
+ "label_reasons": [],
+ "model_key": "pythia-1b",
+ "nboot": 400,
+ "per_ratio": [],
+ "positions": [],
+ "readout": {
+  "by_frame": [
+   0.7112685043389484,
+   1.0,
+   0.9999361919346605,
+   1.0
+  ],
+  "max_gap": 0.9229679107666016,
+  "mean_gap_vmax_minus_label": 0.01384359281728802,
+  "min_gap": 0.0,
+  "share_top_token_is_a_label": 0.9278011740684022
+ },
+ "reason": "anchors not classified under both label assignments in two frames",
+ "result": {
+  "anchor_share": [
+   [
+    0.8047,
+    0.8672
+   ],
+   [
+    0.7734,
+    0.7656
+   ],
+   [
+    0.8438,
+    0.9102
+   ],
+   [
+    0.7578,
+    0.7656
+   ]
+  ],
+  "frames_used": [],
+  "label": "Unusable",
+  "reason": "anchors not classified under both label assignments in two frames",
+  "rule": "bisect-1.0"
+ },
+ "rule": "bisect-1.0",
+ "run_meta": {
+  "code_sha256": {
+   "deeper/bisection/code/bis_analyze.py": "dbdd0cf57dd9a57e78da52a9fee685eab39c0d91936346f778e922e1f4b4efd2",
+   "deeper/bisection/code/bis_common.py": "8e4275d429ab4614e72a18a37fbe9d0d8e81695b8d01e4ad5cfbd1538cd9f1e5",
+   "deeper/bisection/code/bis_orchestrate.py": "46e7a6110cd4e0d80894ecfdf4803104541b103c73496c6b3cd70048d50352bb",
+   "deeper/bisection/code/bis_prompts.py": "3c7537afb597993015cc1d1226533cac71f96a4efef1fe95005deacf895339a2",
+   "deeper/bisection/code/bis_run.py": "e1e40891376f71b7b9a963dc3013c9f7082bac023df6579d8e515849dbfdae0d",
+   "deeper/bisection/code/bis_settings.json": "216ca4585469f0cc7f7c8525b062e981d2bcf210e8b46840e675687c1298e9e5",
+   "deeper/bisection/sims_v2/bisect_rule.py": "53b5ed3f3873e2844ad5894889c2b6345af4ac4a7610c419b47071c249270370",
+   "study1/extract_mlx.py": "b1477e6202281c70617e52945307087dcc34df706ae50cf928eb12ee1d252dd6",
+   "study1/numwords.py": "ec0055f83f33e8b6044e8ff96dad1064446045ef015002685c249fbe1185908e",
+   "study1/randinit_plan.py": "ed8f928f6563ca1a36e45ff81a6eb379cbd0a72d5f7797f04f6b267f6e30477a",
+   "study1/s1io.py": "cbeeced034f791f1ee203fc12865d7b39ace090514fa201ae2b71c4d35b23f24",
+   "sweep/conformance_check.py": "74a051127db88884cd4e5659fca7419259e4847aff4eb0592790cb7793eeabf9",
+   "sweep/extract_sweep.py": "10ac82be7fd77ed8d73a76185858c92b5e34b6ff70c31fcc772d98602c15e77a",
+   "sweep/format_check.py": "aad64f8c7ad46ff158e895d10c18528fe5d64b12f5c4915711fe23b2ff0c6707",
+   "sweep/layer_table.json": "3a4868ab0f44bb6d406366c6c7838d0a640ce76dfee2ce3ddfa60f6040d4d2f2",
+   "sweep/layer_table.py": "ca627d62ea56bc27f7c1e53bab0706b82a10681cc42178274191099a343ba22c",
+   "sweep/pins.json": "9cca90ef2c6a30ea564e062d644e4188db210a6584953e3f878f0f4b2663e3cb",
+   "sweep/randinit_plan_sweep.py": "e817a24db1d562d84b246178a5cf9821c464dc9714d9114ee7de25d3a8eb6469",
+   "sweep/sweep_manifest.py": "86648139bfd96df0a39f964d0646f20deaaefc540cb2df0ba60eb392038ba2e7",
+   "sweep/sweep_models.json": "221a5cbd7f6e0d588bd82b9e267382085efbfc7da8f42b0273118bc4e0bc1d1d",
+   "sweep/sweep_orchestrate.py": "3c7474ca3e5ac098e5c39731eb815a95dcc9975e36c69c5773a60c3245f9d600"
+  },
+  "frozen_info": [
+   "sims_v2/summarize.py differs from the freeze as documented (repaired after the validation (one quotation-mark error; it only counts labels), documented in sims_v2/README.md)"
+  ],
+  "frozen_problems": [],
+  "logits_sha256": "1207bbf5c33307621ecdf388311bbfcafefafea932d8ef3fc38f10182462e437",
+  "n_passes": 62688,
+  "rule_sha256": "53b5ed3f3873e2844ad5894889c2b6345af4ac4a7610c419b47071c249270370",
+  "stimuli_manifest_problems": [],
+  "stimuli_sha256": {
+   "deeper/bisection/stimuli_v2/EXAMPLE_PROMPTS.md": "20e82aa0c518261b5e3c8994378ce914f956231aa87c8052e402c73f77e12c06",
+   "deeper/bisection/stimuli_v2/design.json": "9215f43e96859a3705934d592851e13012f44452bc09bd629a37331281db20fe",
+   "deeper/bisection/stimuli_v2/frequencies.csv": "a22ece45049f645e99d4d70dd9ec9e009e287a0ffe117b0446cde3b2b45221d8",
+   "deeper/bisection/stimuli_v2/make_stimuli.py": "a0e67a52989f97a4acbfe3970bb3037a348d90ed373b9e9c78b1f375d25be9d5",
+   "deeper/bisection/stimuli_v2/pairs.csv": "7bf60c6caa8ec07526db76fdb2bd92793e05ef610b23111b6bda214e40b8bf38",
+   "deeper/bisection/stimuli_v2/probes.csv": "6db4b422c5eab0ab699c7ba2c2810e07f6c876920f236a85162c0745199e8797"
+  }
+ },
+ "seed": 3816215359,
+ "set": "common",
+ "summed_label_probability": {
+  "T1/arb": {
+   "max": 0.9959170818328857,
+   "median": 0.46321646869182587,
+   "min": 0.24697881937026978,
+   "n": 15672
+  },
+  "T1/sem": {
+   "max": 0.9983534216880798,
+   "median": 0.8999416530132294,
+   "min": 0.7310765385627747,
+   "n": 15672
+  },
+  "T2/arb": {
+   "max": 0.988638162612915,
+   "median": 0.7357287108898163,
+   "min": 0.47543299198150635,
+   "n": 15672
+  },
+  "T2/sem": {
+   "max": 0.995537281036377,
+   "median": 0.9242289960384369,
+   "min": 0.7088276147842407,
+   "n": 15672
+  }
+ },
+ "wording": {
+  "frames_sentence": "Frames used: none; the figure and table are position_by_ratio.csv and the table above.",
+  "label_sentence": "No statement about the point is possible for pythia-1b. Reason: anchors not classified under both label assignments in two frames."
+ }
+}

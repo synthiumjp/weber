@@ -1,0 +1,49 @@
+cond,model,phi_cat_vs_same_lastdigit_str,digit_split_model,identical_cat_digitlen,phi_cat_vs_absdlog,n_pairs,phi_cat_vs_same_lasttoken,tokenisation_check,phi_cat_vs_tokcount_diff,positions_mismatches,n_items,phi_cat_vs_round_count,lasttok_equals_lastdigit_char_all,phi_cat_vs_digitlen_diff,n_diff_cat_pairs,phi_cat_vs_absdlin,identical_cat_tokcount
+decade_10,gemma2-9b-it,0.1733158969571686,True,True,0.7056542509100339,136,0.1733158969571686,digit-split: rel token offset == digit-count difference,1.0,0,17,-0.11769797726729961,True,1.0,66,0.6267831705280092,True
+decade_10,llama3-8b-base,0.1733158969571686,False,True,0.7056542509100339,136,nan,one token per number (rel offsets all 0),nan,0,17,-0.11769797726729961,False,1.0,66,0.6267831705280092,False
+decade_10,llama3-8b-instruct,0.1733158969571686,False,True,0.7056542509100339,136,nan,one token per number (rel offsets all 0),nan,0,17,-0.11769797726729961,False,1.0,66,0.6267831705280092,False
+decade_10,mistral-7b-instruct,0.1733158969571686,True,True,0.7056542509100339,136,0.1733158969571686,digit-split: rel token offset == digit-count difference,1.0,0,17,-0.11769797726729961,True,1.0,66,0.6267831705280092,True
+decade_10,phi35-mini-instruct,0.1733158969571686,True,True,0.7056542509100339,136,0.1733158969571686,digit-split: rel token offset == digit-count difference,1.0,0,17,-0.11769797726729961,True,1.0,66,0.6267831705280092,True
+decade_10,qwen25-7b-instruct,0.1733158969571686,True,True,0.7056542509100339,136,0.1733158969571686,digit-split: rel token offset == digit-count difference,1.0,0,17,-0.11769797726729961,True,1.0,66,0.6267831705280092,True
+control_15,gemma2-9b-it,nan,True,False,0.6752600998751785,36,nan,digit-split: rel token offset == digit-count difference,nan,0,9,nan,True,nan,20,0.6614378277661478,False
+control_15,llama3-8b-base,nan,False,False,0.6752600998751785,36,nan,one token per number (rel offsets all 0),nan,0,9,nan,False,nan,20,0.6614378277661478,False
+control_15,llama3-8b-instruct,nan,False,False,0.6752600998751785,36,nan,one token per number (rel offsets all 0),nan,0,9,nan,False,nan,20,0.6614378277661478,False
+control_15,mistral-7b-instruct,nan,True,False,0.6752600998751785,36,nan,digit-split: rel token offset == digit-count difference,nan,0,9,nan,True,nan,20,0.6614378277661478,False
+control_15,phi35-mini-instruct,nan,True,False,0.6752600998751785,36,nan,digit-split: rel token offset == digit-count difference,nan,0,9,nan,True,nan,20,0.6614378277661478,False
+control_15,qwen25-7b-instruct,nan,True,False,0.6752600998751785,36,nan,digit-split: rel token offset == digit-count difference,nan,0,9,nan,True,nan,20,0.6614378277661478,False
+decade_100,gemma2-9b-it,0.06594187016749943,True,True,0.2992950044835579,78,0.06594187016749943,digit-split: rel token offset == digit-count difference,0.9999999999999998,0,13,-0.00879224935566668,True,0.9999999999999998,42,0.2968907315931835,True
+decade_100,llama3-8b-base,0.06594187016749943,False,True,0.2992950044835579,78,nan,one token per number (rel offsets all 0),nan,0,13,-0.00879224935566668,False,0.9999999999999998,42,0.2968907315931835,False
+decade_100,llama3-8b-instruct,0.06594187016749943,False,True,0.2992950044835579,78,nan,one token per number (rel offsets all 0),nan,0,13,-0.00879224935566668,False,0.9999999999999998,42,0.2968907315931835,False
+decade_100,mistral-7b-instruct,0.06594187016749943,True,True,0.2992950044835579,78,0.06594187016749943,digit-split: rel token offset == digit-count difference,0.9999999999999998,0,13,-0.00879224935566668,True,0.9999999999999998,42,0.2968907315931835,True
+decade_100,phi35-mini-instruct,0.06594187016749943,True,True,0.2992950044835579,78,0.06594187016749943,digit-split: rel token offset == digit-count difference,0.9999999999999998,0,13,-0.00879224935566668,True,0.9999999999999998,42,0.2968907315931835,True
+decade_100,qwen25-7b-instruct,0.06594187016749943,True,True,0.2992950044835579,78,0.06594187016749943,digit-split: rel token offset == digit-count difference,0.9999999999999998,0,13,-0.00879224935566668,True,0.9999999999999998,42,0.2968907315931835,True
+control_150,gemma2-9b-it,0.125,True,False,0.6720606933157213,36,0.125,digit-split: rel token offset == digit-count difference,nan,0,9,-0.01889822365046134,True,nan,20,0.6614378277661477,False
+control_150,llama3-8b-base,0.125,False,False,0.6720606933157213,36,nan,one token per number (rel offsets all 0),nan,0,9,-0.01889822365046134,False,nan,20,0.6614378277661477,False
+control_150,llama3-8b-instruct,0.125,False,False,0.6720606933157213,36,nan,one token per number (rel offsets all 0),nan,0,9,-0.01889822365046134,False,nan,20,0.6614378277661477,False
+control_150,mistral-7b-instruct,0.125,True,False,0.6720606933157213,36,0.125,digit-split: rel token offset == digit-count difference,nan,0,9,-0.01889822365046134,True,nan,20,0.6614378277661477,False
+control_150,phi35-mini-instruct,0.125,True,False,0.6720606933157213,36,0.125,digit-split: rel token offset == digit-count difference,nan,0,9,-0.01889822365046134,True,nan,20,0.6614378277661477,False
+control_150,qwen25-7b-instruct,0.125,True,False,0.6720606933157213,36,0.125,digit-split: rel token offset == digit-count difference,nan,0,9,-0.01889822365046134,True,nan,20,0.6614378277661477,False
+nonce_ordered,gemma2-9b-it,,,,,136,,,nan,0,17,,,,66,,False
+nonce_ordered,llama3-8b-base,,,,,136,,,nan,0,17,,,,66,,False
+nonce_ordered,llama3-8b-instruct,,,,,136,,,nan,0,17,,,,66,,False
+nonce_ordered,mistral-7b-instruct,,,,,136,,,nan,0,17,,,,66,,False
+nonce_ordered,phi35-mini-instruct,,,,,136,,,nan,0,17,,,,66,,False
+nonce_ordered,qwen25-7b-instruct,,,,,136,,,nan,0,17,,,,66,,False
+nonce_no_order,gemma2-9b-it,,,,,136,,,0.026144349280800117,0,17,,,,66,,False
+nonce_no_order,llama3-8b-base,,,,,136,,,0.049549180711880386,0,17,,,,66,,False
+nonce_no_order,llama3-8b-instruct,,,,,136,,,0.049549180711880386,0,17,,,,66,,False
+nonce_no_order,mistral-7b-instruct,,,,,136,,,-0.05647297351462763,0,17,,,,66,,False
+nonce_no_order,phi35-mini-instruct,,,,,136,,,-0.05647297351462763,0,17,,,,66,,False
+nonce_no_order,qwen25-7b-instruct,,,,,136,,,-0.05342554228619759,0,17,,,,66,,False
+temp_hotcold,gemma2-9b-it,0.0688135766287215,True,False,,153,0.0688135766287215,digit-split: rel token offset == digit-count difference,0.040415523489315854,0,18,0.004347681053868292,True,0.040415523489315854,80,0.34469541708139095,False
+temp_hotcold,llama3-8b-base,0.0688135766287215,False,False,,153,-0.1204786486515857,one token per number (rel offsets all 0),nan,0,18,0.004347681053868292,False,0.040415523489315854,80,0.34469541708139095,False
+temp_hotcold,llama3-8b-instruct,0.0688135766287215,False,False,,153,-0.1204786486515857,one token per number (rel offsets all 0),nan,0,18,0.004347681053868292,False,0.040415523489315854,80,0.34469541708139095,False
+temp_hotcold,mistral-7b-instruct,0.0688135766287215,True,False,,153,0.0688135766287215,digit-split: rel token offset == digit-count difference,0.040415523489315854,0,18,0.004347681053868292,True,0.040415523489315854,80,0.34469541708139095,False
+temp_hotcold,phi35-mini-instruct,0.0688135766287215,True,False,,153,0.0688135766287215,digit-split: rel token offset == digit-count difference,0.040415523489315854,0,18,0.004347681053868292,True,0.040415523489315854,80,0.34469541708139095,False
+temp_hotcold,qwen25-7b-instruct,0.0688135766287215,True,False,,153,0.0688135766287215,digit-split: rel token offset == digit-count difference,0.040415523489315854,0,18,0.004347681053868292,True,0.040415523489315854,80,0.34469541708139095,False
+temp_control,gemma2-9b-it,0.316227766016838,True,False,0.6742520088960956,36,0.316227766016838,digit-split: rel token offset == digit-count difference,nan,0,9,nan,True,nan,20,0.6614378277661478,False
+temp_control,llama3-8b-base,0.316227766016838,False,False,0.6742520088960956,36,nan,one token per number (rel offsets all 0),nan,0,9,nan,False,nan,20,0.6614378277661478,False
+temp_control,llama3-8b-instruct,0.316227766016838,False,False,0.6742520088960956,36,nan,one token per number (rel offsets all 0),nan,0,9,nan,False,nan,20,0.6614378277661478,False
+temp_control,mistral-7b-instruct,0.316227766016838,True,False,0.6742520088960956,36,0.316227766016838,digit-split: rel token offset == digit-count difference,nan,0,9,nan,True,nan,20,0.6614378277661478,False
+temp_control,phi35-mini-instruct,0.316227766016838,True,False,0.6742520088960956,36,0.316227766016838,digit-split: rel token offset == digit-count difference,nan,0,9,nan,True,nan,20,0.6614378277661478,False
+temp_control,qwen25-7b-instruct,0.316227766016838,True,False,0.6742520088960956,36,0.316227766016838,digit-split: rel token offset == digit-count difference,nan,0,9,nan,True,nan,20,0.6614378277661478,False

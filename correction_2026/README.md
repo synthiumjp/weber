@@ -30,6 +30,7 @@ checked against the result file written for that model by the registered analysi
 | A.2 (categorical perception re-analysis) | `reanalyses/cp_reanalysis/` (`CP_REANALYSIS.md`, tables, scripts, per-cell results) |
 | A.3 (scalar variability) | `reanalyses/alpha_power/` (`ALPHA_POWER.md`, simulations, scripts) |
 | 4.3 Bonferroni, step at 10 and other round hundreds | `reanalyses/recheck_2026-12-20/` (`c14_step10.csv`, `c15_R_other_hundreds.csv`, `c16_bonferroni.csv`) |
+| Appendix B, "Digits that interact" (not registered) | `reanalyses/digit_interaction/` (`PLAN.md`, written before the run; code; `results/all_datasets.jsonl`; `recount.py` recomputes the numbers in the paper) |
 | Table 3, decision-task prompts (299 of 300, 2 of 600, 880 of 900) | `m3_pilot/stimuli/m3_discrimination_stimuli.json`, checked by `check_tables.py` |
 
 How the CSV files were made: `outcome_by_model_and_place.csv` lists the outcomes stored in `results/sweep/per_model/`

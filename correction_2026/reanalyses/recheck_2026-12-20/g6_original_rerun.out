@@ -1,0 +1,32 @@
+
+== llama_instruct n 1500 example {'value_a': 'two times five', 'value_b': '11', 'correct_answer': 'B', 'baseline': 10.0, 'ratio': 1.05, 'predicted': 'A'}
+acc 0.785 P(choose A) 0.552 A-correct acc 0.837 B-correct acc 0.733
+acc by ratio       {np.float64(1.05): 0.752, np.float64(1.1): 0.724, np.float64(1.2): 0.748, np.float64(1.5): 0.768, np.float64(2.0): 0.828, np.float64(3.0): 0.892}
+acc by ratio, A ok {np.float64(1.05): 0.824, np.float64(1.1): 0.784, np.float64(1.2): 0.76, np.float64(1.5): 0.832, np.float64(2.0): 0.904, np.float64(3.0): 0.92}
+acc by ratio, B ok {np.float64(1.05): 0.68, np.float64(1.1): 0.664, np.float64(1.2): 0.736, np.float64(1.5): 0.704, np.float64(2.0): 0.752, np.float64(3.0): 0.864}
+acc by baseline    {np.float64(10.0): 0.783, np.float64(30.0): 0.753, np.float64(100.0): 0.767, np.float64(300.0): 0.767, np.float64(1000.0): 0.857}
+logit P(A) = +0.282 + 2.525 * signed ln ratio  (se 0.153); 75%-point after bias removal: ratio 1.55 (WF 0.55); deviance 1618.8
+step-only model deviance 1536.0; step + slope deviance 1505.8; step coef 0.943 (se 0.092), slope coef 1.002 (se 0.191)
+format pairs: n, acc, mean ratio
+   digits|words           n= 518 acc=0.824 mean ln ratio=0.42
+   digits|digits          n= 413 acc=0.976 mean ln ratio=0.40
+   digits|times           n= 300 acc=0.463 mean ln ratio=0.45
+   %|digits               n= 200 acc=0.700 mean ln ratio=0.42
+   digits|hundred         n=  50 acc=1.000 mean ln ratio=0.44
+   digits|thousand        n=  19 acc=1.000 mean ln ratio=0.35
+
+== mistral_instruct n 1500 example {'value_a': 'two times five', 'value_b': '11', 'correct_answer': 'B', 'baseline': 10.0, 'ratio': 1.05, 'predicted': 'A'}
+acc 0.748 P(choose A) 0.411 A-correct acc 0.659 B-correct acc 0.837
+acc by ratio       {np.float64(1.05): 0.732, np.float64(1.1): 0.724, np.float64(1.2): 0.712, np.float64(1.5): 0.72, np.float64(2.0): 0.776, np.float64(3.0): 0.824}
+acc by ratio, A ok {np.float64(1.05): 0.648, np.float64(1.1): 0.648, np.float64(1.2): 0.584, np.float64(1.5): 0.624, np.float64(2.0): 0.712, np.float64(3.0): 0.736}
+acc by ratio, B ok {np.float64(1.05): 0.816, np.float64(1.1): 0.8, np.float64(1.2): 0.84, np.float64(1.5): 0.816, np.float64(2.0): 0.84, np.float64(3.0): 0.912}
+acc by baseline    {np.float64(10.0): 0.657, np.float64(30.0): 0.673, np.float64(100.0): 0.763, np.float64(300.0): 0.77, np.float64(1000.0): 0.877}
+logit P(A) = -0.444 + 1.912 * signed ln ratio  (se 0.129); 75%-point after bias removal: ratio 1.78 (WF 0.78); deviance 1729.3
+step-only model deviance 1629.0; step + slope deviance 1617.5; step coef 0.920 (se 0.091), slope coef 0.568 (se 0.171)
+format pairs: n, acc, mean ratio
+   digits|words           n= 518 acc=0.724 mean ln ratio=0.42
+   digits|digits          n= 413 acc=0.988 mean ln ratio=0.40
+   digits|times           n= 300 acc=0.570 mean ln ratio=0.45
+   %|digits               n= 200 acc=0.520 mean ln ratio=0.42
+   digits|hundred         n=  50 acc=0.900 mean ln ratio=0.44
+   digits|thousand        n=  19 acc=1.000 mean ln ratio=0.35

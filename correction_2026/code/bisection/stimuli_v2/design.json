@@ -1,0 +1,59 @@
+{
+ "version": 2,
+ "seed": 20261219,
+ "max_probes": 64,
+ "templates": {
+  "T1": [
+   "Number {n}: {lab}",
+   "\n",
+   "Number {n}:"
+  ],
+  "T2": [
+   "Input: {n}\nOutput: {lab}",
+   "\n\n",
+   "Input: {n}\nOutput:"
+  ]
+ },
+ "labels": {
+  "arb": [
+   "red",
+   "blue"
+  ],
+  "sem": [
+   "low",
+   "high"
+  ]
+ },
+ "frames": [
+  [
+   "T1",
+   "arb"
+  ],
+  [
+   "T1",
+   "sem"
+  ],
+  [
+   "T2",
+   "arb"
+  ],
+  [
+   "T2",
+   "sem"
+  ]
+ ],
+ "orders": [
+  "LHHLHLLH",
+  "HLLHLHHL",
+  "LHLHHLHL",
+  "HLHLLHLH"
+ ],
+ "n_pairs": 38,
+ "n_probe_cells": 2355,
+ "n_passes_common_set": 62688,
+ "n_passes_with_extended_set": 75360,
+ "excluded": [
+  531,
+  541
+ ]
+}

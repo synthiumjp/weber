@@ -1,0 +1,112 @@
+{
+ "m555": {
+  "0.5": {
+   "n": 50,
+   "thr_only": 1.0,
+   "thr_only_alo": 1.0,
+   "floor": {
+    "median_a": 1.0,
+    "mean_a": 1.0,
+    "stored_a_ref": 1.0
+   },
+   "stored_thr_only": 1.0,
+   "stored_floor": 1.0,
+   "stored_a_ref": 0.01863622434829658,
+   "median_a": 0.01863622434829658,
+   "min_a_lo": 0.010246668090882784
+  },
+  "0.75": {
+   "n": 50,
+   "thr_only": 1.0,
+   "thr_only_alo": 1.0,
+   "floor": {
+    "median_a": 1.0,
+    "mean_a": 1.0,
+    "stored_a_ref": 1.0
+   },
+   "stored_thr_only": 1.0,
+   "stored_floor": 1.0,
+   "stored_a_ref": 0.007005182373644219,
+   "median_a": 0.007005182373644219,
+   "min_a_lo": 0.004517199104789635
+  },
+  "0.9": {
+   "n": 50,
+   "thr_only": 0.04,
+   "thr_only_alo": 0.04,
+   "floor": {
+    "median_a": 0.04,
+    "mean_a": 0.04,
+    "stored_a_ref": 0.04
+   },
+   "stored_thr_only": 0.04,
+   "stored_floor": 0.04,
+   "stored_a_ref": 0.002495543523376303,
+   "median_a": 0.002495543523376303,
+   "min_a_lo": 0.0007841129611885789
+  },
+  "place": {
+   "n": 50,
+   "recomputed": 1.0,
+   "stored": 1.0
+  },
+  "verdict_text": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+  "a_over_a_ref_stored": 0.03028655543104755,
+  "ratio_recomputed": 0.03028655543104755
+ },
+ "g999": {
+  "0.5": {
+   "n": 50,
+   "thr_only": 1.0,
+   "thr_only_alo": 1.0,
+   "floor": {
+    "median_a": 1.0,
+    "mean_a": 1.0,
+    "stored_a_ref": 1.0
+   },
+   "stored_thr_only": 1.0,
+   "stored_floor": 1.0,
+   "stored_a_ref": 0.017977254209196013,
+   "median_a": 0.017977254209196013,
+   "min_a_lo": 0.010271163716002276
+  },
+  "0.75": {
+   "n": 50,
+   "thr_only": 0.92,
+   "thr_only_alo": 0.88,
+   "floor": {
+    "median_a": 0.92,
+    "mean_a": 0.92,
+    "stored_a_ref": 0.92
+   },
+   "stored_thr_only": 0.92,
+   "stored_floor": 0.92,
+   "stored_a_ref": 0.007310998716712318,
+   "median_a": 0.007310998716712318,
+   "min_a_lo": 0.004396683181542112
+  },
+  "0.9": {
+   "n": 50,
+   "thr_only": 0.0,
+   "thr_only_alo": 0.0,
+   "floor": {
+    "median_a": 0.0,
+    "mean_a": 0.0,
+    "stored_a_ref": 0.0
+   },
+   "stored_thr_only": 0.0,
+   "stored_floor": 0.0,
+   "stored_a_ref": 0.0024014062008065017,
+   "median_a": 0.0024014062008065017,
+   "min_a_lo": 0.00086423184934104
+  },
+  "place": {
+   "n": 50,
+   "recomputed": 1.0,
+   "stored": 1.0
+  },
+  "verdict_text": "linear-or-nothing (no compressive component detected; power 1.00 >= 0.8 for log identity share <= 0.5)",
+  "a_over_a_ref_stored": -0.021014084549925465,
+  "ratio_recomputed": -0.021014084549925465
+ }
+}

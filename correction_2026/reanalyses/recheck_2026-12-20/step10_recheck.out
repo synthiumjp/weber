@@ -1,0 +1,55 @@
+t crit one-sided .05 df7 = 1.8946
+
+== R2/early statistic (i), 10 vs 20..90 (t form of t_H, df 7)
+Falcon3-10B-Base           t10   8.27  A  7.96 B  7.99  both-halves True  | c10 0.403 c100 0.401 c10/c100 1.01 | t100(stat i, 200..900)  7.24 | ratio10 1.60 ratio100 3.12 maxref 2.30 ratio10>maxref(both halves) False
+Falcon3-1B-Base            t10   6.73  A  6.42 B  6.86  both-halves True  | c10 0.377 c100 0.599 c10/c100 0.63 | t100(stat i, 200..900) 10.94 | ratio10 1.78 ratio100 2.87 maxref 2.34 ratio10>maxref(both halves) False
+Falcon3-3B-Base            t10  11.80  A 11.78 B 11.54  both-halves True  | c10 0.743 c100 0.706 c10/c100 1.05 | t100(stat i, 200..900)  8.96 | ratio10 2.13 ratio100 3.13 maxref 2.34 ratio10>maxref(both halves) False
+Falcon3-7B-Base            t10   4.38  A  3.68 B  5.04  both-halves True  | c10 0.322 c100 0.473 c10/c100 0.68 | t100(stat i, 200..900)  5.40 | ratio10 1.72 ratio100 3.35 maxref 2.76 ratio10>maxref(both halves) False
+Llama-3.1-70B          T11 t10   3.03  A  3.80 B  2.47  both-halves True  | c10 0.154 c100 0.306 c10/c100 0.51 | t100(stat i, 200..900)  1.40 | ratio10 1.21 ratio100 2.69 maxref 1.84 ratio10>maxref(both halves) False
+Llama-3.1-8B           T11 t10   6.76  A  5.80 B  6.95  both-halves True  | c10 0.111 c100 0.155 c10/c100 0.72 | t100(stat i, 200..900)  0.94 | ratio10 1.34 ratio100 2.77 maxref 1.63 ratio10>maxref(both halves) False
+Llama-3.2-1B           T11 t10   3.12  A  2.65 B  3.43  both-halves True  | c10 0.058 c100 0.248 c10/c100 0.23 | t100(stat i, 200..900)  2.22 | ratio10 1.45 ratio100 2.60 maxref 1.66 ratio10>maxref(both halves) False
+Llama-3.2-3B           T11 t10   3.22  A  3.44 B  2.65  both-halves True  | c10 0.091 c100 0.245 c10/c100 0.37 | t100(stat i, 200..900)  1.47 | ratio10 1.37 ratio100 2.54 maxref 1.52 ratio10>maxref(both halves) False
+OLMo-2-0425-1B         T11 t10   6.03  A  6.58 B  4.50  both-halves True  | c10 0.136 c100 0.101 c10/c100 1.35 | t100(stat i, 200..900)  1.22 | ratio10 1.50 ratio100 2.82 maxref 1.74 ratio10>maxref(both halves) False
+OLMo-2-1124-13B        T11 t10   0.97  A  0.79 B  1.04  both-halves False | c10 0.032 c100 0.057 c10/c100 0.57 | t100(stat i, 200..900)  1.29 | ratio10 1.27 ratio100 2.47 maxref 1.56 ratio10>maxref(both halves) False
+OLMo-2-1124-7B         T11 t10   3.65  A  2.34 B  4.72  both-halves True  | c10 0.092 c100 0.077 c10/c100 1.20 | t100(stat i, 200..900)  1.34 | ratio10 1.39 ratio100 2.73 maxref 1.44 ratio10>maxref(both halves) False
+Olmo-3-1125-32B        T11 t10   1.18  A  0.81 B  1.19  both-halves False | c10 0.075 c100 0.154 c10/c100 0.49 | t100(stat i, 200..900)  1.41 | ratio10 1.36 ratio100 2.98 maxref 1.70 ratio10>maxref(both halves) False
+Qwen2.5-0.5B               t10   8.38  A  9.47 B  7.38  both-halves True  | c10 0.676 c100 0.183 c10/c100 3.69 | t100(stat i, 200..900)  2.62 | ratio10 3.15 ratio100 3.49 maxref 2.86 ratio10>maxref(both halves) True
+Qwen2.5-1.5B               t10   6.86  A  7.14 B  6.64  both-halves True  | c10 0.589 c100 0.948 c10/c100 0.62 | t100(stat i, 200..900)  9.24 | ratio10 1.87 ratio100 2.79 maxref 2.06 ratio10>maxref(both halves) False
+Qwen2.5-14B                t10  14.87  A 15.25 B 14.57  both-halves True  | c10 0.778 c100 0.600 c10/c100 1.30 | t100(stat i, 200..900)  5.77 | ratio10 2.43 ratio100 3.19 maxref 2.50 ratio10>maxref(both halves) False
+Qwen2.5-32B                t10  11.02  A 11.92 B 10.36  both-halves True  | c10 0.707 c100 0.442 c10/c100 1.60 | t100(stat i, 200..900)  3.33 | ratio10 2.16 ratio100 3.17 maxref 2.75 ratio10>maxref(both halves) False
+Qwen2.5-3B                 t10   8.34  A  8.26 B  8.49  both-halves True  | c10 0.412 c100 0.401 c10/c100 1.03 | t100(stat i, 200..900)  2.63 | ratio10 2.01 ratio100 2.64 maxref 2.26 ratio10>maxref(both halves) False
+Qwen2.5-7B                 t10   9.51  A 10.46 B  8.90  both-halves True  | c10 0.485 c100 0.377 c10/c100 1.29 | t100(stat i, 200..900)  1.92 | ratio10 1.70 ratio100 2.29 maxref 1.81 ratio10>maxref(both halves) False
+granite-4.1-30b-base   T11 t10   1.17  A  1.15 B  1.17  both-halves False | c10 0.219 c100 0.010 c10/c100 21.24 | t100(stat i, 200..900)  0.43 | ratio10 1.83 ratio100 2.84 maxref 1.96 ratio10>maxref(both halves) False
+granite-4.1-3b-base    T11 t10   2.55  A  1.94 B  3.31  both-halves True  | c10 0.170 c100 0.465 c10/c100 0.37 | t100(stat i, 200..900)  2.21 | ratio10 1.65 ratio100 3.01 maxref 1.69 ratio10>maxref(both halves) False
+granite-4.1-8b-base    T11 t10   1.98  A  2.24 B  1.75  both-halves False | c10 0.457 c100 0.122 c10/c100 3.76 | t100(stat i, 200..900)  0.80 | ratio10 2.04 ratio100 2.30 maxref 1.50 ratio10>maxref(both halves) True
+tally 11: t10 > crit in 8 ; both halves 7 ; ratio10>maxref both halves 1 ; c10<c100 in 7
+same statistic (i), step at 100 vs 200..900 (t form): above crit in 2 of tally 11 (so statistic (i) does not recover the registered step at 100 for most models)
+others (10): t10 > crit in 10 []
+Bonferroni (m=11, one-sided) crit 3.570: tally-11 t10 above in 3
+
+== R2/late statistic (i), 10 vs 20..90 (t form of t_H, df 7)
+Falcon3-10B-Base           t10   3.30  A  1.33 B  4.34  both-halves False | c10 0.633 c100 0.447 c10/c100 1.42 | t100(stat i, 200..900)  3.82 | ratio10 1.25 ratio100 2.30 maxref 2.31 ratio10>maxref(both halves) False
+Falcon3-1B-Base            t10   0.88  A  1.33 B  0.92  both-halves False | c10 0.271 c100 0.042 c10/c100 6.40 | t100(stat i, 200..900)  3.81 | ratio10 1.35 ratio100 2.03 maxref 3.77 ratio10>maxref(both halves) False
+Falcon3-3B-Base            t10   5.37  A  5.47 B  4.44  both-halves True  | c10 0.724 c100 0.434 c10/c100 1.67 | t100(stat i, 200..900)  2.17 | ratio10 1.33 ratio100 2.38 maxref 3.01 ratio10>maxref(both halves) False
+Falcon3-7B-Base            t10   2.44  A  1.44 B  3.80  both-halves False | c10 0.506 c100 0.231 c10/c100 2.19 | t100(stat i, 200..900)  1.54 | ratio10 1.16 ratio100 1.94 maxref 2.31 ratio10>maxref(both halves) False
+Llama-3.1-70B          T11 t10   5.29  A  3.10 B  1.91  both-halves True  | c10 0.398 c100 0.282 c10/c100 1.41 | t100(stat i, 200..900)  3.75 | ratio10 1.36 ratio100 3.13 maxref 2.15 ratio10>maxref(both halves) False
+Llama-3.1-8B           T11 t10   3.64  A  2.76 B  4.58  both-halves True  | c10 0.336 c100 0.685 c10/c100 0.49 | t100(stat i, 200..900)  4.32 | ratio10 1.77 ratio100 3.24 maxref 1.90 ratio10>maxref(both halves) False
+Llama-3.2-1B           T11 t10   4.42  A  2.93 B  6.18  both-halves True  | c10 0.491 c100 1.627 c10/c100 0.30 | t100(stat i, 200..900)  6.99 | ratio10 1.72 ratio100 5.26 maxref 2.22 ratio10>maxref(both halves) False
+Llama-3.2-3B           T11 t10   2.37  A  2.39 B  1.71  both-halves False | c10 0.267 c100 1.187 c10/c100 0.22 | t100(stat i, 200..900)  5.79 | ratio10 1.59 ratio100 2.67 maxref 1.57 ratio10>maxref(both halves) False
+OLMo-2-0425-1B         T11 t10  -1.11  A -1.10 B -1.07  both-halves False | c10 -0.209 c100 -0.003 c10/c100 72.54 | t100(stat i, 200..900)  0.67 | ratio10 1.44 ratio100 2.14 maxref 1.58 ratio10>maxref(both halves) False
+OLMo-2-1124-13B        T11 t10  -0.32  A  0.83 B -0.93  both-halves False | c10 0.073 c100 0.051 c10/c100 1.45 | t100(stat i, 200..900)  0.25 | ratio10 1.25 ratio100 1.92 maxref 1.58 ratio10>maxref(both halves) False
+OLMo-2-1124-7B         T11 t10  -0.63  A -0.41 B -0.62  both-halves False | c10 -0.021 c100 0.645 c10/c100 -0.03 | t100(stat i, 200..900)  1.43 | ratio10 1.48 ratio100 2.25 maxref 1.59 ratio10>maxref(both halves) False
+Olmo-3-1125-32B        T11 t10   0.93  A  1.57 B  0.44  both-halves False | c10 0.206 c100 0.535 c10/c100 0.38 | t100(stat i, 200..900)  2.97 | ratio10 1.22 ratio100 1.99 maxref 1.69 ratio10>maxref(both halves) False
+Qwen2.5-0.5B               t10   1.12  A  1.13 B  0.76  both-halves False | c10 0.447 c100 0.096 c10/c100 4.64 | t100(stat i, 200..900)  0.10 | ratio10 1.94 ratio100 2.55 maxref 2.99 ratio10>maxref(both halves) False
+Qwen2.5-1.5B               t10  -0.38  A -1.49 B  0.22  both-halves False | c10 0.070 c100 0.991 c10/c100 0.07 | t100(stat i, 200..900)  1.14 | ratio10 1.46 ratio100 2.35 maxref 2.49 ratio10>maxref(both halves) False
+Qwen2.5-14B                t10   3.48  A  1.78 B -0.30  both-halves False | c10 0.576 c100 0.256 c10/c100 2.25 | t100(stat i, 200..900)  2.28 | ratio10 2.11 ratio100 3.15 maxref 3.98 ratio10>maxref(both halves) False
+Qwen2.5-32B                t10   0.64  A  2.16 B -0.35  both-halves False | c10 0.188 c100 -0.393 c10/c100 -0.48 | t100(stat i, 200..900)  0.49 | ratio10 1.86 ratio100 3.30 maxref 4.09 ratio10>maxref(both halves) False
+Qwen2.5-3B                 t10   1.36  A  3.93 B  0.41  both-halves False | c10 0.740 c100 0.254 c10/c100 2.91 | t100(stat i, 200..900)  1.11 | ratio10 1.76 ratio100 2.92 maxref 3.20 ratio10>maxref(both halves) False
+Qwen2.5-7B                 t10   0.71  A  2.01 B -0.27  both-halves False | c10 0.345 c100 0.456 c10/c100 0.76 | t100(stat i, 200..900)  1.43 | ratio10 1.45 ratio100 2.53 maxref 2.18 ratio10>maxref(both halves) False
+granite-4.1-30b-base   T11 t10   0.74  A  0.40 B  0.91  both-halves False | c10 0.335 c100 0.694 c10/c100 0.48 | t100(stat i, 200..900)  2.20 | ratio10 1.37 ratio100 2.37 maxref 1.46 ratio10>maxref(both halves) False
+granite-4.1-3b-base    T11 t10   0.51  A  1.44 B  0.10  both-halves False | c10 0.356 c100 0.554 c10/c100 0.64 | t100(stat i, 200..900)  1.50 | ratio10 1.34 ratio100 2.08 maxref 1.90 ratio10>maxref(both halves) False
+granite-4.1-8b-base    T11 t10   0.27  A  0.48 B  0.26  both-halves False | c10 0.308 c100 0.491 c10/c100 0.63 | t100(stat i, 200..900)  0.90 | ratio10 1.34 ratio100 2.09 maxref 2.79 ratio10>maxref(both halves) False
+tally 11: t10 > crit in 4 ; both halves 3 ; ratio10>maxref both halves 0 ; c10<c100 in 9
+same statistic (i), step at 100 vs 200..900 (t form): above crit in 6 of tally 11 (so statistic (i) does not recover the registered step at 100 for most models)
+others (10): t10 > crit in 4 ['Falcon3-1B-Base', 'Qwen2.5-0.5B', 'Qwen2.5-1.5B', 'Qwen2.5-32B', 'Qwen2.5-3B', 'Qwen2.5-7B']
+Bonferroni (m=11, one-sided) crit 3.570: tally-11 t10 above in 3
